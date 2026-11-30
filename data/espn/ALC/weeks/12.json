@@ -2,94 +2,94 @@
  "scoring_period": 12,
  "matchup_period": 12,
  "complete": false,
- "fetched_utc": "2026-11-27T18:56:53+00:00",
+ "fetched_utc": "2026-11-30T22:30:24+00:00",
  "matchups": [
   {
-   "home_win_prob": 0.75,
-   "away_win_prob": 0.25,
-   "home_projected": 138.28,
-   "away_projected": 96.68,
+   "home_win_prob": 0.99,
+   "away_win_prob": 0.01,
+   "home_projected": 172.34,
+   "away_projected": 56.85,
    "matchup_id": 67,
    "matchup_period": 12,
    "home_team_id": 7,
    "away_team_id": 10,
-   "home_points": 50.0,
-   "away_points": 0.0,
+   "home_points": 172.34,
+   "away_points": 52.16,
    "winner": "UNDECIDED",
    "playoff_tier": "NONE",
    "is_bye": false
   },
   {
-   "home_win_prob": 0.28,
-   "away_win_prob": 0.72,
-   "home_projected": 91.58,
-   "away_projected": 117.39,
+   "home_win_prob": 0.0,
+   "away_win_prob": 1.0,
+   "home_projected": 91.64,
+   "away_projected": 104.04,
    "matchup_id": 68,
    "matchup_period": 12,
    "home_team_id": 6,
    "away_team_id": 9,
-   "home_points": 41.2,
-   "away_points": 42.44,
+   "home_points": 91.64,
+   "away_points": 104.04,
    "winner": "UNDECIDED",
    "playoff_tier": "NONE",
    "is_bye": false
   },
   {
-   "home_win_prob": 0.28,
-   "away_win_prob": 0.72,
-   "home_projected": 95.41,
-   "away_projected": 134.58,
+   "home_win_prob": 0.59,
+   "away_win_prob": 0.41,
+   "home_projected": 110.86,
+   "away_projected": 106.08,
    "matchup_id": 69,
    "matchup_period": 12,
    "home_team_id": 1,
    "away_team_id": 12,
-   "home_points": 4.7,
-   "away_points": 25.3,
+   "home_points": 95.02,
+   "away_points": 61.9,
    "winner": "UNDECIDED",
    "playoff_tier": "NONE",
    "is_bye": false
   },
   {
-   "home_win_prob": 0.21,
-   "away_win_prob": 0.79,
-   "home_projected": 109.96,
-   "away_projected": 159.9,
+   "home_win_prob": 0.0,
+   "away_win_prob": 1.0,
+   "home_projected": 92.3,
+   "away_projected": 157.34,
    "matchup_id": 70,
    "matchup_period": 12,
    "home_team_id": 4,
    "away_team_id": 2,
-   "home_points": -1.0,
-   "away_points": 86.5,
+   "home_points": 92.3,
+   "away_points": 157.34,
    "winner": "UNDECIDED",
    "playoff_tier": "NONE",
    "is_bye": false
   },
   {
-   "home_win_prob": 0.67,
-   "away_win_prob": 0.33,
-   "home_projected": 132.17,
-   "away_projected": 108.2,
+   "home_win_prob": 0.0,
+   "away_win_prob": 1.0,
+   "home_projected": 111.02,
+   "away_projected": 134.7,
    "matchup_id": 71,
    "matchup_period": 12,
    "home_team_id": 8,
    "away_team_id": 5,
-   "home_points": 36.0,
-   "away_points": 29.4,
+   "home_points": 111.02,
+   "away_points": 134.7,
    "winner": "UNDECIDED",
    "playoff_tier": "NONE",
    "is_bye": false
   },
   {
-   "home_win_prob": 0.19,
-   "away_win_prob": 0.81,
-   "home_projected": 99.69,
-   "away_projected": 138.92,
+   "home_win_prob": 0.0,
+   "away_win_prob": 1.0,
+   "home_projected": 114.76,
+   "away_projected": 136.82,
    "matchup_id": 72,
    "matchup_period": 12,
    "home_team_id": 3,
    "away_team_id": 11,
-   "home_points": 17.16,
-   "away_points": 94.8,
+   "home_points": 114.76,
+   "away_points": 136.82,
    "winner": "UNDECIDED",
    "playoff_tier": "NONE",
    "is_bye": false
@@ -97,10 +97,10 @@
  ],
  "lineups": {
   "7": {
-   "points": 50.0,
+   "points": 172.34,
    "players": [
     {
-     "projected": 16.0,
+     "projected": 16.1,
      "game_utc": "2026-11-29T21:25:00+00:00",
      "game": "vs SEA",
      "player_id": 3117251,
@@ -118,10 +118,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 16.6
     },
     {
-     "projected": 12.9,
+     "projected": 13.0,
      "game_utc": "2026-11-29T21:05:00+00:00",
      "game": "vs NE",
      "player_id": 4685382,
@@ -139,10 +139,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 18.9
     },
     {
-     "projected": 11.7,
+     "projected": 11.6,
      "game_utc": "2026-11-26T21:30:00+00:00",
      "game": "at DAL",
      "player_id": 4241478,
@@ -183,10 +183,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 19.5
     },
     {
-     "projected": 24.3,
+     "projected": 22.4,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs NO",
      "player_id": 3915511,
@@ -202,7 +202,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 19.14
     },
     {
      "projected": 10.3,
@@ -247,7 +247,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 18.1
     },
     {
      "projected": 0.0,
@@ -271,7 +271,7 @@
      "points": 0.0
     },
     {
-     "projected": 7.2,
+     "projected": 7.3,
      "game_utc": "2026-11-26T18:00:00+00:00",
      "game": "at DET",
      "player_id": 4608686,
@@ -310,10 +310,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 3.0
     },
     {
-     "projected": 9.3,
+     "projected": 8.4,
      "game_utc": "2026-11-29T21:25:00+00:00",
      "game": "vs SEA",
      "player_id": 3126486,
@@ -332,7 +332,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 13.9
     },
     {
      "projected": 7.5,
@@ -357,7 +357,7 @@
      "points": 0.0
     },
     {
-     "projected": 5.9,
+     "projected": 6.0,
      "game_utc": "2026-11-29T21:25:00+00:00",
      "game": "vs SEA",
      "player_id": 4696044,
@@ -376,10 +376,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 0.6
     },
     {
-     "projected": 13.4,
+     "projected": 12.3,
      "game_utc": "2026-11-26T01:00:00+00:00",
      "game": "at LAR",
      "player_id": 4036378,
@@ -398,7 +398,7 @@
      "points": 8.62
     },
     {
-     "projected": 6.3,
+     "projected": 0.0,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "at MIN",
      "player_id": 4361409,
@@ -420,7 +420,7 @@
      "points": 0.0
     },
     {
-     "projected": 9.6,
+     "projected": 8.7,
      "game_utc": "2026-11-26T18:00:00+00:00",
      "game": "vs CHI",
      "player_id": 4689936,
@@ -438,7 +438,7 @@
      "points": 10.0
     },
     {
-     "projected": 6.2,
+     "projected": 6.7,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs BAL",
      "player_id": 3117256,
@@ -456,10 +456,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 10.1
     },
     {
-     "projected": 8.1,
+     "projected": 8.0,
      "game_utc": "2026-11-29T21:25:00+00:00",
      "game": "at ARI",
      "player_id": -16028,
@@ -474,12 +474,12 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 20.0
     }
    ]
   },
   "10": {
-   "points": 0.0,
+   "points": 52.16,
    "players": [
     {
      "projected": 16.1,
@@ -500,10 +500,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 6.8
     },
     {
-     "projected": 11.2,
+     "projected": 11.4,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "at MIN",
      "player_id": 4426502,
@@ -522,10 +522,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 13.8
     },
     {
-     "projected": 14.1,
+     "projected": 12.7,
      "game_utc": "2026-11-27T20:00:00+00:00",
      "game": "at PIT",
      "player_id": 4426338,
@@ -541,7 +541,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 1.46
     },
     {
      "projected": 4.7,
@@ -584,7 +584,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 3.5
     },
     {
      "projected": 11.0,
@@ -605,10 +605,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 13.0
     },
     {
-     "projected": 7.6,
+     "projected": 7.4,
      "game_utc": "2026-11-27T20:00:00+00:00",
      "game": "vs DEN",
      "player_id": 4038815,
@@ -626,10 +626,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 5.9
     },
     {
-     "projected": 5.4,
+     "projected": 5.9,
      "game_utc": "2026-11-29T21:05:00+00:00",
      "game": "vs NE",
      "player_id": 4429025,
@@ -648,7 +648,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 2.7
     },
     {
      "projected": 0.0,
@@ -696,7 +696,7 @@
      "points": 0.0
     },
     {
-     "projected": 7.3,
+     "projected": 7.0,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs BAL",
      "player_id": -16034,
@@ -711,10 +711,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 1.0
     },
     {
-     "projected": 2.7,
+     "projected": 3.9,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs TEN",
      "player_id": 4685415,
@@ -736,10 +736,10 @@
       14,
       15
      ],
-     "points": 0.0
+     "points": 4.8
     },
     {
-     "projected": 9.5,
+     "projected": 9.0,
      "game_utc": "2026-11-29T21:05:00+00:00",
      "game": "vs NE",
      "player_id": 4362081,
@@ -754,16 +754,16 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 4.0
     },
     {
      "projected": 0.0,
-     "game_utc": null,
-     "game": null,
+     "game_utc": "2026-11-29T18:00:00+00:00",
+     "game": "at MIN",
      "player_id": 3917792,
      "name": "Daniel Jones",
      "position": "QB",
-     "pro_team": "FA",
+     "pro_team": "ATL",
      "lineup_slot_id": 20,
      "lineup_slot": "BE",
      "started": false,
@@ -776,7 +776,7 @@
      "points": 0.0
     },
     {
-     "projected": 7.4,
+     "projected": 7.3,
      "game_utc": "2026-11-29T21:25:00+00:00",
      "game": "at SF",
      "player_id": 2473037,
@@ -791,7 +791,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 6.0
     },
     {
      "projected": 0.0,
@@ -812,7 +812,7 @@
      "points": 0.0
     },
     {
-     "projected": 6.4,
+     "projected": 6.0,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "at CIN",
      "player_id": 4569559,
@@ -831,7 +831,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 10.2
     },
     {
      "projected": 21.4,
@@ -850,15 +850,15 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 24.54
     }
    ]
   },
   "6": {
-   "points": 41.2,
+   "points": 91.64,
    "players": [
     {
-     "projected": 14.4,
+     "projected": 14.5,
      "game_utc": "2026-11-26T18:00:00+00:00",
      "game": "vs CHI",
      "player_id": 4374302,
@@ -880,7 +880,7 @@
      "points": 18.1
     },
     {
-     "projected": 13.3,
+     "projected": 13.4,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "at HOU",
      "player_id": 3043078,
@@ -898,7 +898,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 9.1
     },
     {
      "projected": 18.1,
@@ -920,7 +920,7 @@
      "points": 3.54
     },
     {
-     "projected": 10.3,
+     "projected": 10.4,
      "game_utc": "2026-11-26T18:00:00+00:00",
      "game": "vs CHI",
      "player_id": 4426388,
@@ -942,7 +942,7 @@
      "points": 11.0
     },
     {
-     "projected": 7.0,
+     "projected": 6.9,
      "game_utc": "2026-11-29T21:25:00+00:00",
      "game": "at SF",
      "player_id": 4685512,
@@ -961,10 +961,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 3.9
     },
     {
-     "projected": 9.4,
+     "projected": 9.3,
      "game_utc": "2026-11-27T01:20:00+00:00",
      "game": "at BUF",
      "player_id": 15847,
@@ -985,7 +985,7 @@
      "points": 9.1
     },
     {
-     "projected": 4.4,
+     "projected": 6.5,
      "game_utc": "2026-11-29T21:25:00+00:00",
      "game": "at SF",
      "player_id": -16026,
@@ -1000,10 +1000,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 3.0
     },
     {
-     "projected": 7.4,
+     "projected": 7.3,
      "game_utc": "2026-11-27T01:20:00+00:00",
      "game": "at BUF",
      "player_id": 3055899,
@@ -1039,7 +1039,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 12.5
     },
     {
      "projected": 0.0,
@@ -1081,10 +1081,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 6.8
     },
     {
-     "projected": 5.5,
+     "projected": 4.6,
      "game_utc": "2026-11-29T21:25:00+00:00",
      "game": "vs SEA",
      "player_id": 15818,
@@ -1103,10 +1103,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 2.3
     },
     {
-     "projected": 3.0,
+     "projected": 2.9,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "at HOU",
      "player_id": -16033,
@@ -1121,10 +1121,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 7.0
     },
     {
-     "projected": 4.2,
+     "projected": 6.5,
      "game_utc": "2026-11-30T01:20:00+00:00",
      "game": "vs LV",
      "player_id": 4241463,
@@ -1143,7 +1143,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 15.5
     },
     {
      "projected": 4.6,
@@ -1190,7 +1190,7 @@
      "points": 0.0
     },
     {
-     "projected": 12.5,
+     "projected": 12.1,
      "game_utc": "2026-11-29T21:25:00+00:00",
      "game": "at SF",
      "player_id": 3912547,
@@ -1206,12 +1206,12 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 15.04
     }
    ]
   },
   "9": {
-   "points": 42.44,
+   "points": 104.04,
    "players": [
     {
      "projected": 17.0,
@@ -1236,7 +1236,7 @@
      "points": 16.9
     },
     {
-     "projected": 12.2,
+     "projected": 12.3,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "at MIA",
      "player_id": 4427366,
@@ -1254,10 +1254,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 2.3
     },
     {
-     "projected": 11.5,
+     "projected": 11.6,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "at MIA",
      "player_id": 4569618,
@@ -1276,7 +1276,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 9.4
     },
     {
      "projected": 5.8,
@@ -1297,10 +1297,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 9.3
     },
     {
-     "projected": 19.5,
+     "projected": 19.6,
      "game_utc": "2026-11-26T21:30:00+00:00",
      "game": "vs PHI",
      "player_id": 2577417,
@@ -1340,7 +1340,7 @@
      "points": 0.0
     },
     {
-     "projected": 13.4,
+     "projected": 13.1,
      "game_utc": "2026-11-27T20:00:00+00:00",
      "game": "vs DEN",
      "player_id": 4569987,
@@ -1358,7 +1358,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 5.1
     },
     {
      "projected": 0.0,
@@ -1383,7 +1383,7 @@
      "points": 0.0
     },
     {
-     "projected": 5.5,
+     "projected": 5.4,
      "game_utc": "2026-11-26T21:30:00+00:00",
      "game": "at DAL",
      "player_id": 4870795,
@@ -1446,7 +1446,7 @@
      "points": 0.0
     },
     {
-     "projected": 4.3,
+     "projected": 0.0,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "at CIN",
      "player_id": 3929645,
@@ -1504,10 +1504,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 14.0
     },
     {
-     "projected": 5.8,
+     "projected": 6.0,
      "game_utc": "2026-11-29T21:05:00+00:00",
      "game": "at LAC",
      "player_id": 4431431,
@@ -1525,7 +1525,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 2.8
     },
     {
      "projected": 6.5,
@@ -1547,10 +1547,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 2.3
     },
     {
-     "projected": 7.1,
+     "projected": 6.9,
      "game_utc": "2026-11-26T01:00:00+00:00",
      "game": "vs GB",
      "player_id": 4710855,
@@ -1592,10 +1592,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 5.2
     },
     {
-     "projected": 6.6,
+     "projected": 6.3,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "at MIA",
      "player_id": -16020,
@@ -1610,12 +1610,12 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 14.0
     }
    ]
   },
   "1": {
-   "points": 4.7,
+   "points": 95.02,
    "players": [
     {
      "projected": 13.0,
@@ -1636,10 +1636,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 31.4
     },
     {
-     "projected": 13.3,
+     "projected": 13.7,
      "game_utc": "2026-11-30T01:20:00+00:00",
      "game": "at CLE",
      "player_id": 4890973,
@@ -1657,10 +1657,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 12.3
     },
     {
-     "projected": 8.7,
+     "projected": 8.6,
      "game_utc": "2026-11-27T01:20:00+00:00",
      "game": "at BUF",
      "player_id": 4428331,
@@ -1704,7 +1704,7 @@
      "points": 0.0
     },
     {
-     "projected": 8.1,
+     "projected": 7.7,
      "game_utc": "2026-11-27T20:00:00+00:00",
      "game": "at PIT",
      "player_id": 4372016,
@@ -1723,7 +1723,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 7.8
     },
     {
      "projected": 10.5,
@@ -1744,10 +1744,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 5.9
     },
     {
-     "projected": 10.6,
+     "projected": 10.0,
      "game_utc": "2026-11-29T21:25:00+00:00",
      "game": "vs SEA",
      "player_id": 3040151,
@@ -1765,7 +1765,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 12.5
     },
     {
      "projected": 8.0,
@@ -1807,10 +1807,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 2.1
     },
     {
-     "projected": 6.8,
+     "projected": 6.7,
      "game_utc": "2026-11-27T01:20:00+00:00",
      "game": "at BUF",
      "player_id": 4688813,
@@ -1832,7 +1832,7 @@
      "points": 1.8
     },
     {
-     "projected": 14.5,
+     "projected": 13.6,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "at CIN",
      "player_id": 4360689,
@@ -1848,7 +1848,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 13.22
     },
     {
      "projected": 5.6,
@@ -1869,10 +1869,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 6.3
     },
     {
-     "projected": 4.7,
+     "projected": 5.9,
      "game_utc": "2026-11-30T01:20:00+00:00",
      "game": "at CLE",
      "player_id": 4382466,
@@ -1894,7 +1894,7 @@
      "points": 0.0
     },
     {
-     "projected": 5.2,
+     "projected": 10.2,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs TEN",
      "player_id": 4432773,
@@ -1913,7 +1913,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 1.2
     },
     {
      "projected": 11.3,
@@ -1932,10 +1932,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 6.7
     },
     {
-     "projected": 12.6,
+     "projected": 12.5,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs TEN",
      "player_id": 4686361,
@@ -1950,7 +1950,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 15.0
     },
     {
      "projected": 4.2,
@@ -1971,7 +1971,7 @@
      "points": 2.0
     },
     {
-     "projected": 5.2,
+     "projected": 4.8,
      "game_utc": "2026-12-01T01:15:00+00:00",
      "game": "at TB",
      "player_id": -16029,
@@ -1991,10 +1991,10 @@
    ]
   },
   "12": {
-   "points": 25.3,
+   "points": 61.9,
    "players": [
     {
-     "projected": 21.0,
+     "projected": 19.6,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs NO",
      "player_id": 4362628,
@@ -2013,7 +2013,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 2.0
     },
     {
      "projected": 0.0,
@@ -2037,7 +2037,7 @@
      "points": 0.0
     },
     {
-     "projected": 11.4,
+     "projected": 10.9,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "at CIN",
      "player_id": 4361370,
@@ -2056,7 +2056,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 16.4
     },
     {
      "projected": 8.7,
@@ -2102,7 +2102,7 @@
      "points": 0.0
     },
     {
-     "projected": 6.0,
+     "projected": 7.1,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs BAL",
      "player_id": 4432708,
@@ -2121,10 +2121,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 14.3
     },
     {
-     "projected": 6.5,
+     "projected": 6.6,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "at MIN",
      "player_id": 4360248,
@@ -2142,10 +2142,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 3.4
     },
     {
-     "projected": 16.0,
+     "projected": 15.9,
      "game_utc": "2026-11-26T18:00:00+00:00",
      "game": "at DET",
      "player_id": 4431611,
@@ -2164,7 +2164,7 @@
      "points": 25.3
     },
     {
-     "projected": 15.6,
+     "projected": 16.0,
      "game_utc": "2026-12-01T01:15:00+00:00",
      "game": "at TB",
      "player_id": 4241416,
@@ -2228,7 +2228,7 @@
      "points": 4.8
     },
     {
-     "projected": 4.2,
+     "projected": 5.2,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "at CIN",
      "player_id": 3054850,
@@ -2246,10 +2246,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 1.8
     },
     {
-     "projected": 9.6,
+     "projected": 9.8,
      "game_utc": "2026-11-30T01:20:00+00:00",
      "game": "vs LV",
      "player_id": 5081397,
@@ -2267,10 +2267,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 4.6
     },
     {
-     "projected": 11.2,
+     "projected": 0.0,
      "game_utc": "2026-11-30T01:20:00+00:00",
      "game": "vs LV",
      "player_id": 4832800,
@@ -2293,7 +2293,7 @@
      "points": 0.0
     },
     {
-     "projected": 10.3,
+     "projected": 8.7,
      "game_utc": "2026-11-27T20:00:00+00:00",
      "game": "vs DEN",
      "player_id": 17372,
@@ -2308,7 +2308,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 10.0
     },
     {
      "projected": 14.2,
@@ -2330,7 +2330,7 @@
      "points": 0.0
     },
     {
-     "projected": 6.9,
+     "projected": 6.7,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs TEN",
      "player_id": -16030,
@@ -2345,7 +2345,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 2.0
     },
     {
      "projected": 10.5,
@@ -2364,10 +2364,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 10.0
     },
     {
-     "projected": 6.4,
+     "projected": 8.0,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs NO",
      "player_id": 3116164,
@@ -2385,12 +2385,12 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 1.6
     }
    ]
   },
   "4": {
-   "points": -1.0,
+   "points": 92.3,
    "players": [
     {
      "projected": 16.8,
@@ -2412,10 +2412,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 11.4
     },
     {
-     "projected": 13.7,
+     "projected": 14.0,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs NO",
      "player_id": 4362238,
@@ -2433,7 +2433,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 3.5
     },
     {
      "projected": 8.3,
@@ -2457,7 +2457,7 @@
      "points": -1.0
     },
     {
-     "projected": 10.9,
+     "projected": 9.9,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "at CIN",
      "player_id": 4239996,
@@ -2475,10 +2475,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 9.4
     },
     {
-     "projected": 22.0,
+     "projected": 21.9,
      "game_utc": "2026-11-29T21:25:00+00:00",
      "game": "at ARI",
      "player_id": 4426348,
@@ -2494,10 +2494,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 7.1
     },
     {
-     "projected": 3.7,
+     "projected": 3.5,
      "game_utc": "2026-11-27T20:00:00+00:00",
      "game": "vs DEN",
      "player_id": 4035687,
@@ -2516,10 +2516,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 1.2
     },
     {
-     "projected": 4.4,
+     "projected": 4.2,
      "game_utc": "2026-11-26T01:00:00+00:00",
      "game": "at LAR",
      "player_id": 4429023,
@@ -2540,7 +2540,7 @@
      "points": 2.1
     },
     {
-     "projected": 10.6,
+     "projected": 12.1,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs TEN",
      "player_id": 3916433,
@@ -2559,7 +2559,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 9.0
     },
     {
      "projected": 10.6,
@@ -2581,10 +2581,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 10.1
     },
     {
-     "projected": 15.3,
+     "projected": 14.7,
      "game_utc": "2026-11-26T01:00:00+00:00",
      "game": "vs GB",
      "player_id": 12483,
@@ -2621,10 +2621,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 15.8
     },
     {
-     "projected": 6.7,
+     "projected": 6.5,
      "game_utc": "2026-11-30T01:20:00+00:00",
      "game": "vs LV",
      "player_id": -16005,
@@ -2639,7 +2639,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 9.0
     },
     {
      "projected": 7.0,
@@ -2661,10 +2661,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 2.3
     },
     {
-     "projected": 7.3,
+     "projected": 7.2,
      "game_utc": "2026-11-29T21:05:00+00:00",
      "game": "at LAC",
      "player_id": 4427095,
@@ -2683,7 +2683,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 3.0
     },
     {
      "projected": 3.1,
@@ -2704,10 +2704,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 2.9
     },
     {
-     "projected": 7.6,
+     "projected": 8.8,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs BAL",
      "player_id": 4366031,
@@ -2726,7 +2726,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 8.4
     },
     {
      "projected": 5.9,
@@ -2765,10 +2765,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 11.0
     },
     {
-     "projected": 7.5,
+     "projected": 7.4,
      "game_utc": "2026-11-29T21:25:00+00:00",
      "game": "vs SEA",
      "player_id": -16025,
@@ -2783,15 +2783,15 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 16.0
     }
    ]
   },
   "2": {
-   "points": 86.5,
+   "points": 157.34,
    "players": [
     {
-     "projected": 23.4,
+     "projected": 23.9,
      "game_utc": "2026-11-26T18:00:00+00:00",
      "game": "vs CHI",
      "player_id": 4429795,
@@ -2831,10 +2831,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 13.2
     },
     {
-     "projected": 16.0,
+     "projected": 15.9,
      "game_utc": "2026-11-26T21:30:00+00:00",
      "game": "vs PHI",
      "player_id": 4361579,
@@ -2877,7 +2877,7 @@
      "points": 0.0
     },
     {
-     "projected": 12.9,
+     "projected": 12.8,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "at JAX",
      "player_id": 3916148,
@@ -2895,10 +2895,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 11.7
     },
     {
-     "projected": 8.4,
+     "projected": 8.1,
      "game_utc": "2026-11-27T20:00:00+00:00",
      "game": "vs DEN",
      "player_id": 4047650,
@@ -2917,7 +2917,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 11.1
     },
     {
      "projected": 6.3,
@@ -2941,7 +2941,7 @@
      "points": 1.4
     },
     {
-     "projected": 10.4,
+     "projected": 10.6,
      "game_utc": "2026-11-26T21:30:00+00:00",
      "game": "vs PHI",
      "player_id": 3953687,
@@ -2959,7 +2959,7 @@
      "points": 9.0
     },
     {
-     "projected": 5.7,
+     "projected": 5.8,
      "game_utc": "2026-11-27T20:00:00+00:00",
      "game": "at PIT",
      "player_id": -16007,
@@ -2974,7 +2974,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 8.0
     },
     {
      "projected": 0.0,
@@ -2999,7 +2999,7 @@
      "points": 0.0
     },
     {
-     "projected": 16.9,
+     "projected": 17.0,
      "game_utc": "2026-11-26T18:00:00+00:00",
      "game": "vs CHI",
      "player_id": 3046779,
@@ -3018,7 +3018,7 @@
      "points": 15.82
     },
     {
-     "projected": 6.9,
+     "projected": 7.5,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs TEN",
      "player_id": 4430539,
@@ -3036,7 +3036,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 8.3
     },
     {
      "projected": 6.6,
@@ -3077,10 +3077,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 9.24
     },
     {
-     "projected": 6.3,
+     "projected": 8.8,
      "game_utc": "2026-11-29T21:05:00+00:00",
      "game": "vs NE",
      "player_id": 4430968,
@@ -3098,7 +3098,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 5.4
     },
     {
      "projected": 9.0,
@@ -3121,10 +3121,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 6.4
     },
     {
-     "projected": 4.8,
+     "projected": 4.6,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs NYJ",
      "player_id": -16015,
@@ -3139,10 +3139,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 4.0
     },
     {
-     "projected": 8.7,
+     "projected": 9.3,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "at MIA",
      "player_id": 4597500,
@@ -3161,12 +3161,12 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 14.0
     }
    ]
   },
   "8": {
-   "points": 36.0,
+   "points": 111.02,
    "players": [
     {
      "projected": 13.5,
@@ -3190,16 +3190,16 @@
      "points": 19.0
     },
     {
-     "projected": 12.4,
+     "projected": 0.0,
      "game_utc": "2026-11-30T01:20:00+00:00",
      "game": "at CLE",
      "player_id": 4432665,
      "name": "Brock Bowers",
      "position": "TE",
      "pro_team": "LV",
-     "lineup_slot_id": 6,
-     "lineup_slot": "TE",
-     "started": true,
+     "lineup_slot_id": 20,
+     "lineup_slot": "BE",
+     "started": false,
      "eligible_slots": [
       5,
       6,
@@ -3230,10 +3230,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 9.7
     },
     {
-     "projected": 14.6,
+     "projected": 15.0,
      "game_utc": "2026-11-30T01:20:00+00:00",
      "game": "vs LV",
      "player_id": 4685702,
@@ -3251,7 +3251,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 7.6
     },
     {
      "projected": 10.5,
@@ -3276,7 +3276,7 @@
      "points": 6.0
     },
     {
-     "projected": 15.5,
+     "projected": 0.0,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs TEN",
      "player_id": 4432620,
@@ -3298,7 +3298,7 @@
      "points": 0.0
     },
     {
-     "projected": 12.8,
+     "projected": 13.2,
      "game_utc": "2026-11-26T01:00:00+00:00",
      "game": "vs GB",
      "player_id": 4429096,
@@ -3335,10 +3335,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 16.42
     },
     {
-     "projected": 15.1,
+     "projected": 14.2,
      "game_utc": "2026-11-27T20:00:00+00:00",
      "game": "at PIT",
      "player_id": 4702555,
@@ -3357,32 +3357,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 11.2
     },
     {
-     "projected": 6.8,
-     "game_utc": "2026-11-30T01:20:00+00:00",
-     "game": "at CLE",
-     "player_id": 4686658,
-     "name": "Mike Washington Jr.",
-     "position": "RB",
-     "pro_team": "LV",
-     "lineup_slot_id": 20,
-     "lineup_slot": "BE",
-     "started": false,
-     "eligible_slots": [
-      25,
-      2,
-      3,
-      23,
-      7,
-      20,
-      21
-     ],
-     "points": 0.0
-    },
-    {
-     "projected": 1.3,
+     "projected": 1.2,
      "game_utc": "2026-11-27T01:20:00+00:00",
      "game": "vs KC",
      "player_id": 4429501,
@@ -3403,7 +3381,7 @@
      "points": 0.6
     },
     {
-     "projected": 6.1,
+     "projected": 5.9,
      "game_utc": "2026-11-27T20:00:00+00:00",
      "game": "vs DEN",
      "player_id": 4361411,
@@ -3421,19 +3399,19 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 0.6
     },
     {
-     "projected": 10.3,
+     "projected": 9.6,
      "game_utc": "2026-11-29T21:05:00+00:00",
      "game": "vs NE",
      "player_id": 4612826,
      "name": "Ladd McConkey",
      "position": "WR",
      "pro_team": "LAC",
-     "lineup_slot_id": 4,
-     "lineup_slot": "WR",
-     "started": true,
+     "lineup_slot_id": 20,
+     "lineup_slot": "BE",
+     "started": false,
      "eligible_slots": [
       3,
       4,
@@ -3443,10 +3421,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 4.8
     },
     {
-     "projected": 10.3,
+     "projected": 10.1,
      "game_utc": "2026-11-27T01:20:00+00:00",
      "game": "vs KC",
      "player_id": 3917232,
@@ -3464,7 +3442,7 @@
      "points": 11.0
     },
     {
-     "projected": 5.1,
+     "projected": 4.8,
      "game_utc": "2026-11-26T01:00:00+00:00",
      "game": "at LAR",
      "player_id": 4819231,
@@ -3485,7 +3463,7 @@
      "points": 3.7
     },
     {
-     "projected": 6.2,
+     "projected": 6.0,
      "game_utc": "2026-11-26T01:00:00+00:00",
      "game": "vs GB",
      "player_id": 4605951,
@@ -3526,7 +3504,7 @@
      "points": -4.0
     },
     {
-     "projected": 7.0,
+     "projected": 6.7,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "at IND",
      "player_id": -16019,
@@ -3541,19 +3519,19 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 6.0
     },
     {
-     "projected": 5.2,
+     "projected": 10.1,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs TEN",
      "player_id": 4879194,
      "name": "Josh Cameron",
      "position": "WR",
      "pro_team": "JAX",
-     "lineup_slot_id": 20,
-     "lineup_slot": "BE",
-     "started": false,
+     "lineup_slot_id": 4,
+     "lineup_slot": "WR",
+     "started": true,
      "eligible_slots": [
       25,
       3,
@@ -3564,15 +3542,36 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 8.3
+    },
+    {
+     "projected": 5.8,
+     "game_utc": "2026-11-30T01:20:00+00:00",
+     "game": "at CLE",
+     "player_id": 4429086,
+     "name": "Michael Mayer",
+     "position": "TE",
+     "pro_team": "LV",
+     "lineup_slot_id": 6,
+     "lineup_slot": "TE",
+     "started": true,
+     "eligible_slots": [
+      5,
+      6,
+      23,
+      7,
+      20,
+      21
+     ],
+     "points": 15.8
     }
    ]
   },
   "5": {
-   "points": 29.4,
+   "points": 134.7,
    "players": [
     {
-     "projected": 17.6,
+     "projected": 17.2,
      "game_utc": "2026-11-29T21:25:00+00:00",
      "game": "at SF",
      "player_id": 4430878,
@@ -3591,7 +3590,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 23.3
     },
     {
      "projected": 13.5,
@@ -3637,16 +3636,16 @@
      "points": 9.2
     },
     {
-     "projected": 13.2,
+     "projected": 0.0,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs NO",
      "player_id": 4239993,
      "name": "Tee Higgins",
      "position": "WR",
      "pro_team": "CIN",
-     "lineup_slot_id": 4,
-     "lineup_slot": "WR",
-     "started": true,
+     "lineup_slot_id": 20,
+     "lineup_slot": "BE",
+     "started": false,
      "eligible_slots": [
       3,
       4,
@@ -3659,7 +3658,7 @@
      "points": 0.0
     },
     {
-     "projected": 11.5,
+     "projected": 11.6,
      "game_utc": "2026-11-29T21:05:00+00:00",
      "game": "at LAC",
      "player_id": 4569173,
@@ -3677,10 +3676,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 40.0
     },
     {
-     "projected": 7.1,
+     "projected": 6.8,
      "game_utc": "2026-11-26T01:00:00+00:00",
      "game": "at LAR",
      "player_id": 4572680,
@@ -3701,16 +3700,16 @@
      "points": 1.9
     },
     {
-     "projected": 18.8,
+     "projected": 0.0,
      "game_utc": "2026-11-29T21:25:00+00:00",
      "game": "vs SEA",
      "player_id": 4361741,
      "name": "Brock Purdy",
      "position": "QB",
      "pro_team": "SF",
-     "lineup_slot_id": 0,
-     "lineup_slot": "QB",
-     "started": true,
+     "lineup_slot_id": 21,
+     "lineup_slot": "IR",
+     "started": false,
      "eligible_slots": [
       0,
       7,
@@ -3720,16 +3719,16 @@
      "points": 0.0
     },
     {
-     "projected": 9.7,
+     "projected": 10.3,
      "game_utc": "2026-11-30T01:20:00+00:00",
      "game": "vs LV",
      "player_id": 4870653,
      "name": "KC Concepcion",
      "position": "WR",
      "pro_team": "CLE",
-     "lineup_slot_id": 20,
-     "lineup_slot": "BE",
-     "started": false,
+     "lineup_slot_id": 4,
+     "lineup_slot": "WR",
+     "started": true,
      "eligible_slots": [
       25,
       3,
@@ -3740,7 +3739,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 8.8
     },
     {
      "projected": 6.5,
@@ -3764,7 +3763,7 @@
      "points": 2.3
     },
     {
-     "projected": 7.9,
+     "projected": 7.5,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "at CIN",
      "player_id": 4880281,
@@ -3784,10 +3783,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 5.3
     },
     {
-     "projected": 16.2,
+     "projected": 16.3,
      "game_utc": "2026-11-27T01:20:00+00:00",
      "game": "at BUF",
      "player_id": 4832955,
@@ -3809,7 +3808,7 @@
      "points": 17.6
     },
     {
-     "projected": 6.5,
+     "projected": 6.3,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs ATL",
      "player_id": -16016,
@@ -3824,7 +3823,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 17.0
     },
     {
      "projected": 13.0,
@@ -3834,9 +3833,9 @@
      "name": "Ollie Gordon II",
      "position": "RB",
      "pro_team": "MIA",
-     "lineup_slot_id": 23,
-     "lineup_slot": "FLEX",
-     "started": true,
+     "lineup_slot_id": 20,
+     "lineup_slot": "BE",
+     "started": false,
      "eligible_slots": [
       2,
       3,
@@ -3845,7 +3844,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 14.8
     },
     {
      "projected": 11.0,
@@ -3863,7 +3862,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 4.0
     },
     {
      "projected": 9.8,
@@ -3881,7 +3880,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 17.0
     },
     {
      "projected": 10.8,
@@ -3902,10 +3901,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 14.7
     },
     {
-     "projected": 6.5,
+     "projected": 6.1,
      "game_utc": "2026-12-01T01:15:00+00:00",
      "game": "vs CAR",
      "player_id": -16027,
@@ -3923,28 +3922,49 @@
      "points": 0.0
     },
     {
-     "projected": 19.9,
+     "projected": 19.0,
      "game_utc": "2026-11-30T01:20:00+00:00",
      "game": "vs LV",
      "player_id": 3122840,
      "name": "Deshaun Watson",
      "position": "QB",
      "pro_team": "CLE",
-     "lineup_slot_id": 20,
-     "lineup_slot": "BE",
-     "started": false,
+     "lineup_slot_id": 0,
+     "lineup_slot": "QB",
+     "started": true,
      "eligible_slots": [
       0,
       7,
       20,
       21
      ],
-     "points": 0.0
+     "points": 17.4
+    },
+    {
+     "projected": 15.3,
+     "game_utc": "2026-11-29T18:00:00+00:00",
+     "game": "vs TEN",
+     "player_id": 4362619,
+     "name": "Chris Rodriguez Jr.",
+     "position": "RB",
+     "pro_team": "JAX",
+     "lineup_slot_id": 23,
+     "lineup_slot": "FLEX",
+     "started": true,
+     "eligible_slots": [
+      2,
+      3,
+      23,
+      7,
+      20,
+      21
+     ],
+     "points": 21.8
     }
    ]
   },
   "3": {
-   "points": 17.16,
+   "points": 114.76,
    "players": [
     {
      "projected": 16.1,
@@ -3965,7 +3985,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 25.3
     },
     {
      "projected": 0.0,
@@ -4008,10 +4028,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 15.7
     },
     {
-     "projected": 17.5,
+     "projected": 0.0,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs TEN",
      "player_id": 4882093,
@@ -4032,7 +4052,7 @@
      "points": 0.0
     },
     {
-     "projected": 12.4,
+     "projected": 10.8,
      "game_utc": "2026-11-29T21:25:00+00:00",
      "game": "vs SEA",
      "player_id": 16737,
@@ -4051,10 +4071,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 4.9
     },
     {
-     "projected": 6.1,
+     "projected": 5.8,
      "game_utc": "2026-11-27T20:00:00+00:00",
      "game": "at PIT",
      "player_id": 3128429,
@@ -4073,7 +4093,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 0.9
     },
     {
      "projected": 8.9,
@@ -4119,7 +4139,7 @@
      "points": 0.0
     },
     {
-     "projected": 17.6,
+     "projected": 17.3,
      "game_utc": "2026-11-27T01:20:00+00:00",
      "game": "at BUF",
      "player_id": 3139477,
@@ -4138,7 +4158,7 @@
      "points": 7.16
     },
     {
-     "projected": 5.5,
+     "projected": 5.4,
      "game_utc": "2026-11-27T01:20:00+00:00",
      "game": "at BUF",
      "player_id": 4683062,
@@ -4178,7 +4198,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 16.1
     },
     {
      "projected": 4.3,
@@ -4200,10 +4220,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 1.4
     },
     {
-     "projected": 6.4,
+     "projected": 6.7,
      "game_utc": "2026-11-27T20:00:00+00:00",
      "game": "vs DEN",
      "player_id": -16023,
@@ -4218,7 +4238,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 26.0
     },
     {
      "projected": 0.0,
@@ -4240,7 +4260,7 @@
      "points": 0.0
     },
     {
-     "projected": 5.6,
+     "projected": 5.2,
      "game_utc": "2026-11-29T21:05:00+00:00",
      "game": "vs NE",
      "player_id": 4686612,
@@ -4259,10 +4279,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 8.7
     },
     {
-     "projected": 7.2,
+     "projected": 5.9,
      "game_utc": "2026-11-26T01:00:00+00:00",
      "game": "at LAR",
      "player_id": 4869461,
@@ -4302,7 +4322,7 @@
      "points": 0.0
     },
     {
-     "projected": 7.9,
+     "projected": 7.8,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "at HOU",
      "player_id": 4038441,
@@ -4320,10 +4340,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 13.5
     },
     {
-     "projected": 7.6,
+     "projected": 8.2,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs BAL",
      "player_id": 4686422,
@@ -4342,12 +4362,12 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 1.6
     }
    ]
   },
   "11": {
-   "points": 94.8,
+   "points": 136.82,
    "players": [
     {
      "projected": 0.0,
@@ -4394,7 +4414,7 @@
      "points": 0.0
     },
     {
-     "projected": 15.1,
+     "projected": 15.4,
      "game_utc": "2026-11-26T01:00:00+00:00",
      "game": "vs GB",
      "player_id": 4430737,
@@ -4415,7 +4435,7 @@
      "points": 14.5
     },
     {
-     "projected": 12.7,
+     "projected": 12.8,
      "game_utc": "2026-11-26T18:00:00+00:00",
      "game": "at DET",
      "player_id": 4259545,
@@ -4458,7 +4478,7 @@
      "points": 23.7
     },
     {
-     "projected": 9.0,
+     "projected": 9.4,
      "game_utc": "2026-11-30T01:20:00+00:00",
      "game": "vs LV",
      "player_id": 5083076,
@@ -4476,10 +4496,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 7.9
     },
     {
-     "projected": 11.3,
+     "projected": 10.8,
      "game_utc": "2026-11-26T01:00:00+00:00",
      "game": "at LAR",
      "player_id": 4248528,
@@ -4522,7 +4542,7 @@
      "points": 0.0
     },
     {
-     "projected": 13.6,
+     "projected": 13.0,
      "game_utc": "2026-11-26T01:00:00+00:00",
      "game": "at LAR",
      "player_id": 4701936,
@@ -4566,7 +4586,7 @@
      "points": 0.0
     },
     {
-     "projected": 10.7,
+     "projected": 10.6,
      "game_utc": "2026-11-29T21:25:00+00:00",
      "game": "at SF",
      "player_id": 4426385,
@@ -4584,7 +4604,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 8.5
     },
     {
      "projected": 7.8,
@@ -4605,7 +4625,7 @@
      "points": 12.0
     },
     {
-     "projected": 7.7,
+     "projected": 8.1,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "vs NO",
      "player_id": 3116389,
@@ -4623,10 +4643,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 6.4
     },
     {
-     "projected": 6.5,
+     "projected": 6.9,
      "game_utc": "2026-11-30T01:20:00+00:00",
      "game": "at CLE",
      "player_id": 4428718,
@@ -4645,7 +4665,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 2.9
     },
     {
      "projected": 7.6,
@@ -4666,10 +4686,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 7.9
     },
     {
-     "projected": 7.9,
+     "projected": 7.1,
      "game_utc": "2026-11-30T01:20:00+00:00",
      "game": "at CLE",
      "player_id": 4249087,
@@ -4684,7 +4704,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 13.0
     },
     {
      "projected": 16.5,
@@ -4703,7 +4723,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 12.62
     },
     {
      "projected": 7.5,
@@ -4724,10 +4744,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 4.8
     },
     {
-     "projected": 5.6,
+     "projected": 5.5,
      "game_utc": "2026-11-29T18:00:00+00:00",
      "game": "at JAX",
      "player_id": 4883647,
@@ -4746,7 +4766,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 9.8
     }
    ]
   }
