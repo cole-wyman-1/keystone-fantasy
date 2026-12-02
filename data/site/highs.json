@@ -681,6 +681,68 @@
 "points":148.5,
 "team_id":12
 }
+},
+{
+"week":12,
+"per_league":{
+"EMP":{
+"slot_id":"EMP-05",
+"owner":"Bradley Hart",
+"team_name":"Synergistic optimization",
+"points":154.34,
+"team_id":10
+},
+"GOT":{
+"slot_id":"GOT-09",
+"owner":"Julian Kurtzman",
+"team_name":"Julian's Scary Team",
+"points":164.84,
+"team_id":4
+},
+"BEA":{
+"slot_id":"BEA-11",
+"owner":"Prateek Mehta",
+"team_name":"Prateek's Perfect Team",
+"points":163.42,
+"team_id":9
+},
+"HAR":{
+"slot_id":"HAR-05",
+"owner":"Jin Paik",
+"team_name":"Little Giants",
+"points":142.94,
+"team_id":6
+},
+"ALC":{
+"slot_id":"ALC-04",
+"owner":"Akshay Goel",
+"team_name":"First and Goel",
+"points":172.34,
+"team_id":7
+},
+"ALL":{
+"slot_id":"ALL-05",
+"owner":"Ben Klopack",
+"team_name":"ben's Brilliant Team",
+"points":170.84,
+"team_id":12
+},
+"C2C":{
+"slot_id":"C2C-05",
+"owner":"Terrence Dai",
+"team_name":"The Hypothetical Monopolists",
+"points":155.0,
+"team_id":6
+}
+},
+"overall":{
+"league_code":"ALC",
+"slot_id":"ALC-04",
+"owner":"Akshay Goel",
+"team_name":"First and Goel",
+"points":172.34,
+"team_id":7
+}
 }
 ],
 "leaderboard":[
@@ -689,7 +751,7 @@
 "owner":"Bradley Hart",
 "league_code":"EMP",
 "team_name":"Synergistic optimization",
-"count":5
+"count":6
 },
 {
 "slot_id":"GOT-01",
@@ -713,10 +775,24 @@
 "count":4
 },
 {
+"slot_id":"GOT-09",
+"owner":"Julian Kurtzman",
+"league_code":"GOT",
+"team_name":"Julian's Scary Team",
+"count":3
+},
+{
 "slot_id":"HAR-07",
 "owner":"Caroline Scala",
 "league_code":"HAR",
 "team_name":"Sunday Scaries",
+"count":3
+},
+{
+"slot_id":"ALL-05",
+"owner":"Ben Klopack",
+"league_code":"ALL",
+"team_name":"ben's Brilliant Team",
 "count":3
 },
 {
@@ -734,10 +810,10 @@
 "count":2
 },
 {
-"slot_id":"GOT-09",
-"owner":"Julian Kurtzman",
-"league_code":"GOT",
-"team_name":"Julian's Scary Team",
+"slot_id":"BEA-11",
+"owner":"Prateek Mehta",
+"league_code":"BEA",
+"team_name":"Prateek's Perfect Team",
 "count":2
 },
 {
@@ -752,6 +828,13 @@
 "owner":"Ranmit Pantle",
 "league_code":"HAR",
 "team_name":"Ranmit's Rudderless Randos",
+"count":2
+},
+{
+"slot_id":"HAR-05",
+"owner":"Jin Paik",
+"league_code":"HAR",
+"team_name":"Little Giants",
 "count":2
 },
 {
@@ -797,13 +880,6 @@
 "count":2
 },
 {
-"slot_id":"ALL-05",
-"owner":"Ben Klopack",
-"league_code":"ALL",
-"team_name":"ben's Brilliant Team",
-"count":2
-},
-{
 "slot_id":"ALL-08",
 "owner":"Andre Costa",
 "league_code":"ALL",
@@ -822,6 +898,13 @@
 "owner":"Rich Riley",
 "league_code":"C2C",
 "team_name":"Rich's Rowdy Team",
+"count":2
+},
+{
+"slot_id":"C2C-05",
+"owner":"Terrence Dai",
+"league_code":"C2C",
+"team_name":"The Hypothetical Monopolists",
 "count":2
 },
 {
@@ -864,13 +947,6 @@
 "owner":"Ashutosh Bajpai",
 "league_code":"GOT",
 "team_name":"Ashutosh's Astounding Team",
-"count":1
-},
-{
-"slot_id":"BEA-11",
-"owner":"Prateek Mehta",
-"league_code":"BEA",
-"team_name":"Prateek's Perfect Team",
 "count":1
 },
 {
@@ -937,17 +1013,17 @@
 "count":1
 },
 {
-"slot_id":"HAR-05",
-"owner":"Jin Paik",
-"league_code":"HAR",
-"team_name":"Little Giants",
-"count":1
-},
-{
 "slot_id":"ALC-09",
 "owner":"Sam Hoffman",
 "league_code":"ALC",
 "team_name":"Sam's Calling for Hikes",
+"count":1
+},
+{
+"slot_id":"ALC-04",
+"owner":"Akshay Goel",
+"league_code":"ALC",
+"team_name":"First and Goel",
 "count":1
 },
 {
@@ -990,13 +1066,6 @@
 "owner":"ManYee Yu",
 "league_code":"C2C",
 "team_name":"Touch base in the end zone",
-"count":1
-},
-{
-"slot_id":"C2C-05",
-"owner":"Terrence Dai",
-"league_code":"C2C",
-"team_name":"The Hypothetical Monopolists",
 "count":1
 }
 ]

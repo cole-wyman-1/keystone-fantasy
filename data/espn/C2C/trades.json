@@ -1,5 +1,55 @@
 [
  {
+  "id": "c830b984-30e9-4fa2-8930-a31e11de1106",
+  "status": "CANCELED",
+  "status_label": "canceled",
+  "proposed_utc": "2026-12-01T17:40:45+00:00",
+  "processed_utc": null,
+  "scoring_period": 13,
+  "proposer_team_id": 7,
+  "team_ids": [
+   5,
+   7
+  ],
+  "moves": [
+   {
+    "player_id": 4685278,
+    "from_team_id": 7,
+    "to_team_id": 5
+   },
+   {
+    "player_id": 4431492,
+    "from_team_id": 7,
+    "to_team_id": 5
+   },
+   {
+    "player_id": 4431299,
+    "from_team_id": 7,
+    "to_team_id": 5
+   },
+   {
+    "player_id": 4685247,
+    "from_team_id": 7,
+    "to_team_id": 5
+   },
+   {
+    "player_id": 4360939,
+    "from_team_id": 7,
+    "to_team_id": 5
+   },
+   {
+    "player_id": 4241389,
+    "from_team_id": 5,
+    "to_team_id": 7
+   },
+   {
+    "player_id": 16737,
+    "from_team_id": 5,
+    "to_team_id": 7
+   }
+  ]
+ },
+ {
   "id": "8fbab8b6-ba42-4d36-ba0a-0397573b3ed6",
   "status": "CANCELED",
   "status_label": "canceled",

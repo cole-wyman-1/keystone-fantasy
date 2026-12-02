@@ -1,96 +1,96 @@
 {
  "scoring_period": 12,
  "matchup_period": 12,
- "complete": false,
- "fetched_utc": "2026-11-30T22:30:24+00:00",
+ "complete": true,
+ "fetched_utc": "2026-12-02T06:53:23+00:00",
  "matchups": [
   {
-   "home_win_prob": 0.99,
-   "away_win_prob": 0.01,
-   "home_projected": 172.34,
-   "away_projected": 56.85,
+   "home_win_prob": null,
+   "away_win_prob": null,
+   "home_projected": null,
+   "away_projected": null,
    "matchup_id": 67,
    "matchup_period": 12,
    "home_team_id": 7,
    "away_team_id": 10,
    "home_points": 172.34,
-   "away_points": 52.16,
-   "winner": "UNDECIDED",
+   "away_points": 58.56,
+   "winner": "HOME",
    "playoff_tier": "NONE",
    "is_bye": false
   },
   {
-   "home_win_prob": 0.0,
-   "away_win_prob": 1.0,
-   "home_projected": 91.64,
-   "away_projected": 104.04,
+   "home_win_prob": null,
+   "away_win_prob": null,
+   "home_projected": null,
+   "away_projected": null,
    "matchup_id": 68,
    "matchup_period": 12,
    "home_team_id": 6,
    "away_team_id": 9,
    "home_points": 91.64,
    "away_points": 104.04,
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "playoff_tier": "NONE",
    "is_bye": false
   },
   {
-   "home_win_prob": 0.59,
-   "away_win_prob": 0.41,
-   "home_projected": 110.86,
-   "away_projected": 106.08,
+   "home_win_prob": null,
+   "away_win_prob": null,
+   "home_projected": null,
+   "away_projected": null,
    "matchup_id": 69,
    "matchup_period": 12,
    "home_team_id": 1,
    "away_team_id": 12,
-   "home_points": 95.02,
-   "away_points": 61.9,
-   "winner": "UNDECIDED",
+   "home_points": 112.72,
+   "away_points": 149.5,
+   "winner": "AWAY",
    "playoff_tier": "NONE",
    "is_bye": false
   },
   {
-   "home_win_prob": 0.0,
-   "away_win_prob": 1.0,
-   "home_projected": 92.3,
-   "away_projected": 157.34,
+   "home_win_prob": null,
+   "away_win_prob": null,
+   "home_projected": null,
+   "away_projected": null,
    "matchup_id": 70,
    "matchup_period": 12,
    "home_team_id": 4,
    "away_team_id": 2,
    "home_points": 92.3,
    "away_points": 157.34,
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "playoff_tier": "NONE",
    "is_bye": false
   },
   {
-   "home_win_prob": 0.0,
-   "away_win_prob": 1.0,
-   "home_projected": 111.02,
-   "away_projected": 134.7,
+   "home_win_prob": null,
+   "away_win_prob": null,
+   "home_projected": null,
+   "away_projected": null,
    "matchup_id": 71,
    "matchup_period": 12,
    "home_team_id": 8,
    "away_team_id": 5,
    "home_points": 111.02,
    "away_points": 134.7,
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "playoff_tier": "NONE",
    "is_bye": false
   },
   {
-   "home_win_prob": 0.0,
-   "away_win_prob": 1.0,
-   "home_projected": 114.76,
-   "away_projected": 136.82,
+   "home_win_prob": null,
+   "away_win_prob": null,
+   "home_projected": null,
+   "away_projected": null,
    "matchup_id": 72,
    "matchup_period": 12,
    "home_team_id": 3,
    "away_team_id": 11,
    "home_points": 114.76,
    "away_points": 136.82,
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "playoff_tier": "NONE",
    "is_bye": false
   }
@@ -354,7 +354,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 25.2
     },
     {
      "projected": 6.0,
@@ -479,7 +479,7 @@
    ]
   },
   "10": {
-   "points": 52.16,
+   "points": 58.56,
    "players": [
     {
      "projected": 16.1,
@@ -563,7 +563,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 6.4
     },
     {
      "projected": 9.9,
@@ -1615,7 +1615,7 @@
    ]
   },
   "1": {
-   "points": 95.02,
+   "points": 112.72,
    "players": [
     {
      "projected": 13.0,
@@ -1701,7 +1701,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 10.7
     },
     {
      "projected": 7.7,
@@ -1786,7 +1786,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 4.3
     },
     {
      "projected": 1.5,
@@ -1986,12 +1986,12 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 7.0
     }
    ]
   },
   "12": {
-   "points": 61.9,
+   "points": 149.5,
    "players": [
     {
      "projected": 19.6,
@@ -2078,7 +2078,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 16.9
     },
     {
      "projected": 19.5,
@@ -2099,7 +2099,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 28.7
     },
     {
      "projected": 7.1,
@@ -2182,7 +2182,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 42.0
     },
     {
      "projected": 0.0,
@@ -2327,7 +2327,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 20.16
     },
     {
      "projected": 6.7,
@@ -2747,7 +2747,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 1.9
     },
     {
      "projected": 10.2,
@@ -3919,7 +3919,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": -4.0
     },
     {
      "projected": 19.0,
@@ -4302,12 +4302,12 @@
     },
     {
      "projected": 0.0,
-     "game_utc": "2026-11-26T21:30:00+00:00",
-     "game": "at DAL",
+     "game_utc": null,
+     "game": null,
      "player_id": 4241555,
      "name": "Elijah Mitchell",
      "position": "RB",
-     "pro_team": "PHI",
+     "pro_team": "FA",
      "lineup_slot_id": 20,
      "lineup_slot": "BE",
      "started": false,

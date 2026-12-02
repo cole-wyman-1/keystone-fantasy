@@ -2059,7 +2059,7 @@
 },
 "12":{
 "week":12,
-"complete":false,
+"complete":true,
 "matchups":[
 {
 "key":"emp-w12-67",
@@ -2070,9 +2070,9 @@
 "team_name":"Kelton's Deluxe Team",
 "abbrev":"KDT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/11.svg",
-"points":10.74,
-"bench_points":23.3,
-"optimal_points":31.5
+"points":15.04,
+"bench_points":38.22,
+"optimal_points":47.12
 },
 "away":{
 "team_id":6,
@@ -2085,8 +2085,8 @@
 "bench_points":23.4,
 "optimal_points":123.44
 },
-"winner":"UNDECIDED",
-"margin":102.6,
+"winner":"AWAY",
+"margin":98.3,
 "playoff_tier":"NONE"
 },
 {
@@ -2113,7 +2113,7 @@
 "bench_points":44.92,
 "optimal_points":150.94
 },
-"winner":"UNDECIDED",
+"winner":"HOME",
 "margin":17.9,
 "playoff_tier":"NONE"
 },
@@ -2126,9 +2126,9 @@
 "team_name":"Aussie Aussie Aussie Oi Oi Oi",
 "abbrev":"MMT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/12.svg",
-"points":93.5,
-"bench_points":26.2,
-"optimal_points":112.6
+"points":89.5,
+"bench_points":73.46,
+"optimal_points":146.46
 },
 "away":{
 "team_id":11,
@@ -2141,8 +2141,8 @@
 "bench_points":41.76,
 "optimal_points":109.54
 },
-"winner":"UNDECIDED",
-"margin":11.06,
+"winner":"HOME",
+"margin":7.06,
 "playoff_tier":"NONE"
 },
 {
@@ -2166,10 +2166,10 @@
 "abbrev":"TGSE",
 "logo":"https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/2bd94100-ab8e-11f1-9afc-5feb43d211a1",
 "points":76.2,
-"bench_points":13.4,
+"bench_points":19.8,
 "optimal_points":83.0
 },
-"winner":"UNDECIDED",
+"winner":"HOME",
 "margin":70.32,
 "playoff_tier":"NONE"
 },
@@ -2182,9 +2182,9 @@
 "team_name":"Drake and Goff",
 "abbrev":"DAG",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/1.svg",
-"points":103.42,
+"points":114.12,
 "bench_points":10.7,
-"optimal_points":106.32
+"optimal_points":114.72
 },
 "away":{
 "team_id":12,
@@ -2193,12 +2193,12 @@
 "team_name":"Victoire's Spirited Team",
 "abbrev":"VST",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/18.svg",
-"points":132.2,
+"points":149.1,
 "bench_points":54.32,
-"optimal_points":166.0
+"optimal_points":178.0
 },
-"winner":"UNDECIDED",
-"margin":28.78,
+"winner":"AWAY",
+"margin":34.98,
 "playoff_tier":"NONE"
 },
 {
@@ -2211,8 +2211,8 @@
 "abbrev":"SO1D",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/4.svg",
 "points":93.4,
-"bench_points":42.4,
-"optimal_points":108.1
+"bench_points":71.1,
+"optimal_points":124.3
 },
 "away":{
 "team_id":1,
@@ -2221,12 +2221,199 @@
 "team_name":"Manhattan Elitists",
 "abbrev":"NYC",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
-"points":74.82,
+"points":116.82,
 "bench_points":33.6,
-"optimal_points":97.42
+"optimal_points":132.62
+},
+"winner":"AWAY",
+"margin":23.42,
+"playoff_tier":"NONE"
+}
+],
+"high":{
+"slot_id":"EMP-05",
+"owner":"Bradley Hart",
+"team_name":"Synergistic optimization",
+"points":154.34,
+"team_id":10
+},
+"low":{
+"slot_id":"EMP-07",
+"owner":"Kelton Berry",
+"team_name":"Kelton's Deluxe Team",
+"points":15.04
+}
+},
+"13":{
+"week":13,
+"complete":false,
+"matchups":[
+{
+"key":"emp-w13-73",
+"home":{
+"team_id":10,
+"slot_id":"EMP-05",
+"owner":"Bradley Hart",
+"team_name":"Synergistic optimization",
+"abbrev":"SYNG",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/8.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":7,
+"slot_id":"EMP-07",
+"owner":"Kelton Berry",
+"team_name":"Kelton's Deluxe Team",
+"abbrev":"KDT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/11.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
 },
 "winner":"UNDECIDED",
-"margin":18.58,
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"emp-w13-74",
+"home":{
+"team_id":6,
+"slot_id":"EMP-10",
+"owner":"Jacob Salant",
+"team_name":"Team Salant",
+"abbrev":"JAS",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/14.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":4,
+"slot_id":"EMP-09",
+"owner":"Matt Gates",
+"team_name":"Aussie Aussie Aussie Oi Oi Oi",
+"abbrev":"MMT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/12.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"emp-w13-75",
+"home":{
+"team_id":2,
+"slot_id":"EMP-03",
+"owner":"Druv Murthy",
+"team_name":"Druv's Daring Team",
+"abbrev":"DDT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/19.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":3,
+"slot_id":"EMP-06",
+"owner":"Ben Feldman",
+"team_name":"Benjamin's Best Team",
+"abbrev":"BBT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/20.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"emp-w13-76",
+"home":{
+"team_id":11,
+"slot_id":"EMP-12",
+"owner":"Amelia Ockert",
+"team_name":"Amelia's Awesome Team",
+"abbrev":"AAT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/5.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":5,
+"slot_id":"EMP-02",
+"owner":"Anita Bushnell",
+"team_name":"Drake and Goff",
+"abbrev":"DAG",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/1.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"emp-w13-77",
+"home":{
+"team_id":8,
+"slot_id":"EMP-01",
+"owner":"Prajeet Sarker",
+"team_name":"TheGenoSmithExperience",
+"abbrev":"TGSE",
+"logo":"https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/2bd94100-ab8e-11f1-9afc-5feb43d211a1",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":9,
+"slot_id":"EMP-04",
+"owner":"Zach Macdonald",
+"team_name":"System of a 1st Down",
+"abbrev":"SO1D",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/4.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"emp-w13-78",
+"home":{
+"team_id":12,
+"slot_id":"EMP-11",
+"owner":"Victoire Cagniart",
+"team_name":"Victoire's Spirited Team",
+"abbrev":"VST",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/18.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":1,
+"slot_id":"EMP-08",
+"owner":"Cole Wyman",
+"team_name":"Manhattan Elitists",
+"abbrev":"NYC",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
 "playoff_tier":"NONE"
 }
 ]
@@ -4292,7 +4479,7 @@
 },
 "12":{
 "week":12,
-"complete":false,
+"complete":true,
 "matchups":[
 {
 "key":"got-w12-67",
@@ -4318,7 +4505,7 @@
 "bench_points":53.6,
 "optimal_points":122.04
 },
-"winner":"UNDECIDED",
+"winner":"AWAY",
 "margin":42.68,
 "playoff_tier":"NONE"
 },
@@ -4342,12 +4529,12 @@
 "team_name":"Key's Top-Notch Team",
 "abbrev":"KTT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
-"points":99.0,
-"bench_points":35.0,
-"optimal_points":114.2
+"points":124.2,
+"bench_points":51.9,
+"optimal_points":140.2
 },
-"winner":"UNDECIDED",
-"margin":14.82,
+"winner":"AWAY",
+"margin":10.38,
 "playoff_tier":"NONE"
 },
 {
@@ -4359,9 +4546,9 @@
 "team_name":"Sahil's Game of Throws",
 "abbrev":"SGT",
 "logo":"https://g.espncdn.com/lm-static/logo-packs/ffl/BoneHeads-ToddDetwiler/BoneHeads-10.svg",
-"points":58.9,
+"points":69.6,
 "bench_points":55.82,
-"optimal_points":101.52
+"optimal_points":107.82
 },
 "away":{
 "team_id":9,
@@ -4374,8 +4561,8 @@
 "bench_points":49.94,
 "optimal_points":168.8
 },
-"winner":"UNDECIDED",
-"margin":85.7,
+"winner":"AWAY",
+"margin":75.0,
 "playoff_tier":"NONE"
 },
 {
@@ -4388,8 +4575,8 @@
 "abbrev":"EZS",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/14.svg",
 "points":109.22,
-"bench_points":31.3,
-"optimal_points":116.2
+"bench_points":55.76,
+"optimal_points":119.56
 },
 "away":{
 "team_id":4,
@@ -4402,7 +4589,7 @@
 "bench_points":54.9,
 "optimal_points":187.84
 },
-"winner":"UNDECIDED",
+"winner":"AWAY",
 "margin":55.62,
 "playoff_tier":"NONE"
 },
@@ -4415,9 +4602,9 @@
 "team_name":"Ashutosh's Astounding Team",
 "abbrev":"AAT",
 "logo":"https://g.espncdn.com/lm-static/logo-packs/ffl/AtTheStadium-RobbHarskamp/At_The_Stadium_05.svg",
-"points":90.62,
+"points":132.62,
 "bench_points":13.3,
-"optimal_points":99.12
+"optimal_points":138.82
 },
 "away":{
 "team_id":2,
@@ -4430,8 +4617,8 @@
 "bench_points":56.7,
 "optimal_points":130.14
 },
-"winner":"UNDECIDED",
-"margin":2.98,
+"winner":"HOME",
+"margin":39.02,
 "playoff_tier":"NONE"
 },
 {
@@ -4443,9 +4630,9 @@
 "team_name":"Rohan's Rowdy Team",
 "abbrev":"RRT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/8.svg",
-"points":107.04,
+"points":135.74,
 "bench_points":19.5,
-"optimal_points":113.04
+"optimal_points":137.54
 },
 "away":{
 "team_id":8,
@@ -4458,8 +4645,195 @@
 "bench_points":48.56,
 "optimal_points":163.22
 },
+"winner":"HOME",
+"margin":12.52,
+"playoff_tier":"NONE"
+}
+],
+"high":{
+"slot_id":"GOT-09",
+"owner":"Julian Kurtzman",
+"team_name":"Julian's Scary Team",
+"points":164.84,
+"team_id":4
+},
+"low":{
+"slot_id":"GOT-05",
+"owner":"Benjamin Sango",
+"team_name":"Benjy's Pass Breakup",
+"points":56.66
+}
+},
+"13":{
+"week":13,
+"complete":false,
+"matchups":[
+{
+"key":"got-w13-73",
+"home":{
+"team_id":7,
+"slot_id":"GOT-01",
+"owner":"Alice Khayami",
+"team_name":"Bijan Mustard",
+"abbrev":"AA",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/11.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":3,
+"slot_id":"GOT-05",
+"owner":"Benjamin Sango",
+"team_name":"Benjy's Pass Breakup",
+"abbrev":"BBT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/20.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
 "winner":"UNDECIDED",
-"margin":16.18,
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"got-w13-74",
+"home":{
+"team_id":5,
+"slot_id":"GOT-11",
+"owner":"Robert Mueller",
+"team_name":"Rob-in the Win",
+"abbrev":"RTW",
+"logo":"https://g.espncdn.com/lm-static/logo-packs/core/CatsAndDogs/cats_dogs-2.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":11,
+"slot_id":"GOT-04",
+"owner":"Sahil Singh",
+"team_name":"Sahil's Game of Throws",
+"abbrev":"SGT",
+"logo":"https://g.espncdn.com/lm-static/logo-packs/ffl/BoneHeads-ToddDetwiler/BoneHeads-10.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"got-w13-75",
+"home":{
+"team_id":1,
+"slot_id":"GOT-12",
+"owner":"League Manager",
+"team_name":"Key's Top-Notch Team",
+"abbrev":"KTT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":6,
+"slot_id":"GOT-08",
+"owner":"Sloane Winters Holtzman",
+"team_name":"End Zone Sloane",
+"abbrev":"EZS",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/14.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"got-w13-76",
+"home":{
+"team_id":9,
+"slot_id":"GOT-10",
+"owner":"Bogdan Hamilton",
+"team_name":"Bogdan's Brilliant Team",
+"abbrev":"BBT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/4.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":12,
+"slot_id":"GOT-03",
+"owner":"Ashutosh Bajpai",
+"team_name":"Ashutosh's Astounding Team",
+"abbrev":"AAT",
+"logo":"https://g.espncdn.com/lm-static/logo-packs/ffl/AtTheStadium-RobbHarskamp/At_The_Stadium_05.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"got-w13-77",
+"home":{
+"team_id":4,
+"slot_id":"GOT-09",
+"owner":"Julian Kurtzman",
+"team_name":"Julian's Scary Team",
+"abbrev":"JST",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/12.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":10,
+"slot_id":"GOT-07",
+"owner":"Rohan Bhargava",
+"team_name":"Rohan's Rowdy Team",
+"abbrev":"RRT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/8.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"got-w13-78",
+"home":{
+"team_id":2,
+"slot_id":"GOT-02",
+"owner":"Santiago Castillo",
+"team_name":"Fries in the Bag",
+"abbrev":"FITB",
+"logo":"https://g.espncdn.com/lm-static/logo-packs/core/StadiumFoods-ESPN/stadium-foods_french-fries.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":8,
+"slot_id":"GOT-06",
+"owner":"Zoe Stern",
+"team_name":"Zoe's Team",
+"abbrev":"ZS",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/16.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
 "playoff_tier":"NONE"
 }
 ]
@@ -6525,7 +6899,7 @@
 },
 "12":{
 "week":12,
-"complete":false,
+"complete":true,
 "matchups":[
 {
 "key":"bea-w12-67",
@@ -6547,12 +6921,12 @@
 "team_name":"Sylee's Super Team",
 "abbrev":"SST",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/11.svg",
-"points":95.6,
+"points":112.5,
 "bench_points":68.8,
-"optimal_points":111.0
+"optimal_points":127.9
 },
-"winner":"UNDECIDED",
-"margin":12.0,
+"winner":"AWAY",
+"margin":28.9,
 "playoff_tier":"NONE"
 },
 {
@@ -6564,9 +6938,9 @@
 "team_name":"Maye Flower",
 "abbrev":"MF",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/14.svg",
-"points":113.9,
+"points":124.6,
 "bench_points":39.46,
-"optimal_points":126.3
+"optimal_points":132.6
 },
 "away":{
 "team_id":1,
@@ -6576,11 +6950,11 @@
 "abbrev":"KTT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
 "points":131.24,
-"bench_points":32.6,
-"optimal_points":143.14
+"bench_points":74.6,
+"optimal_points":175.74
 },
-"winner":"UNDECIDED",
-"margin":17.34,
+"winner":"AWAY",
+"margin":6.64,
 "playoff_tier":"NONE"
 },
 {
@@ -6592,9 +6966,9 @@
 "team_name":"Peter's Totally Serious Team",
 "abbrev":"PWC",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/19.svg",
-"points":66.44,
-"bench_points":14.6,
-"optimal_points":71.44
+"points":91.64,
+"bench_points":21.0,
+"optimal_points":99.34
 },
 "away":{
 "team_id":5,
@@ -6604,11 +6978,11 @@
 "abbrev":"JST",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/1.svg",
 "points":119.24,
-"bench_points":40.72,
+"bench_points":45.02,
 "optimal_points":142.12
 },
-"winner":"UNDECIDED",
-"margin":52.8,
+"winner":"AWAY",
+"margin":27.6,
 "playoff_tier":"NONE"
 },
 {
@@ -6620,9 +6994,9 @@
 "team_name":"Ackshually Tyler SHOUGH",
 "abbrev":"ATS",
 "logo":"https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/064ab8d0-abfa-11f1-a12f-2b44c2a1875d",
-"points":102.84,
-"bench_points":23.5,
-"optimal_points":120.84
+"points":98.84,
+"bench_points":25.4,
+"optimal_points":118.74
 },
 "away":{
 "team_id":8,
@@ -6635,8 +7009,8 @@
 "bench_points":32.0,
 "optimal_points":131.8
 },
-"winner":"UNDECIDED",
-"margin":7.16,
+"winner":"AWAY",
+"margin":11.16,
 "playoff_tier":"NONE"
 },
 {
@@ -6659,12 +7033,12 @@
 "team_name":"Prateek's Perfect Team",
 "abbrev":"PPT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/4.svg",
-"points":134.72,
-"bench_points":51.4,
-"optimal_points":159.32
+"points":163.42,
+"bench_points":78.56,
+"optimal_points":183.46
 },
-"winner":"UNDECIDED",
-"margin":19.5,
+"winner":"AWAY",
+"margin":9.2,
 "playoff_tier":"NONE"
 },
 {
@@ -6676,7 +7050,7 @@
 "team_name":"Uncommon Champions",
 "abbrev":"UC",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/5.svg",
-"points":93.62,
+"points":95.02,
 "bench_points":60.64,
 "optimal_points":111.12
 },
@@ -6691,8 +7065,195 @@
 "bench_points":61.9,
 "optimal_points":110.9
 },
+"winner":"HOME",
+"margin":33.32,
+"playoff_tier":"NONE"
+}
+],
+"high":{
+"slot_id":"BEA-11",
+"owner":"Prateek Mehta",
+"team_name":"Prateek's Perfect Team",
+"points":163.42,
+"team_id":9
+},
+"low":{
+"slot_id":"BEA-08",
+"owner":"Bill Leith",
+"team_name":"Bill's Best Team",
+"points":61.7
+}
+},
+"13":{
+"week":13,
+"complete":false,
+"matchups":[
+{
+"key":"bea-w13-73",
+"home":{
+"team_id":6,
+"slot_id":"BEA-07",
+"owner":"Christopher Teixeira",
+"team_name":"Maye Flower",
+"abbrev":"MF",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/14.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":4,
+"slot_id":"BEA-10",
+"owner":"Nadir Tekarli",
+"team_name":"Salt Lake Dirty Sodas",
+"abbrev":"SLDs",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/12.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
 "winner":"UNDECIDED",
-"margin":31.92,
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"bea-w13-74",
+"home":{
+"team_id":7,
+"slot_id":"BEA-06",
+"owner":"Sylee Dandekar",
+"team_name":"Sylee's Super Team",
+"abbrev":"SST",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/11.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":2,
+"slot_id":"BEA-09",
+"owner":"Peter Chang",
+"team_name":"Peter's Totally Serious Team",
+"abbrev":"PWC",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/19.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"bea-w13-75",
+"home":{
+"team_id":1,
+"slot_id":"BEA-12",
+"owner":"Charlie Fairfax",
+"team_name":"Charlie's Team",
+"abbrev":"KTT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":12,
+"slot_id":"BEA-05",
+"owner":"Lukas Marmanis",
+"team_name":"Ackshually Tyler SHOUGH",
+"abbrev":"ATS",
+"logo":"https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/064ab8d0-abfa-11f1-a12f-2b44c2a1875d",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"bea-w13-76",
+"home":{
+"team_id":5,
+"slot_id":"BEA-03",
+"owner":"James Mulcahy",
+"team_name":"James learns football",
+"abbrev":"JST",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/1.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":10,
+"slot_id":"BEA-02",
+"owner":"Justin Metz",
+"team_name":"LIFO The Party",
+"abbrev":"LIFO",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/8.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"bea-w13-77",
+"home":{
+"team_id":8,
+"slot_id":"BEA-01",
+"owner":"Brittany Halks",
+"team_name":"Brittany's Brilliant Team",
+"abbrev":"BBT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/16.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":11,
+"slot_id":"BEA-04",
+"owner":"Jacqui Lemire",
+"team_name":"Uncommon Champions",
+"abbrev":"UC",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/5.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"bea-w13-78",
+"home":{
+"team_id":9,
+"slot_id":"BEA-11",
+"owner":"Prateek Mehta",
+"team_name":"Prateek's Perfect Team",
+"abbrev":"PPT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/4.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":3,
+"slot_id":"BEA-08",
+"owner":"Bill Leith",
+"team_name":"Bill's Best Team",
+"abbrev":"BBT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/20.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
 "playoff_tier":"NONE"
 }
 ]
@@ -8758,7 +9319,7 @@
 },
 "12":{
 "week":12,
-"complete":false,
+"complete":true,
 "matchups":[
 {
 "key":"har-w12-67",
@@ -8770,7 +9331,7 @@
 "abbrev":"DDT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/5.svg",
 "points":119.2,
-"bench_points":59.1,
+"bench_points":65.5,
 "optimal_points":150.0
 },
 "away":{
@@ -8784,7 +9345,7 @@
 "bench_points":40.1,
 "optimal_points":130.2
 },
-"winner":"UNDECIDED",
+"winner":"HOME",
 "margin":14.2,
 "playoff_tier":"NONE"
 },
@@ -8797,9 +9358,9 @@
 "team_name":"Gabriele's Great Team",
 "abbrev":"GGT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/12.svg",
-"points":88.1,
+"points":98.8,
 "bench_points":41.52,
-"optimal_points":114.72
+"optimal_points":120.62
 },
 "away":{
 "team_id":8,
@@ -8812,8 +9373,8 @@
 "bench_points":43.7,
 "optimal_points":144.52
 },
-"winner":"UNDECIDED",
-"margin":38.82,
+"winner":"AWAY",
+"margin":28.12,
 "playoff_tier":"NONE"
 },
 {
@@ -8825,9 +9386,9 @@
 "team_name":"Little Giants",
 "abbrev":"LG",
 "logo":"https://g.espncdn.com/lm-static/logo-packs/ffl/OldeTymeFootball-AndrewJanik/Warriors_18.svg",
-"points":100.94,
+"points":142.94,
 "bench_points":57.46,
-"optimal_points":131.34
+"optimal_points":173.34
 },
 "away":{
 "team_id":10,
@@ -8836,12 +9397,12 @@
 "team_name":"All Sleepers",
 "abbrev":"BAS",
 "logo":"https://g.espncdn.com/lm-static/logo-packs/ffl/BlitznBears-MartinLaksman/bears-07.svg",
-"points":72.34,
-"bench_points":50.5,
-"optimal_points":108.34
+"points":89.24,
+"bench_points":56.7,
+"optimal_points":116.44
 },
-"winner":"UNDECIDED",
-"margin":28.6,
+"winner":"HOME",
+"margin":53.7,
 "playoff_tier":"NONE"
 },
 {
@@ -8864,12 +9425,12 @@
 "team_name":"CoolName?utm_source=chatgpt.com",
 "abbrev":"TTT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/4.svg",
-"points":35.44,
-"bench_points":16.6,
-"optimal_points":49.94
+"points":64.14,
+"bench_points":41.8,
+"optimal_points":97.64
 },
-"winner":"UNDECIDED",
-"margin":92.8,
+"winner":"HOME",
+"margin":64.1,
 "playoff_tier":"NONE"
 },
 {
@@ -8896,7 +9457,7 @@
 "bench_points":26.7,
 "optimal_points":116.14
 },
-"winner":"UNDECIDED",
+"winner":"HOME",
 "margin":8.08,
 "playoff_tier":"NONE"
 },
@@ -8910,8 +9471,8 @@
 "abbrev":"AVBS",
 "logo":"https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/25019b70-aba2-11f1-8623-4f919cfbc4d9",
 "points":95.1,
-"bench_points":24.82,
-"optimal_points":101.2
+"bench_points":33.32,
+"optimal_points":104.9
 },
 "away":{
 "team_id":3,
@@ -8920,12 +9481,199 @@
 "team_name":"Mimi Family",
 "abbrev":"Mimi",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/20.svg",
-"points":120.5,
+"points":140.66,
 "bench_points":53.9,
-"optimal_points":140.5
+"optimal_points":160.66
+},
+"winner":"AWAY",
+"margin":45.56,
+"playoff_tier":"NONE"
+}
+],
+"high":{
+"slot_id":"HAR-05",
+"owner":"Jin Paik",
+"team_name":"Little Giants",
+"points":142.94,
+"team_id":6
+},
+"low":{
+"slot_id":"HAR-09",
+"owner":"Tyler Richards",
+"team_name":"CoolName?utm_source=chatgpt.com",
+"points":64.14
+}
+},
+"13":{
+"week":13,
+"complete":false,
+"matchups":[
+{
+"key":"har-w13-73",
+"home":{
+"team_id":4,
+"slot_id":"HAR-11",
+"owner":"Gabriele Corbetta",
+"team_name":"Gabriele's Great Team",
+"abbrev":"GGT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/12.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":11,
+"slot_id":"HAR-04",
+"owner":"Douglas Kirkpatrick",
+"team_name":"Doug's Dangerous Team",
+"abbrev":"DDT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/5.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
 },
 "winner":"UNDECIDED",
-"margin":25.4,
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"har-w13-74",
+"home":{
+"team_id":5,
+"slot_id":"HAR-10",
+"owner":"Sowmya Sridhar",
+"team_name":"clueless part three",
+"abbrev":"CPT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/1.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":6,
+"slot_id":"HAR-05",
+"owner":"Jin Paik",
+"team_name":"Little Giants",
+"abbrev":"LG",
+"logo":"https://g.espncdn.com/lm-static/logo-packs/ffl/OldeTymeFootball-AndrewJanik/Warriors_18.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"har-w13-75",
+"home":{
+"team_id":8,
+"slot_id":"HAR-03",
+"owner":"Samuel Peter",
+"team_name":"Team 17",
+"abbrev":"321",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/16.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":7,
+"slot_id":"HAR-07",
+"owner":"Caroline Scala",
+"team_name":"Sunday Scaries",
+"abbrev":"SS",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/11.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"har-w13-76",
+"home":{
+"team_id":10,
+"slot_id":"HAR-06",
+"owner":"Brian Hunscher",
+"team_name":"All Sleepers",
+"abbrev":"BAS",
+"logo":"https://g.espncdn.com/lm-static/logo-packs/ffl/BlitznBears-MartinLaksman/bears-07.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":2,
+"slot_id":"HAR-12",
+"owner":"Elisabeth Beltinger",
+"team_name":"Dumb Luck Club",
+"abbrev":"DLC",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/19.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"har-w13-77",
+"home":{
+"team_id":9,
+"slot_id":"HAR-09",
+"owner":"Tyler Richards",
+"team_name":"CoolName?utm_source=chatgpt.com",
+"abbrev":"TTT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/4.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":12,
+"slot_id":"HAR-01",
+"owner":"Aaron White",
+"team_name":"All Vibes",
+"abbrev":"AVBS",
+"logo":"https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/25019b70-aba2-11f1-8623-4f919cfbc4d9",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"har-w13-78",
+"home":{
+"team_id":1,
+"slot_id":"HAR-08",
+"owner":"Ranmit Pantle",
+"team_name":"Ranmit's Rudderless Randos",
+"abbrev":"RRR",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":3,
+"slot_id":"HAR-02",
+"owner":"Nhi Dang",
+"team_name":"Mimi Family",
+"abbrev":"Mimi",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/20.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
 "playoff_tier":"NONE"
 }
 ]
@@ -10991,7 +11739,7 @@
 },
 "12":{
 "week":12,
-"complete":false,
+"complete":true,
 "matchups":[
 {
 "key":"alc-w12-67",
@@ -11003,8 +11751,8 @@
 "abbrev":"AAT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/11.svg",
 "points":172.34,
-"bench_points":41.52,
-"optimal_points":185.24
+"bench_points":66.72,
+"optimal_points":195.04
 },
 "away":{
 "team_id":10,
@@ -11013,12 +11761,12 @@
 "team_name":"RL Remarkables",
 "abbrev":"RR",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/14.svg",
-"points":52.16,
+"points":58.56,
 "bench_points":45.54,
-"optimal_points":89.54
+"optimal_points":91.14
 },
-"winner":"UNDECIDED",
-"margin":120.18,
+"winner":"HOME",
+"margin":113.78,
 "playoff_tier":"NONE"
 },
 {
@@ -11045,7 +11793,7 @@
 "bench_points":25.3,
 "optimal_points":119.54
 },
-"winner":"UNDECIDED",
+"winner":"AWAY",
 "margin":12.4,
 "playoff_tier":"NONE"
 },
@@ -11058,9 +11806,9 @@
 "team_name":"Key's Top-Notch Team",
 "abbrev":"KTT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
-"points":95.02,
-"bench_points":26.1,
-"optimal_points":105.22
+"points":112.72,
+"bench_points":30.4,
+"optimal_points":119.12
 },
 "away":{
 "team_id":12,
@@ -11069,12 +11817,12 @@
 "team_name":"The Ja’Marrican Dream",
 "abbrev":"USA",
 "logo":"https://g.espncdn.com/lm-static/logo-packs/core/StarsAndFlames/stars_flames-7.svg",
-"points":61.9,
-"bench_points":34.3,
-"optimal_points":84.6
+"points":149.5,
+"bench_points":54.46,
+"optimal_points":163.8
 },
-"winner":"UNDECIDED",
-"margin":33.12,
+"winner":"AWAY",
+"margin":36.78,
 "playoff_tier":"NONE"
 },
 {
@@ -11087,7 +11835,7 @@
 "abbrev":"NY",
 "logo":"https://g.espncdn.com/lm-static/logo-packs/core/CatsAndDogs/cats_dogs-6.svg",
 "points":92.3,
-"bench_points":31.3,
+"bench_points":33.2,
 "optimal_points":101.7
 },
 "away":{
@@ -11101,7 +11849,7 @@
 "bench_points":37.72,
 "optimal_points":168.62
 },
-"winner":"UNDECIDED",
+"winner":"AWAY",
 "margin":65.04,
 "playoff_tier":"NONE"
 },
@@ -11126,10 +11874,10 @@
 "abbrev":"JW",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/1.svg",
 "points":134.7,
-"bench_points":81.1,
+"bench_points":77.1,
 "optimal_points":174.4
 },
-"winner":"UNDECIDED",
+"winner":"AWAY",
 "margin":23.68,
 "playoff_tier":"NONE"
 },
@@ -11157,8 +11905,195 @@
 "bench_points":31.8,
 "optimal_points":142.22
 },
-"winner":"UNDECIDED",
+"winner":"AWAY",
 "margin":22.06,
+"playoff_tier":"NONE"
+}
+],
+"high":{
+"slot_id":"ALC-04",
+"owner":"Akshay Goel",
+"team_name":"First and Goel",
+"points":172.34,
+"team_id":7
+},
+"low":{
+"slot_id":"ALC-10",
+"owner":"Ranjeet Laungani",
+"team_name":"RL Remarkables",
+"points":58.56
+}
+},
+"13":{
+"week":13,
+"complete":false,
+"matchups":[
+{
+"key":"alc-w13-73",
+"home":{
+"team_id":6,
+"slot_id":"ALC-03",
+"owner":"Catherine Goel",
+"team_name":"Brady Bunch",
+"abbrev":"CG",
+"logo":"https://g.espncdn.com/lm-static/logo-packs/ffl/Blockparty-RobbHars/blockplayers-03.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":7,
+"slot_id":"ALC-04",
+"owner":"Akshay Goel",
+"team_name":"First and Goel",
+"abbrev":"AAT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/11.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"alc-w13-74",
+"home":{
+"team_id":10,
+"slot_id":"ALC-10",
+"owner":"Ranjeet Laungani",
+"team_name":"RL Remarkables",
+"abbrev":"RR",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/14.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":1,
+"slot_id":"ALC-12",
+"owner":"League Manager",
+"team_name":"Key's Top-Notch Team",
+"abbrev":"KTT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"alc-w13-75",
+"home":{
+"team_id":9,
+"slot_id":"ALC-11",
+"owner":"Cedric Garcia",
+"team_name":"Cedric's Competitive Team",
+"abbrev":"CCT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/4.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":4,
+"slot_id":"ALC-07",
+"owner":"Danielle Collazo",
+"team_name":"The Jets",
+"abbrev":"NY",
+"logo":"https://g.espncdn.com/lm-static/logo-packs/core/CatsAndDogs/cats_dogs-6.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"alc-w13-76",
+"home":{
+"team_id":12,
+"slot_id":"ALC-08",
+"owner":"Hersh lakdawala",
+"team_name":"The Ja’Marrican Dream",
+"abbrev":"USA",
+"logo":"https://g.espncdn.com/lm-static/logo-packs/core/StarsAndFlames/stars_flames-7.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":8,
+"slot_id":"ALC-01",
+"owner":"Roberto Zuban",
+"team_name":"Like a Good Nabers",
+"abbrev":"LAGN",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/16.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"alc-w13-77",
+"home":{
+"team_id":2,
+"slot_id":"ALC-06",
+"owner":"Cuau Trevino",
+"team_name":"Cuau MX",
+"abbrev":"CUAU",
+"logo":"https://g.espncdn.com/lm-static/logo-packs/core/DIS_Avengers_EndGame/DIS_Avengers_EndGame_Capt_America.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":3,
+"slot_id":"ALC-09",
+"owner":"Sam Hoffman",
+"team_name":"Sam's Calling for Hikes",
+"abbrev":"SCH",
+"logo":"https://g.espncdn.com/lm-static/logo-packs/ffl/BlitznBears-MartinLaksman/bears-01.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"alc-w13-78",
+"home":{
+"team_id":5,
+"slot_id":"ALC-02",
+"owner":"Jonathan Wong",
+"team_name":"J Wong",
+"abbrev":"JW",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/1.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":11,
+"slot_id":"ALC-05",
+"owner":"Mark Karlson",
+"team_name":"Mark's Magnificent Team",
+"abbrev":"MMT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/5.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
 "playoff_tier":"NONE"
 }
 ]
@@ -13224,7 +14159,7 @@
 },
 "12":{
 "week":12,
-"complete":false,
+"complete":true,
 "matchups":[
 {
 "key":"all-w12-67",
@@ -13236,7 +14171,7 @@
 "abbrev":"COLE",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
 "points":118.94,
-"bench_points":34.4,
+"bench_points":38.7,
 "optimal_points":129.24
 },
 "away":{
@@ -13246,12 +14181,12 @@
 "team_name":"K-Pop Lehman's Punters",
 "abbrev":"KPLP",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/19.svg",
-"points":82.14,
+"points":149.34,
 "bench_points":33.0,
-"optimal_points":105.14
+"optimal_points":165.34
 },
-"winner":"UNDECIDED",
-"margin":36.8,
+"winner":"AWAY",
+"margin":30.4,
 "playoff_tier":"NONE"
 },
 {
@@ -13263,9 +14198,9 @@
 "team_name":"The Bills Make Me Wanna, Shout!",
 "abbrev":"BBL",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/8.svg",
-"points":79.4,
+"points":116.1,
 "bench_points":52.9,
-"optimal_points":104.5
+"optimal_points":131.5
 },
 "away":{
 "team_id":5,
@@ -13278,8 +14213,8 @@
 "bench_points":62.4,
 "optimal_points":133.74
 },
-"winner":"UNDECIDED",
-"margin":13.04,
+"winner":"HOME",
+"margin":23.66,
 "playoff_tier":"NONE"
 },
 {
@@ -13292,8 +14227,8 @@
 "abbrev":"FFT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/20.svg",
 "points":129.6,
-"bench_points":45.46,
-"optimal_points":144.2
+"bench_points":65.62,
+"optimal_points":146.96
 },
 "away":{
 "team_id":4,
@@ -13303,10 +14238,10 @@
 "abbrev":"JST",
 "logo":"https://g.espncdn.com/lm-static/logo-packs/ffl/CrazyHelmets-ToddDetwiler/Helmets_11.svg",
 "points":90.02,
-"bench_points":21.76,
-"optimal_points":95.82
+"bench_points":28.16,
+"optimal_points":98.52
 },
-"winner":"UNDECIDED",
+"winner":"HOME",
 "margin":39.58,
 "playoff_tier":"NONE"
 },
@@ -13331,10 +14266,10 @@
 "abbrev":"BBT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/5.svg",
 "points":140.0,
-"bench_points":38.96,
-"optimal_points":150.4
+"bench_points":57.76,
+"optimal_points":158.5
 },
-"winner":"UNDECIDED",
+"winner":"AWAY",
 "margin":75.78,
 "playoff_tier":"NONE"
 },
@@ -13347,9 +14282,9 @@
 "team_name":"ben's Brilliant Team",
 "abbrev":"BBT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/18.svg",
-"points":160.14,
+"points":170.84,
 "bench_points":31.32,
-"optimal_points":168.54
+"optimal_points":170.84
 },
 "away":{
 "team_id":9,
@@ -13362,8 +14297,8 @@
 "bench_points":57.02,
 "optimal_points":126.02
 },
-"winner":"UNDECIDED",
-"margin":74.34,
+"winner":"HOME",
+"margin":85.04,
 "playoff_tier":"NONE"
 },
 {
@@ -13376,7 +14311,7 @@
 "abbrev":"OOT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/11.svg",
 "points":162.32,
-"bench_points":17.2,
+"bench_points":13.2,
 "optimal_points":175.92
 },
 "away":{
@@ -13390,8 +14325,195 @@
 "bench_points":47.04,
 "optimal_points":136.24
 },
-"winner":"UNDECIDED",
+"winner":"HOME",
 "margin":41.28,
+"playoff_tier":"NONE"
+}
+],
+"high":{
+"slot_id":"ALL-05",
+"owner":"Ben Klopack",
+"team_name":"ben's Brilliant Team",
+"points":170.84,
+"team_id":12
+},
+"low":{
+"slot_id":"ALL-08",
+"owner":"Andre Costa",
+"team_name":"Andre's Astounding Team",
+"points":64.22
+}
+},
+"13":{
+"week":13,
+"complete":false,
+"matchups":[
+{
+"key":"all-w13-73",
+"home":{
+"team_id":10,
+"slot_id":"ALL-07",
+"owner":"Mike Latona",
+"team_name":"The Bills Make Me Wanna, Shout!",
+"abbrev":"BBL",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/8.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":1,
+"slot_id":"ALL-12",
+"owner":"League Manager",
+"team_name":"The Commissioner",
+"abbrev":"COLE",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"all-w13-74",
+"home":{
+"team_id":2,
+"slot_id":"ALL-04",
+"owner":"Jacob Lehman",
+"team_name":"K-Pop Lehman's Punters",
+"abbrev":"KPLP",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/19.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":3,
+"slot_id":"ALL-01",
+"owner":"Fraser Thompson",
+"team_name":"Fraser's Fantastic Team",
+"abbrev":"FFT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/20.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"all-w13-75",
+"home":{
+"team_id":5,
+"slot_id":"ALL-03",
+"owner":"Jeff Marowits",
+"team_name":"Unreasonable Hostility",
+"abbrev":"UR",
+"logo":"https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/fb0fac80-aa75-11f1-8ecc-d1c52c68c30a",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":8,
+"slot_id":"ALL-08",
+"owner":"Andre Costa",
+"team_name":"Andre's Astounding Team",
+"abbrev":"AAT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/16.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"all-w13-76",
+"home":{
+"team_id":4,
+"slot_id":"ALL-02",
+"owner":"Jack Cardwell",
+"team_name":"Jack's Scary Team",
+"abbrev":"JST",
+"logo":"https://g.espncdn.com/lm-static/logo-packs/ffl/CrazyHelmets-ToddDetwiler/Helmets_11.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":12,
+"slot_id":"ALL-05",
+"owner":"Ben Klopack",
+"team_name":"ben's Brilliant Team",
+"abbrev":"BBT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/18.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"all-w13-77",
+"home":{
+"team_id":11,
+"slot_id":"ALL-06",
+"owner":"Ben Lieber",
+"team_name":"Beliebe In Miracles",
+"abbrev":"BBT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/5.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":7,
+"slot_id":"ALL-09",
+"owner":"Omer Khan",
+"team_name":"Omer's Otherworldly Team",
+"abbrev":"OOT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/11.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"all-w13-78",
+"home":{
+"team_id":9,
+"slot_id":"ALL-11",
+"owner":"Max Gross",
+"team_name":"Max's Magnificent Team",
+"abbrev":"MMT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/4.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":6,
+"slot_id":"ALL-10",
+"owner":"Benjamin Christensen",
+"team_name":"Seapigeons",
+"abbrev":"BENJ",
+"logo":"https://g.espncdn.com/lm-static/logo-packs/core/TeamMascots-RobbHarskamp/Team_Mascots-08.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
 "playoff_tier":"NONE"
 }
 ]
@@ -15457,7 +16579,7 @@
 },
 "12":{
 "week":12,
-"complete":false,
+"complete":true,
 "matchups":[
 {
 "key":"c2c-w12-67",
@@ -15479,12 +16601,12 @@
 "team_name":"The Hypothetical Monopolists",
 "abbrev":"TD",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/14.svg",
-"points":96.1,
-"bench_points":40.62,
-"optimal_points":114.0
+"points":155.0,
+"bench_points":49.12,
+"optimal_points":160.1
 },
-"winner":"UNDECIDED",
-"margin":28.06,
+"winner":"AWAY",
+"margin":86.96,
 "playoff_tier":"NONE"
 },
 {
@@ -15497,7 +16619,7 @@
 "abbrev":"MMT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/18.svg",
 "points":109.24,
-"bench_points":71.1,
+"bench_points":75.4,
 "optimal_points":161.74
 },
 "away":{
@@ -15507,12 +16629,12 @@
 "team_name":"Rich's Rowdy Team",
 "abbrev":"RRT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/4.svg",
-"points":107.86,
+"points":136.56,
 "bench_points":68.22,
-"optimal_points":154.12
+"optimal_points":171.02
 },
-"winner":"UNDECIDED",
-"margin":1.38,
+"winner":"AWAY",
+"margin":27.32,
 "playoff_tier":"NONE"
 },
 {
@@ -15524,9 +16646,9 @@
 "team_name":"Aseem's Team",
 "abbrev":"KTT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
-"points":65.84,
-"bench_points":30.3,
-"optimal_points":83.94
+"points":61.84,
+"bench_points":50.46,
+"optimal_points":94.86
 },
 "away":{
 "team_id":11,
@@ -15539,8 +16661,8 @@
 "bench_points":44.4,
 "optimal_points":139.82
 },
-"winner":"UNDECIDED",
-"margin":57.68,
+"winner":"AWAY",
+"margin":61.68,
 "playoff_tier":"NONE"
 },
 {
@@ -15563,12 +16685,12 @@
 "team_name":"Slim Reapers",
 "abbrev":"SLM",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/19.svg",
-"points":117.24,
+"points":142.44,
 "bench_points":57.54,
-"optimal_points":154.44
+"optimal_points":176.74
 },
-"winner":"UNDECIDED",
-"margin":61.34,
+"winner":"AWAY",
+"margin":86.54,
 "playoff_tier":"NONE"
 },
 {
@@ -15591,12 +16713,12 @@
 "team_name":"We're a basketball city anyways",
 "abbrev":"BBL",
 "logo":"https://g.espncdn.com/lm-static/logo-packs/core/StadiumFoods-ESPN/stadium-foods_pizza.svg",
-"points":95.02,
+"points":105.72,
 "bench_points":18.1,
-"optimal_points":103.22
+"optimal_points":111.62
 },
-"winner":"UNDECIDED",
-"margin":23.38,
+"winner":"HOME",
+"margin":12.68,
 "playoff_tier":"NONE"
 },
 {
@@ -15609,8 +16731,8 @@
 "abbrev":"AAT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/1.svg",
 "points":66.1,
-"bench_points":46.3,
-"optimal_points":99.2
+"bench_points":61.22,
+"optimal_points":114.12
 },
 "away":{
 "team_id":3,
@@ -15619,12 +16741,199 @@
 "team_name":"Touch base in the end zone",
 "abbrev":"MMT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/20.svg",
-"points":105.84,
+"points":107.74,
 "bench_points":66.5,
-"optimal_points":157.64
+"optimal_points":159.54
+},
+"winner":"AWAY",
+"margin":41.64,
+"playoff_tier":"NONE"
+}
+],
+"high":{
+"slot_id":"C2C-05",
+"owner":"Terrence Dai",
+"team_name":"The Hypothetical Monopolists",
+"points":155.0,
+"team_id":6
+},
+"low":{
+"slot_id":"C2C-08",
+"owner":"Amelie Gantert",
+"team_name":"The A(melie) Team",
+"points":55.9
+}
+},
+"13":{
+"week":13,
+"complete":false,
+"matchups":[
+{
+"key":"c2c-w13-73",
+"home":{
+"team_id":12,
+"slot_id":"C2C-04",
+"owner":"Michael Gary",
+"team_name":"12th man",
+"abbrev":"MMT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/18.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":8,
+"slot_id":"C2C-07",
+"owner":"Evan Sexton",
+"team_name":"Evan's Excellent Team",
+"abbrev":"EET",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/16.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
 },
 "winner":"UNDECIDED",
-"margin":39.74,
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"c2c-w13-74",
+"home":{
+"team_id":6,
+"slot_id":"C2C-05",
+"owner":"Terrence Dai",
+"team_name":"The Hypothetical Monopolists",
+"abbrev":"TD",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/14.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":1,
+"slot_id":"C2C-12",
+"owner":"Aseem Mahajan",
+"team_name":"Aseem's Team",
+"abbrev":"KTT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"c2c-w13-75",
+"home":{
+"team_id":9,
+"slot_id":"C2C-06",
+"owner":"Rich Riley",
+"team_name":"Rich's Rowdy Team",
+"abbrev":"RRT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/4.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":4,
+"slot_id":"C2C-08",
+"owner":"Amelie Gantert",
+"team_name":"The A(melie) Team",
+"abbrev":"AAT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/2.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"c2c-w13-76",
+"home":{
+"team_id":11,
+"slot_id":"C2C-03",
+"owner":"Gaby Lichucki",
+"team_name":"yay sports",
+"abbrev":"YAY",
+"logo":"https://g.espncdn.com/lm-static/logo-packs/ffl/BlitznBears-MartinLaksman/bears-13.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":7,
+"slot_id":"C2C-02",
+"owner":"Alec Brockell",
+"team_name":"futbol americano",
+"abbrev":"AFA ",
+"logo":"https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/e3087730-ab8c-11f1-adbb-af55773333bb",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"c2c-w13-77",
+"home":{
+"team_id":2,
+"slot_id":"C2C-10",
+"owner":"Kylie Sagisi",
+"team_name":"Slim Reapers",
+"abbrev":"SLM",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/19.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":5,
+"slot_id":"C2C-09",
+"owner":"Ande Shen",
+"team_name":"Ande's Awesome Team",
+"abbrev":"AAT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/1.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
+"playoff_tier":"NONE"
+},
+{
+"key":"c2c-w13-78",
+"home":{
+"team_id":10,
+"slot_id":"C2C-11",
+"owner":"Karthick Hemmanuer",
+"team_name":"We're a basketball city anyways",
+"abbrev":"BBL",
+"logo":"https://g.espncdn.com/lm-static/logo-packs/core/StadiumFoods-ESPN/stadium-foods_pizza.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"away":{
+"team_id":3,
+"slot_id":"C2C-01",
+"owner":"ManYee Yu",
+"team_name":"Touch base in the end zone",
+"abbrev":"MMT",
+"logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/20.svg",
+"points":0.0,
+"bench_points":0.0,
+"optimal_points":0.0
+},
+"winner":"UNDECIDED",
+"margin":0.0,
 "playoff_tier":"NONE"
 }
 ]

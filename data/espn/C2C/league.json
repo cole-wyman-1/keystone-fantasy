@@ -73,8 +73,8 @@
  },
  "scoring_format": "Half PPR",
  "status": {
-  "current_matchup_period": 12,
-  "latest_scoring_period": 12,
+  "current_matchup_period": 13,
+  "latest_scoring_period": 13,
   "final_scoring_period": 17,
   "is_active": true
  },
@@ -99,10 +99,10 @@
    ],
    "espn_record": {
     "wins": 3,
-    "losses": 8,
+    "losses": 9,
     "ties": 0,
-    "points_for": 916.88,
-    "points_against": 1076.74
+    "points_for": 978.72,
+    "points_against": 1200.26
    },
    "espn_playoff_seed": 10
   },
@@ -120,11 +120,11 @@
     }
    ],
    "espn_record": {
-    "wins": 4,
+    "wins": 5,
     "losses": 7,
     "ties": 0,
-    "points_for": 952.0,
-    "points_against": 1203.52
+    "points_for": 1094.44,
+    "points_against": 1259.42
    },
    "espn_playoff_seed": 9
   },
@@ -142,13 +142,13 @@
     }
    ],
    "espn_record": {
-    "wins": 6,
+    "wins": 7,
     "losses": 5,
     "ties": 0,
-    "points_for": 1246.92,
-    "points_against": 1102.3600000000001
+    "points_for": 1354.66,
+    "points_against": 1168.46
    },
-   "espn_playoff_seed": 5
+   "espn_playoff_seed": 4
   },
   {
    "espn_team_id": 4,
@@ -165,12 +165,12 @@
    ],
    "espn_record": {
     "wins": 7,
-    "losses": 4,
+    "losses": 5,
     "ties": 0,
-    "points_for": 1144.06,
-    "points_against": 1084.56
+    "points_for": 1199.96,
+    "points_against": 1227.0
    },
-   "espn_playoff_seed": 4
+   "espn_playoff_seed": 6
   },
   {
    "espn_team_id": 5,
@@ -187,10 +187,10 @@
    ],
    "espn_record": {
     "wins": 2,
-    "losses": 9,
+    "losses": 10,
     "ties": 0,
-    "points_for": 899.5799999999998,
-    "points_against": 1211.04
+    "points_for": 965.6799999999998,
+    "points_against": 1318.78
    },
    "espn_playoff_seed": 12
   },
@@ -208,13 +208,13 @@
     }
    ],
    "espn_record": {
-    "wins": 6,
+    "wins": 7,
     "losses": 5,
     "ties": 0,
-    "points_for": 1181.8199999999997,
-    "points_against": 1103.3999999999999
+    "points_for": 1336.8199999999997,
+    "points_against": 1171.4399999999998
    },
-   "espn_playoff_seed": 7
+   "espn_playoff_seed": 5
   },
   {
    "espn_team_id": 7,
@@ -230,11 +230,11 @@
     }
    ],
    "espn_record": {
-    "wins": 8,
+    "wins": 9,
     "losses": 3,
     "ties": 0,
-    "points_for": 1288.78,
-    "points_against": 1129.1000000000001
+    "points_for": 1407.18,
+    "points_against": 1234.8200000000002
    },
    "espn_playoff_seed": 3
   },
@@ -253,10 +253,10 @@
    ],
    "espn_record": {
     "wins": 2,
-    "losses": 9,
+    "losses": 10,
     "ties": 0,
-    "points_for": 979.3799999999999,
-    "points_against": 1193.2800000000002
+    "points_for": 1047.4199999999998,
+    "points_against": 1348.2800000000002
    },
    "espn_playoff_seed": 11
   },
@@ -274,11 +274,11 @@
     }
    ],
    "espn_record": {
-    "wins": 9,
+    "wins": 10,
     "losses": 2,
     "ties": 0,
-    "points_for": 1260.6000000000001,
-    "points_against": 1143.0400000000002
+    "points_for": 1397.16,
+    "points_against": 1252.2800000000002
    },
    "espn_playoff_seed": 1
   },
@@ -297,12 +297,12 @@
    ],
    "espn_record": {
     "wins": 6,
-    "losses": 5,
+    "losses": 6,
     "ties": 0,
-    "points_for": 1191.36,
-    "points_against": 1182.48
+    "points_for": 1297.08,
+    "points_against": 1300.88
    },
-   "espn_playoff_seed": 6
+   "espn_playoff_seed": 7
   },
   {
    "espn_team_id": 11,
@@ -318,11 +318,11 @@
     }
    ],
    "espn_record": {
-    "wins": 8,
+    "wins": 9,
     "losses": 3,
     "ties": 0,
-    "points_for": 1467.8200000000002,
-    "points_against": 1138.3
+    "points_for": 1591.3400000000001,
+    "points_against": 1200.1399999999999
    },
    "espn_playoff_seed": 2
   },
@@ -341,10 +341,10 @@
    ],
    "espn_record": {
     "wins": 5,
-    "losses": 6,
+    "losses": 7,
     "ties": 0,
-    "points_for": 1225.96,
-    "points_against": 1187.34
+    "points_for": 1335.2,
+    "points_against": 1323.8999999999999
    },
    "espn_playoff_seed": 8
   }
@@ -1341,92 +1341,17 @@
    "is_bye": false
   },
   {
-   "home_win_prob": 0.01,
-   "away_win_prob": 0.99,
-   "home_projected": 68.04,
-   "away_projected": 120.77,
+   "home_win_prob": null,
+   "away_win_prob": null,
+   "home_projected": null,
+   "away_projected": null,
    "matchup_id": 67,
    "matchup_period": 12,
    "home_team_id": 8,
    "away_team_id": 6,
    "home_points": 68.04,
-   "away_points": 96.1,
-   "winner": "UNDECIDED",
-   "playoff_tier": "NONE",
-   "is_bye": false
-  },
-  {
-   "home_win_prob": 0.02,
-   "away_win_prob": 0.98,
-   "home_projected": 109.24,
-   "away_projected": 127.37,
-   "matchup_id": 68,
-   "matchup_period": 12,
-   "home_team_id": 12,
-   "away_team_id": 9,
-   "home_points": 109.24,
-   "away_points": 107.86,
-   "winner": "UNDECIDED",
-   "playoff_tier": "NONE",
-   "is_bye": false
-  },
-  {
-   "home_win_prob": 0.01,
-   "away_win_prob": 0.99,
-   "home_projected": 71.91,
-   "away_projected": 123.52,
-   "matchup_id": 69,
-   "matchup_period": 12,
-   "home_team_id": 1,
-   "away_team_id": 11,
-   "home_points": 65.84,
-   "away_points": 123.52,
-   "winner": "UNDECIDED",
-   "playoff_tier": "NONE",
-   "is_bye": false
-  },
-  {
-   "home_win_prob": 0.01,
-   "away_win_prob": 0.99,
-   "home_projected": 55.9,
-   "away_projected": 124.7,
-   "matchup_id": 70,
-   "matchup_period": 12,
-   "home_team_id": 4,
-   "away_team_id": 2,
-   "home_points": 55.9,
-   "away_points": 117.24,
-   "winner": "UNDECIDED",
-   "playoff_tier": "NONE",
-   "is_bye": false
-  },
-  {
-   "home_win_prob": 0.99,
-   "away_win_prob": 0.01,
-   "home_projected": 118.4,
-   "away_projected": 106.08,
-   "matchup_id": 71,
-   "matchup_period": 12,
-   "home_team_id": 7,
-   "away_team_id": 10,
-   "home_points": 118.4,
-   "away_points": 95.02,
-   "winner": "UNDECIDED",
-   "playoff_tier": "NONE",
-   "is_bye": false
-  },
-  {
-   "home_win_prob": 0.01,
-   "away_win_prob": 0.99,
-   "home_projected": 66.1,
-   "away_projected": 111.7,
-   "matchup_id": 72,
-   "matchup_period": 12,
-   "home_team_id": 5,
-   "away_team_id": 3,
-   "home_points": 66.1,
-   "away_points": 105.84,
-   "winner": "UNDECIDED",
+   "away_points": 155.0,
+   "winner": "AWAY",
    "playoff_tier": "NONE",
    "is_bye": false
   },
@@ -1435,6 +1360,81 @@
    "away_win_prob": null,
    "home_projected": null,
    "away_projected": null,
+   "matchup_id": 68,
+   "matchup_period": 12,
+   "home_team_id": 12,
+   "away_team_id": 9,
+   "home_points": 109.24,
+   "away_points": 136.56,
+   "winner": "AWAY",
+   "playoff_tier": "NONE",
+   "is_bye": false
+  },
+  {
+   "home_win_prob": null,
+   "away_win_prob": null,
+   "home_projected": null,
+   "away_projected": null,
+   "matchup_id": 69,
+   "matchup_period": 12,
+   "home_team_id": 1,
+   "away_team_id": 11,
+   "home_points": 61.84,
+   "away_points": 123.52,
+   "winner": "AWAY",
+   "playoff_tier": "NONE",
+   "is_bye": false
+  },
+  {
+   "home_win_prob": null,
+   "away_win_prob": null,
+   "home_projected": null,
+   "away_projected": null,
+   "matchup_id": 70,
+   "matchup_period": 12,
+   "home_team_id": 4,
+   "away_team_id": 2,
+   "home_points": 55.9,
+   "away_points": 142.44,
+   "winner": "AWAY",
+   "playoff_tier": "NONE",
+   "is_bye": false
+  },
+  {
+   "home_win_prob": null,
+   "away_win_prob": null,
+   "home_projected": null,
+   "away_projected": null,
+   "matchup_id": 71,
+   "matchup_period": 12,
+   "home_team_id": 7,
+   "away_team_id": 10,
+   "home_points": 118.4,
+   "away_points": 105.72,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "is_bye": false
+  },
+  {
+   "home_win_prob": null,
+   "away_win_prob": null,
+   "home_projected": null,
+   "away_projected": null,
+   "matchup_id": 72,
+   "matchup_period": 12,
+   "home_team_id": 5,
+   "away_team_id": 3,
+   "home_points": 66.1,
+   "away_points": 107.74,
+   "winner": "AWAY",
+   "playoff_tier": "NONE",
+   "is_bye": false
+  },
+  {
+   "home_win_prob": 0.78,
+   "away_win_prob": 0.22,
+   "home_projected": 112.61,
+   "away_projected": 63.85,
    "matchup_id": 73,
    "matchup_period": 13,
    "home_team_id": 12,
@@ -1446,10 +1446,10 @@
    "is_bye": false
   },
   {
-   "home_win_prob": null,
-   "away_win_prob": null,
-   "home_projected": null,
-   "away_projected": null,
+   "home_win_prob": 0.61,
+   "away_win_prob": 0.39,
+   "home_projected": 115.11,
+   "away_projected": 94.62,
    "matchup_id": 74,
    "matchup_period": 13,
    "home_team_id": 6,
@@ -1461,10 +1461,10 @@
    "is_bye": false
   },
   {
-   "home_win_prob": null,
-   "away_win_prob": null,
-   "home_projected": null,
-   "away_projected": null,
+   "home_win_prob": 0.65,
+   "away_win_prob": 0.35,
+   "home_projected": 128.52,
+   "away_projected": 98.89,
    "matchup_id": 75,
    "matchup_period": 13,
    "home_team_id": 9,
@@ -1476,10 +1476,10 @@
    "is_bye": false
   },
   {
-   "home_win_prob": null,
-   "away_win_prob": null,
-   "home_projected": null,
-   "away_projected": null,
+   "home_win_prob": 0.5,
+   "away_win_prob": 0.5,
+   "home_projected": 124.96,
+   "away_projected": 124.6,
    "matchup_id": 76,
    "matchup_period": 13,
    "home_team_id": 11,
@@ -1491,10 +1491,10 @@
    "is_bye": false
   },
   {
-   "home_win_prob": null,
-   "away_win_prob": null,
-   "home_projected": null,
-   "away_projected": null,
+   "home_win_prob": 0.43,
+   "away_win_prob": 0.57,
+   "home_projected": 68.71,
+   "away_projected": 77.86,
    "matchup_id": 77,
    "matchup_period": 13,
    "home_team_id": 2,
@@ -1506,10 +1506,10 @@
    "is_bye": false
   },
   {
-   "home_win_prob": null,
-   "away_win_prob": null,
-   "home_projected": null,
-   "away_projected": null,
+   "home_win_prob": 0.21,
+   "away_win_prob": 0.79,
+   "home_projected": 62.97,
+   "away_projected": 107.73,
    "matchup_id": 78,
    "matchup_period": 13,
    "home_team_id": 10,
