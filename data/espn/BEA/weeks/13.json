@@ -2,28 +2,28 @@
  "scoring_period": 13,
  "matchup_period": 13,
  "complete": false,
- "fetched_utc": "2026-12-02T06:53:17+00:00",
+ "fetched_utc": "2026-12-04T17:55:44+00:00",
  "matchups": [
   {
-   "home_win_prob": 0.33,
-   "away_win_prob": 0.67,
-   "home_projected": 84.52,
-   "away_projected": 113.45,
+   "home_win_prob": 0.46,
+   "away_win_prob": 0.54,
+   "home_projected": 106.36,
+   "away_projected": 113.44,
    "matchup_id": 73,
    "matchup_period": 13,
    "home_team_id": 6,
    "away_team_id": 4,
-   "home_points": 0.0,
+   "home_points": 4.0,
    "away_points": 0.0,
    "winner": "UNDECIDED",
    "playoff_tier": "NONE",
    "is_bye": false
   },
   {
-   "home_win_prob": 0.21,
-   "away_win_prob": 0.79,
-   "home_projected": 51.35,
-   "away_projected": 92.22,
+   "home_win_prob": 0.25,
+   "away_win_prob": 0.75,
+   "home_projected": 51.28,
+   "away_projected": 83.0,
    "matchup_id": 74,
    "matchup_period": 13,
    "home_team_id": 7,
@@ -35,31 +35,16 @@
    "is_bye": false
   },
   {
-   "home_win_prob": 0.48,
-   "away_win_prob": 0.52,
+   "home_win_prob": 0.34,
+   "away_win_prob": 0.66,
    "home_projected": 71.96,
-   "away_projected": 74.61,
+   "away_projected": 92.64,
    "matchup_id": 75,
    "matchup_period": 13,
    "home_team_id": 1,
    "away_team_id": 12,
    "home_points": 0.0,
-   "away_points": 0.0,
-   "winner": "UNDECIDED",
-   "playoff_tier": "NONE",
-   "is_bye": false
-  },
-  {
-   "home_win_prob": 0.45,
-   "away_win_prob": 0.55,
-   "home_projected": 102.91,
-   "away_projected": 111.31,
-   "matchup_id": 76,
-   "matchup_period": 13,
-   "home_team_id": 5,
-   "away_team_id": 10,
-   "home_points": 0.0,
-   "away_points": 0.0,
+   "away_points": 16.5,
    "winner": "UNDECIDED",
    "playoff_tier": "NONE",
    "is_bye": false
@@ -67,29 +52,44 @@
   {
    "home_win_prob": 0.4,
    "away_win_prob": 0.6,
-   "home_projected": 104.89,
-   "away_projected": 124.11,
-   "matchup_id": 77,
+   "home_projected": 90.71,
+   "away_projected": 106.25,
+   "matchup_id": 76,
    "matchup_period": 13,
-   "home_team_id": 8,
-   "away_team_id": 11,
-   "home_points": 0.0,
-   "away_points": 0.0,
+   "home_team_id": 5,
+   "away_team_id": 10,
+   "home_points": 2.0,
+   "away_points": 4.9,
    "winner": "UNDECIDED",
    "playoff_tier": "NONE",
    "is_bye": false
   },
   {
-   "home_win_prob": 0.79,
-   "away_win_prob": 0.21,
-   "home_projected": 131.9,
-   "away_projected": 78.57,
+   "home_win_prob": 0.41,
+   "away_win_prob": 0.59,
+   "home_projected": 109.67,
+   "away_projected": 125.49,
+   "matchup_id": 77,
+   "matchup_period": 13,
+   "home_team_id": 8,
+   "away_team_id": 11,
+   "home_points": 10.24,
+   "away_points": 17.5,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "is_bye": false
+  },
+  {
+   "home_win_prob": 0.84,
+   "away_win_prob": 0.16,
+   "home_projected": 131.01,
+   "away_projected": 69.8,
    "matchup_id": 78,
    "matchup_period": 13,
    "home_team_id": 9,
    "away_team_id": 3,
    "home_points": 0.0,
-   "away_points": 0.0,
+   "away_points": 19.8,
    "winner": "UNDECIDED",
    "playoff_tier": "NONE",
    "is_bye": false
@@ -97,7 +97,7 @@
  ],
  "lineups": {
   "6": {
-   "points": 0.0,
+   "points": 4.0,
    "players": [
     {
      "projected": 17.6,
@@ -128,9 +128,9 @@
      "name": "Zay Flowers",
      "position": "WR",
      "pro_team": "BAL",
-     "lineup_slot_id": 4,
-     "lineup_slot": "WR",
-     "started": true,
+     "lineup_slot_id": 20,
+     "lineup_slot": "BE",
+     "started": false,
      "eligible_slots": [
       3,
       4,
@@ -174,28 +174,6 @@
      "pro_team": "PIT",
      "lineup_slot_id": 20,
      "lineup_slot": "BE",
-     "started": false,
-     "eligible_slots": [
-      3,
-      4,
-      5,
-      23,
-      7,
-      20,
-      21
-     ],
-     "points": 0.0
-    },
-    {
-     "projected": 0.0,
-     "game_utc": null,
-     "game": null,
-     "player_id": 4360078,
-     "name": "Alec Pierce",
-     "position": "WR",
-     "pro_team": "IND",
-     "lineup_slot_id": 21,
-     "lineup_slot": "IR",
      "started": false,
      "eligible_slots": [
       3,
@@ -271,7 +249,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 7.0
     },
     {
      "projected": 6.5,
@@ -281,9 +259,9 @@
      "name": "Dalton Kincaid",
      "position": "TE",
      "pro_team": "BUF",
-     "lineup_slot_id": 6,
-     "lineup_slot": "TE",
-     "started": true,
+     "lineup_slot_id": 20,
+     "lineup_slot": "BE",
+     "started": false,
      "eligible_slots": [
       5,
       6,
@@ -323,9 +301,9 @@
      "name": "Rashid Shaheed",
      "position": "WR",
      "pro_team": "SEA",
-     "lineup_slot_id": 20,
-     "lineup_slot": "BE",
-     "started": false,
+     "lineup_slot_id": 4,
+     "lineup_slot": "WR",
+     "started": true,
      "eligible_slots": [
       3,
       4,
@@ -353,28 +331,7 @@
       20,
       21
      ],
-     "points": 0.0
-    },
-    {
-     "projected": 4.8,
-     "game_utc": "2026-12-07T01:20:00+00:00",
-     "game": "vs HOU",
-     "player_id": 4361411,
-     "name": "Pat Freiermuth",
-     "position": "TE",
-     "pro_team": "PIT",
-     "lineup_slot_id": 20,
-     "lineup_slot": "BE",
-     "started": false,
-     "eligible_slots": [
-      5,
-      6,
-      23,
-      7,
-      20,
-      21
-     ],
-     "points": 0.0
+     "points": 8.0
     },
     {
      "projected": 4.9,
@@ -392,7 +349,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 4.0
     },
     {
      "projected": 11.0,
@@ -455,25 +412,6 @@
      "points": 0.0
     },
     {
-     "projected": 0.0,
-     "game_utc": "2026-12-06T18:00:00+00:00",
-     "game": "vs CIN",
-     "player_id": 3122840,
-     "name": "Deshaun Watson",
-     "position": "QB",
-     "pro_team": "CLE",
-     "lineup_slot_id": 0,
-     "lineup_slot": "QB",
-     "started": true,
-     "eligible_slots": [
-      0,
-      7,
-      20,
-      21
-     ],
-     "points": 0.0
-    },
-    {
      "projected": 8.1,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "at TEN",
@@ -487,6 +425,46 @@
      "eligible_slots": [
       2,
       3,
+      23,
+      7,
+      20,
+      21
+     ],
+     "points": 0.0
+    },
+    {
+     "projected": 16.5,
+     "game_utc": "2026-12-06T18:00:00+00:00",
+     "game": "vs LAC",
+     "player_id": 3052587,
+     "name": "Baker Mayfield",
+     "position": "QB",
+     "pro_team": "TB",
+     "lineup_slot_id": 0,
+     "lineup_slot": "QB",
+     "started": true,
+     "eligible_slots": [
+      0,
+      7,
+      20,
+      21
+     ],
+     "points": 0.0
+    },
+    {
+     "projected": 6.6,
+     "game_utc": "2026-12-06T18:00:00+00:00",
+     "game": "vs LAC",
+     "player_id": 4243331,
+     "name": "Cade Otton",
+     "position": "TE",
+     "pro_team": "TB",
+     "lineup_slot_id": 6,
+     "lineup_slot": "TE",
+     "started": true,
+     "eligible_slots": [
+      5,
+      6,
       23,
       7,
       20,
@@ -808,24 +786,6 @@
      "points": 0.0
     },
     {
-     "projected": 8.6,
-     "game_utc": "2026-12-06T18:00:00+00:00",
-     "game": "vs JAX",
-     "player_id": 17427,
-     "name": "Cairo Santos",
-     "position": "K",
-     "pro_team": "CHI",
-     "lineup_slot_id": 20,
-     "lineup_slot": "BE",
-     "started": false,
-     "eligible_slots": [
-      17,
-      20,
-      21
-     ],
-     "points": 0.0
-    },
-    {
      "projected": 5.4,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "at NYG",
@@ -859,6 +819,29 @@
      "lineup_slot": "BE",
      "started": false,
      "eligible_slots": [
+      3,
+      4,
+      5,
+      23,
+      7,
+      20,
+      21
+     ],
+     "points": 0.0
+    },
+    {
+     "projected": 8.5,
+     "game_utc": "2026-12-06T18:00:00+00:00",
+     "game": "vs SF",
+     "player_id": 4682648,
+     "name": "Malachi Fields",
+     "position": "WR",
+     "pro_team": "NYG",
+     "lineup_slot_id": 20,
+     "lineup_slot": "BE",
+     "started": false,
+     "eligible_slots": [
+      25,
       3,
       4,
       5,
@@ -939,7 +922,7 @@
      "points": 0.0
     },
     {
-     "projected": 9.9,
+     "projected": 9.8,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "vs LAC",
      "player_id": 4567750,
@@ -1103,7 +1086,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 13.2
     },
     {
      "projected": 6.1,
@@ -1251,7 +1234,7 @@
    "points": 0.0,
    "players": [
     {
-     "projected": 12.3,
+     "projected": 12.2,
      "game_utc": "2026-12-06T21:05:00+00:00",
      "game": "at ARI",
      "player_id": 3929630,
@@ -1313,7 +1296,7 @@
      "points": 0.0
     },
     {
-     "projected": 10.2,
+     "projected": 0.0,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "vs SF",
      "player_id": 4696981,
@@ -1375,7 +1358,7 @@
      "points": 0.0
     },
     {
-     "projected": 5.7,
+     "projected": 5.6,
      "game_utc": "2026-12-07T01:20:00+00:00",
      "game": "at PIT",
      "player_id": -16034,
@@ -1586,7 +1569,7 @@
      "points": 0.0
     },
     {
-     "projected": 5.6,
+     "projected": 6.8,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "at CLE",
      "player_id": 3116164,
@@ -1607,7 +1590,7 @@
      "points": 0.0
     },
     {
-     "projected": 5.7,
+     "projected": 6.1,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "vs LAC",
      "player_id": 3116165,
@@ -1843,7 +1826,7 @@
      "points": 0.0
     },
     {
-     "projected": 11.0,
+     "projected": 10.9,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "at CHI",
      "player_id": 3916433,
@@ -1927,7 +1910,7 @@
      "points": 0.0
     },
     {
-     "projected": 7.5,
+     "projected": 7.7,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "vs CIN",
      "player_id": 5081397,
@@ -2026,30 +2009,8 @@
    ]
   },
   "12": {
-   "points": 0.0,
+   "points": 16.5,
    "players": [
-    {
-     "projected": 0.0,
-     "game_utc": "2026-12-04T01:15:00+00:00",
-     "game": "vs KC",
-     "player_id": 4426515,
-     "name": "Puka Nacua",
-     "position": "WR",
-     "pro_team": "LAR",
-     "lineup_slot_id": 20,
-     "lineup_slot": "BE",
-     "started": false,
-     "eligible_slots": [
-      3,
-      4,
-      5,
-      23,
-      7,
-      20,
-      21
-     ],
-     "points": 0.0
-    },
     {
      "projected": 13.5,
      "game_utc": "2026-12-08T01:15:00+00:00",
@@ -2101,9 +2062,9 @@
      "name": "Colston Loveland",
      "position": "TE",
      "pro_team": "CHI",
-     "lineup_slot_id": 6,
-     "lineup_slot": "TE",
-     "started": true,
+     "lineup_slot_id": 20,
+     "lineup_slot": "BE",
+     "started": false,
      "eligible_slots": [
       5,
       6,
@@ -2122,9 +2083,9 @@
      "name": "David Montgomery",
      "position": "RB",
      "pro_team": "HOU",
-     "lineup_slot_id": 2,
-     "lineup_slot": "RB",
-     "started": true,
+     "lineup_slot_id": 20,
+     "lineup_slot": "BE",
+     "started": false,
      "eligible_slots": [
       2,
       3,
@@ -2143,9 +2104,9 @@
      "name": "Parker Washington",
      "position": "WR",
      "pro_team": "JAX",
-     "lineup_slot_id": 4,
-     "lineup_slot": "WR",
-     "started": true,
+     "lineup_slot_id": 20,
+     "lineup_slot": "BE",
+     "started": false,
      "eligible_slots": [
       3,
       4,
@@ -2239,7 +2200,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 12.0
     },
     {
      "projected": 0.0,
@@ -2272,9 +2233,9 @@
      "name": "Jordyn Tyson",
      "position": "WR",
      "pro_team": "NO",
-     "lineup_slot_id": 20,
-     "lineup_slot": "BE",
-     "started": false,
+     "lineup_slot_id": 4,
+     "lineup_slot": "WR",
+     "started": true,
      "eligible_slots": [
       25,
       3,
@@ -2336,9 +2297,9 @@
      "name": "Ryan Flournoy",
      "position": "WR",
      "pro_team": "DAL",
-     "lineup_slot_id": 4,
-     "lineup_slot": "WR",
-     "started": true,
+     "lineup_slot_id": 20,
+     "lineup_slot": "BE",
+     "started": false,
      "eligible_slots": [
       3,
       4,
@@ -2358,9 +2319,9 @@
      "name": "Emmett Johnson",
      "position": "RB",
      "pro_team": "KC",
-     "lineup_slot_id": 20,
-     "lineup_slot": "BE",
-     "started": false,
+     "lineup_slot_id": 2,
+     "lineup_slot": "RB",
+     "started": true,
      "eligible_slots": [
       25,
       2,
@@ -2370,46 +2331,7 @@
       20,
       21
      ],
-     "points": 0.0
-    },
-    {
-     "projected": 0.0,
-     "game_utc": null,
-     "game": null,
-     "player_id": 4249087,
-     "name": "Matt Gay",
-     "position": "K",
-     "pro_team": "LV",
-     "lineup_slot_id": 17,
-     "lineup_slot": "K",
-     "started": true,
-     "eligible_slots": [
-      17,
-      20,
-      21
-     ],
-     "points": 0.0
-    },
-    {
-     "projected": 5.4,
-     "game_utc": "2026-12-06T21:25:00+00:00",
-     "game": "at MIN",
-     "player_id": 2576925,
-     "name": "Darren Waller",
-     "position": "TE",
-     "pro_team": "CAR",
-     "lineup_slot_id": 20,
-     "lineup_slot": "BE",
-     "started": false,
-     "eligible_slots": [
-      5,
-      6,
-      23,
-      7,
-      20,
-      21
-     ],
-     "points": 0.0
+     "points": 4.5
     },
     {
      "projected": 7.4,
@@ -2428,11 +2350,72 @@
       21
      ],
      "points": 0.0
+    },
+    {
+     "projected": 6.8,
+     "game_utc": "2026-12-08T01:15:00+00:00",
+     "game": "vs DAL",
+     "player_id": 2977187,
+     "name": "Cooper Kupp",
+     "position": "WR",
+     "pro_team": "SEA",
+     "lineup_slot_id": 4,
+     "lineup_slot": "WR",
+     "started": true,
+     "eligible_slots": [
+      3,
+      4,
+      5,
+      23,
+      7,
+      20,
+      21
+     ],
+     "points": 0.0
+    },
+    {
+     "projected": 5.7,
+     "game_utc": "2026-12-06T21:05:00+00:00",
+     "game": "at DEN",
+     "player_id": 4367209,
+     "name": "Greg Dulcich",
+     "position": "TE",
+     "pro_team": "MIA",
+     "lineup_slot_id": 6,
+     "lineup_slot": "TE",
+     "started": true,
+     "eligible_slots": [
+      5,
+      6,
+      23,
+      7,
+      20,
+      21
+     ],
+     "points": 0.0
+    },
+    {
+     "projected": 9.8,
+     "game_utc": "2026-12-07T01:20:00+00:00",
+     "game": "vs HOU",
+     "player_id": 17372,
+     "name": "Chris Boswell",
+     "position": "K",
+     "pro_team": "PIT",
+     "lineup_slot_id": 17,
+     "lineup_slot": "K",
+     "started": true,
+     "eligible_slots": [
+      17,
+      20,
+      21
+     ],
+     "points": 0.0
     }
    ]
   },
   "5": {
-   "points": 0.0,
+   "points": 2.0,
    "players": [
     {
      "projected": 16.7,
@@ -2513,7 +2496,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 2.0
     },
     {
      "projected": 13.0,
@@ -2581,7 +2564,7 @@
      "points": 0.0
     },
     {
-     "projected": 7.7,
+     "projected": 0.0,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "vs LAC",
      "player_id": 4371733,
@@ -2684,7 +2667,7 @@
      "points": 0.0
     },
     {
-     "projected": 14.0,
+     "projected": 14.4,
      "game_utc": "2026-12-06T21:05:00+00:00",
      "game": "vs MIA",
      "player_id": 4702555,
@@ -2727,7 +2710,7 @@
      "points": 0.0
     },
     {
-     "projected": 4.2,
+     "projected": 4.3,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "vs CIN",
      "player_id": -16005,
@@ -2785,7 +2768,7 @@
      "points": 0.0
     },
     {
-     "projected": 6.9,
+     "projected": 0.0,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "at CHI",
      "player_id": 4430539,
@@ -2808,7 +2791,7 @@
    ]
   },
   "10": {
-   "points": 0.0,
+   "points": 4.9,
    "players": [
     {
      "projected": 26.3,
@@ -2839,8 +2822,8 @@
      "name": "A.J. Brown",
      "position": "WR",
      "pro_team": "NE",
-     "lineup_slot_id": 20,
-     "lineup_slot": "BE",
+     "lineup_slot_id": 21,
+     "lineup_slot": "IR",
      "started": false,
      "eligible_slots": [
       3,
@@ -2876,7 +2859,7 @@
      "points": 0.0
     },
     {
-     "projected": 11.3,
+     "projected": 0.0,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "at CLE",
      "player_id": 4239993,
@@ -2996,18 +2979,18 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 4.9
     },
     {
-     "projected": 6.4,
+     "projected": 7.4,
      "game_utc": "2026-12-06T21:05:00+00:00",
      "game": "vs MIA",
      "player_id": 4568490,
      "name": "RJ Harvey",
      "position": "RB",
      "pro_team": "DEN",
-     "lineup_slot_id": 21,
-     "lineup_slot": "IR",
+     "lineup_slot_id": 20,
+     "lineup_slot": "BE",
      "started": false,
      "eligible_slots": [
       2,
@@ -3020,16 +3003,16 @@
      "points": 0.0
     },
     {
-     "projected": 9.2,
+     "projected": 0.0,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "vs CIN",
      "player_id": 4832800,
      "name": "Denzel Boston",
      "position": "WR",
      "pro_team": "CLE",
-     "lineup_slot_id": 4,
-     "lineup_slot": "WR",
-     "started": true,
+     "lineup_slot_id": 20,
+     "lineup_slot": "BE",
+     "started": false,
      "eligible_slots": [
       25,
       3,
@@ -3083,7 +3066,7 @@
      "points": 0.0
     },
     {
-     "projected": 5.4,
+     "projected": 5.9,
      "game_utc": "2026-12-07T01:20:00+00:00",
      "game": "at PIT",
      "player_id": 4686422,
@@ -3112,9 +3095,9 @@
      "name": "Spencer Shrader",
      "position": "K",
      "pro_team": "IND",
-     "lineup_slot_id": 17,
-     "lineup_slot": "K",
-     "started": true,
+     "lineup_slot_id": 20,
+     "lineup_slot": "BE",
+     "started": false,
      "eligible_slots": [
       17,
       20,
@@ -3162,16 +3145,16 @@
      "points": 0.0
     },
     {
-     "projected": 9.0,
+     "projected": 8.9,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "at CHI",
      "player_id": 4879194,
      "name": "Josh Cameron",
      "position": "WR",
      "pro_team": "JAX",
-     "lineup_slot_id": 20,
-     "lineup_slot": "BE",
-     "started": false,
+     "lineup_slot_id": 4,
+     "lineup_slot": "WR",
+     "started": true,
      "eligible_slots": [
       25,
       3,
@@ -3183,11 +3166,30 @@
       21
      ],
      "points": 0.0
+    },
+    {
+     "projected": 10.6,
+     "game_utc": "2026-12-06T18:00:00+00:00",
+     "game": "at TEN",
+     "player_id": 5081335,
+     "name": "Drew Stevens",
+     "position": "K",
+     "pro_team": "WSH",
+     "lineup_slot_id": 17,
+     "lineup_slot": "K",
+     "started": true,
+     "eligible_slots": [
+      25,
+      17,
+      20,
+      21
+     ],
+     "points": 0.0
     }
    ]
   },
   "8": {
-   "points": 0.0,
+   "points": 10.24,
    "players": [
     {
      "projected": 19.3,
@@ -3211,7 +3213,7 @@
      "points": 0.0
     },
     {
-     "projected": 11.9,
+     "projected": 12.1,
      "game_utc": "2026-12-06T21:05:00+00:00",
      "game": "vs PHI",
      "player_id": 4361307,
@@ -3359,24 +3361,6 @@
      "points": 0.0
     },
     {
-     "projected": 7.8,
-     "game_utc": "2026-12-06T18:00:00+00:00",
-     "game": "at TB",
-     "player_id": 4362081,
-     "name": "Cameron Dicker",
-     "position": "K",
-     "pro_team": "LAC",
-     "lineup_slot_id": 20,
-     "lineup_slot": "BE",
-     "started": false,
-     "eligible_slots": [
-      17,
-      20,
-      21
-     ],
-     "points": 0.0
-    },
-    {
      "projected": 6.3,
      "game_utc": "2026-12-06T21:25:00+00:00",
      "game": "vs BUF",
@@ -3399,26 +3383,7 @@
      "points": 0.0
     },
     {
-     "projected": 0.0,
-     "game_utc": null,
-     "game": null,
-     "player_id": 8439,
-     "name": "Aaron Rodgers",
-     "position": "QB",
-     "pro_team": "FA",
-     "lineup_slot_id": 20,
-     "lineup_slot": "BE",
-     "started": false,
-     "eligible_slots": [
-      0,
-      7,
-      20,
-      21
-     ],
-     "points": 0.0
-    },
-    {
-     "projected": 6.8,
+     "projected": 6.9,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "at NYG",
      "player_id": -16025,
@@ -3472,7 +3437,7 @@
      "points": 0.0
     },
     {
-     "projected": 7.1,
+     "projected": 7.2,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "at NO",
      "player_id": -16009,
@@ -3506,31 +3471,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 10.24
     },
     {
-     "projected": 0.0,
-     "game_utc": null,
-     "game": null,
-     "player_id": 4038441,
-     "name": "Justice Hill",
-     "position": "RB",
-     "pro_team": "BAL",
-     "lineup_slot_id": 20,
-     "lineup_slot": "BE",
-     "started": false,
-     "eligible_slots": [
-      2,
-      3,
-      23,
-      7,
-      20,
-      21
-     ],
-     "points": 0.0
-    },
-    {
-     "projected": 5.9,
+     "projected": 12.2,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "at CHI",
      "player_id": 4362619,
@@ -3571,11 +3515,70 @@
       21
      ],
      "points": 0.0
+    },
+    {
+     "projected": 16.0,
+     "game_utc": "2026-12-06T21:05:00+00:00",
+     "game": "at ARI",
+     "player_id": 4360698,
+     "name": "Joe Milton III",
+     "position": "QB",
+     "pro_team": "PHI",
+     "lineup_slot_id": 20,
+     "lineup_slot": "BE",
+     "started": false,
+     "eligible_slots": [
+      0,
+      7,
+      20,
+      21
+     ],
+     "points": 0.0
+    },
+    {
+     "projected": 17.9,
+     "game_utc": "2026-12-08T01:15:00+00:00",
+     "game": "vs DAL",
+     "player_id": 3912547,
+     "name": "Sam Darnold",
+     "position": "QB",
+     "pro_team": "SEA",
+     "lineup_slot_id": 20,
+     "lineup_slot": "BE",
+     "started": false,
+     "eligible_slots": [
+      0,
+      7,
+      20,
+      21
+     ],
+     "points": 0.0
+    },
+    {
+     "projected": 7.5,
+     "game_utc": "2026-12-06T18:00:00+00:00",
+     "game": "at TEN",
+     "player_id": 4360635,
+     "name": "Chig Okonkwo",
+     "position": "TE",
+     "pro_team": "WSH",
+     "lineup_slot_id": 20,
+     "lineup_slot": "BE",
+     "started": false,
+     "eligible_slots": [
+      5,
+      6,
+      23,
+      7,
+      20,
+      21
+     ],
+     "points": 0.0
     }
    ]
   },
   "11": {
-   "points": 0.0,
+   "points": 17.5,
    "players": [
     {
      "projected": 15.3,
@@ -3618,7 +3621,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 17.5
     },
     {
      "projected": 13.0,
@@ -3729,7 +3732,7 @@
      "points": 0.0
     },
     {
-     "projected": 8.0,
+     "projected": 8.6,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "vs CIN",
      "player_id": 4870653,
@@ -3744,28 +3747,6 @@
       3,
       4,
       5,
-      23,
-      7,
-      20,
-      21
-     ],
-     "points": 0.0
-    },
-    {
-     "projected": 0.0,
-     "game_utc": null,
-     "game": null,
-     "player_id": 4686658,
-     "name": "Mike Washington Jr.",
-     "position": "RB",
-     "pro_team": "LV",
-     "lineup_slot_id": 20,
-     "lineup_slot": "BE",
-     "started": false,
-     "eligible_slots": [
-      25,
-      2,
-      3,
       23,
       7,
       20,
@@ -3797,7 +3778,7 @@
      "points": 0.0
     },
     {
-     "projected": 15.3,
+     "projected": 15.4,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "vs SF",
      "player_id": 4433970,
@@ -3834,27 +3815,6 @@
      "points": 0.0
     },
     {
-     "projected": 3.0,
-     "game_utc": "2026-12-06T18:00:00+00:00",
-     "game": "at NO",
-     "player_id": 4819231,
-     "name": "Kaleb Johnson",
-     "position": "RB",
-     "pro_team": "GB",
-     "lineup_slot_id": 20,
-     "lineup_slot": "BE",
-     "started": false,
-     "eligible_slots": [
-      2,
-      3,
-      23,
-      7,
-      20,
-      21
-     ],
-     "points": 0.0
-    },
-    {
      "projected": 15.7,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "vs WSH",
@@ -3874,7 +3834,7 @@
      "points": 0.0
     },
     {
-     "projected": 4.9,
+     "projected": 1.9,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "at ATL",
      "player_id": 4912274,
@@ -3932,21 +3892,84 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 4.3
     },
     {
-     "projected": 7.1,
-     "game_utc": "2026-12-06T18:00:00+00:00",
-     "game": "at CLE",
-     "player_id": -16004,
-     "name": "Bengals D/ST",
+     "projected": 7.0,
+     "game_utc": "2026-12-06T21:05:00+00:00",
+     "game": "at ARI",
+     "player_id": -16021,
+     "name": "Eagles D/ST",
      "position": "D/ST",
-     "pro_team": "CIN",
+     "pro_team": "PHI",
      "lineup_slot_id": 16,
      "lineup_slot": "D/ST",
      "started": true,
      "eligible_slots": [
       16,
+      20,
+      21
+     ],
+     "points": 0.0
+    },
+    {
+     "projected": 8.0,
+     "game_utc": "2026-12-06T18:00:00+00:00",
+     "game": "vs SF",
+     "player_id": 4040761,
+     "name": "Devin Singletary",
+     "position": "RB",
+     "pro_team": "NYG",
+     "lineup_slot_id": 20,
+     "lineup_slot": "BE",
+     "started": false,
+     "eligible_slots": [
+      2,
+      3,
+      23,
+      7,
+      20,
+      21
+     ],
+     "points": 0.0
+    },
+    {
+     "projected": 2.8,
+     "game_utc": "2026-12-06T21:05:00+00:00",
+     "game": "at ARI",
+     "player_id": 4429013,
+     "name": "Tank Bigsby",
+     "position": "RB",
+     "pro_team": "PHI",
+     "lineup_slot_id": 21,
+     "lineup_slot": "IR",
+     "started": false,
+     "eligible_slots": [
+      2,
+      3,
+      23,
+      7,
+      20,
+      21
+     ],
+     "points": 0.0
+    },
+    {
+     "projected": 7.1,
+     "game_utc": "2026-12-06T18:00:00+00:00",
+     "game": "vs LAC",
+     "player_id": 4430871,
+     "name": "Sean Tucker",
+     "position": "RB",
+     "pro_team": "TB",
+     "lineup_slot_id": 20,
+     "lineup_slot": "BE",
+     "started": false,
+     "eligible_slots": [
+      2,
+      3,
+      23,
+      7,
       20,
       21
      ],
@@ -4023,7 +4046,7 @@
      "points": 0.0
     },
     {
-     "projected": 21.7,
+     "projected": 20.8,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "vs LAC",
      "player_id": 4596448,
@@ -4207,24 +4230,6 @@
      "points": 0.0
     },
     {
-     "projected": 4.2,
-     "game_utc": "2026-12-06T21:25:00+00:00",
-     "game": "at MIN",
-     "player_id": -16029,
-     "name": "Panthers D/ST",
-     "position": "D/ST",
-     "pro_team": "CAR",
-     "lineup_slot_id": 20,
-     "lineup_slot": "BE",
-     "started": false,
-     "eligible_slots": [
-      16,
-      20,
-      21
-     ],
-     "points": 0.0
-    },
-    {
      "projected": 0.0,
      "game_utc": null,
      "game": null,
@@ -4313,7 +4318,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 4.8
     },
     {
      "projected": 7.5,
@@ -4350,14 +4355,35 @@
       21
      ],
      "points": 0.0
+    },
+    {
+     "projected": 2.2,
+     "game_utc": "2026-12-06T21:05:00+00:00",
+     "game": "at ARI",
+     "player_id": 4431545,
+     "name": "Will Shipley",
+     "position": "RB",
+     "pro_team": "PHI",
+     "lineup_slot_id": 20,
+     "lineup_slot": "BE",
+     "started": false,
+     "eligible_slots": [
+      2,
+      3,
+      23,
+      7,
+      20,
+      21
+     ],
+     "points": 0.0
     }
    ]
   },
   "3": {
-   "points": 0.0,
+   "points": 19.8,
    "players": [
     {
-     "projected": 17.6,
+     "projected": 18.3,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "at CLE",
      "player_id": 4362628,
@@ -4420,10 +4446,10 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 7.2
     },
     {
-     "projected": 10.6,
+     "projected": 10.9,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "vs CIN",
      "player_id": 4685702,
@@ -4444,7 +4470,7 @@
      "points": 0.0
     },
     {
-     "projected": 15.5,
+     "projected": 0.0,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "at CHI",
      "player_id": 4882093,
@@ -4488,7 +4514,7 @@
      "points": 0.0
     },
     {
-     "projected": 7.9,
+     "projected": 8.6,
      "game_utc": "2026-12-06T18:00:00+00:00",
      "game": "vs CIN",
      "player_id": 5083076,
@@ -4569,7 +4595,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 12.6
     },
     {
      "projected": 10.6,
@@ -4594,7 +4620,7 @@
      "points": 0.0
     },
     {
-     "projected": 6.1,
+     "projected": 7.1,
      "game_utc": "2026-12-07T01:20:00+00:00",
      "game": "at PIT",
      "player_id": 4366031,
