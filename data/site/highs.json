@@ -743,6 +743,68 @@
 "points":172.34,
 "team_id":7
 }
+},
+{
+"week":13,
+"per_league":{
+"EMP":{
+"slot_id":"EMP-03",
+"owner":"Druv Murthy",
+"team_name":"Druv's Daring Team",
+"points":157.52,
+"team_id":2
+},
+"GOT":{
+"slot_id":"GOT-07",
+"owner":"Rohan Bhargava",
+"team_name":"Rohan's Rowdy Team",
+"points":136.38,
+"team_id":10
+},
+"BEA":{
+"slot_id":"BEA-07",
+"owner":"Christopher Teixeira",
+"team_name":"Maye Flower",
+"points":121.76,
+"team_id":6
+},
+"HAR":{
+"slot_id":"HAR-02",
+"owner":"Nhi Dang",
+"team_name":"Mimi Family",
+"points":163.12,
+"team_id":3
+},
+"ALC":{
+"slot_id":"ALC-05",
+"owner":"Mark Karlson",
+"team_name":"Mark's Magnificent Team",
+"points":139.92,
+"team_id":11
+},
+"ALL":{
+"slot_id":"ALL-06",
+"owner":"Ben Lieber",
+"team_name":"Beliebe In Miracles",
+"points":135.86,
+"team_id":11
+},
+"C2C":{
+"slot_id":"C2C-06",
+"owner":"Rich Riley",
+"team_name":"Rich's Rowdy Team",
+"points":119.3,
+"team_id":9
+}
+},
+"overall":{
+"league_code":"HAR",
+"slot_id":"HAR-02",
+"owner":"Nhi Dang",
+"team_name":"Mimi Family",
+"points":163.12,
+"team_id":3
+}
 }
 ],
 "leaderboard":[
@@ -796,6 +858,13 @@
 "count":3
 },
 {
+"slot_id":"C2C-06",
+"owner":"Rich Riley",
+"league_code":"C2C",
+"team_name":"Rich's Rowdy Team",
+"count":3
+},
+{
 "slot_id":"EMP-09",
 "owner":"Matt Gates",
 "league_code":"EMP",
@@ -810,10 +879,24 @@
 "count":2
 },
 {
+"slot_id":"GOT-07",
+"owner":"Rohan Bhargava",
+"league_code":"GOT",
+"team_name":"Rohan's Rowdy Team",
+"count":2
+},
+{
 "slot_id":"BEA-11",
 "owner":"Prateek Mehta",
 "league_code":"BEA",
 "team_name":"Prateek's Perfect Team",
+"count":2
+},
+{
+"slot_id":"BEA-07",
+"owner":"Christopher Teixeira",
+"league_code":"BEA",
+"team_name":"Maye Flower",
 "count":2
 },
 {
@@ -894,10 +977,10 @@
 "count":2
 },
 {
-"slot_id":"C2C-06",
-"owner":"Rich Riley",
-"league_code":"C2C",
-"team_name":"Rich's Rowdy Team",
+"slot_id":"ALL-06",
+"owner":"Ben Lieber",
+"league_code":"ALL",
+"team_name":"Beliebe In Miracles",
 "count":2
 },
 {
@@ -922,6 +1005,13 @@
 "count":1
 },
 {
+"slot_id":"EMP-03",
+"owner":"Druv Murthy",
+"league_code":"EMP",
+"team_name":"Druv's Daring Team",
+"count":1
+},
+{
 "slot_id":"GOT-02",
 "owner":"Santiago Castillo",
 "league_code":"GOT",
@@ -933,13 +1023,6 @@
 "owner":"Zoe Stern",
 "league_code":"GOT",
 "team_name":"Zoe's Team",
-"count":1
-},
-{
-"slot_id":"GOT-07",
-"owner":"Rohan Bhargava",
-"league_code":"GOT",
-"team_name":"Rohan's Rowdy Team",
 "count":1
 },
 {
@@ -961,13 +1044,6 @@
 "owner":"Nadir Tekarli",
 "league_code":"BEA",
 "team_name":"Salt Lake Dirty Sodas",
-"count":1
-},
-{
-"slot_id":"BEA-07",
-"owner":"Christopher Teixeira",
-"league_code":"BEA",
-"team_name":"Maye Flower",
 "count":1
 },
 {
@@ -1013,6 +1089,13 @@
 "count":1
 },
 {
+"slot_id":"HAR-02",
+"owner":"Nhi Dang",
+"league_code":"HAR",
+"team_name":"Mimi Family",
+"count":1
+},
+{
 "slot_id":"ALC-09",
 "owner":"Sam Hoffman",
 "league_code":"ALC",
@@ -1027,10 +1110,10 @@
 "count":1
 },
 {
-"slot_id":"ALL-06",
-"owner":"Ben Lieber",
-"league_code":"ALL",
-"team_name":"Beliebe In Miracles",
+"slot_id":"ALC-05",
+"owner":"Mark Karlson",
+"league_code":"ALC",
+"team_name":"Mark's Magnificent Team",
 "count":1
 },
 {

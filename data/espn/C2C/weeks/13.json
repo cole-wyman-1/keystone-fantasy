@@ -1,103 +1,103 @@
 {
  "scoring_period": 13,
  "matchup_period": 13,
- "complete": false,
- "fetched_utc": "2026-12-07T22:50:24+00:00",
+ "complete": true,
+ "fetched_utc": "2026-12-08T21:21:22+00:00",
  "matchups": [
   {
-   "home_win_prob": 0.99,
-   "away_win_prob": 0.01,
-   "home_projected": 99.97,
-   "away_projected": 40.88,
+   "home_win_prob": null,
+   "away_win_prob": null,
+   "home_projected": null,
+   "away_projected": null,
    "matchup_id": 73,
    "matchup_period": 13,
    "home_team_id": 12,
    "away_team_id": 8,
-   "home_points": 82.7,
+   "home_points": 90.52,
    "away_points": 40.88,
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "playoff_tier": "NONE",
    "is_bye": false
   },
   {
-   "home_win_prob": 0.99,
-   "away_win_prob": 0.01,
-   "home_projected": 118.52,
-   "away_projected": 86.08,
+   "home_win_prob": null,
+   "away_win_prob": null,
+   "home_projected": null,
+   "away_projected": null,
    "matchup_id": 74,
    "matchup_period": 13,
    "home_team_id": 6,
    "away_team_id": 1,
-   "home_points": 106.3,
+   "home_points": 110.1,
    "away_points": 86.08,
-   "winner": "UNDECIDED",
+   "winner": "HOME",
    "playoff_tier": "NONE",
    "is_bye": false
   },
   {
-   "home_win_prob": 0.76,
-   "away_win_prob": 0.24,
-   "home_projected": 119.3,
-   "away_projected": 104.16,
+   "home_win_prob": null,
+   "away_win_prob": null,
+   "home_projected": null,
+   "away_projected": null,
    "matchup_id": 75,
    "matchup_period": 13,
    "home_team_id": 9,
    "away_team_id": 4,
    "home_points": 119.3,
-   "away_points": 55.74,
-   "winner": "UNDECIDED",
+   "away_points": 99.84,
+   "winner": "HOME",
    "playoff_tier": "NONE",
    "is_bye": false
   },
   {
-   "home_win_prob": 0.99,
-   "away_win_prob": 0.01,
-   "home_projected": 119.09,
-   "away_projected": 97.87,
+   "home_win_prob": null,
+   "away_win_prob": null,
+   "home_projected": null,
+   "away_projected": null,
    "matchup_id": 76,
    "matchup_period": 13,
    "home_team_id": 11,
    "away_team_id": 7,
-   "home_points": 105.36,
-   "away_points": 82.7,
-   "winner": "UNDECIDED",
+   "home_points": 111.46,
+   "away_points": 108.2,
+   "winner": "HOME",
    "playoff_tier": "NONE",
    "is_bye": false
   },
   {
-   "home_win_prob": 0.01,
-   "away_win_prob": 0.99,
-   "home_projected": 53.12,
-   "away_projected": 75.25,
+   "home_win_prob": null,
+   "away_win_prob": null,
+   "home_projected": null,
+   "away_projected": null,
    "matchup_id": 77,
    "matchup_period": 13,
    "home_team_id": 2,
    "away_team_id": 5,
    "home_points": 53.12,
-   "away_points": 58.5,
-   "winner": "UNDECIDED",
+   "away_points": 76.9,
+   "winner": "AWAY",
    "playoff_tier": "NONE",
    "is_bye": false
   },
   {
-   "home_win_prob": 0.32,
-   "away_win_prob": 0.68,
-   "home_projected": 97.11,
-   "away_projected": 100.64,
+   "home_win_prob": null,
+   "away_win_prob": null,
+   "home_projected": null,
+   "away_projected": null,
    "matchup_id": 78,
    "matchup_period": 13,
    "home_team_id": 10,
    "away_team_id": 3,
-   "home_points": 81.52,
+   "home_points": 90.82,
    "away_points": 100.64,
-   "winner": "UNDECIDED",
+   "winner": "AWAY",
    "playoff_tier": "NONE",
    "is_bye": false
   }
  ],
  "lineups": {
   "12": {
-   "points": 82.7,
+   "points": 90.52,
    "players": [
     {
      "projected": 15.3,
@@ -244,7 +244,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 7.82
     },
     {
      "projected": 3.3,
@@ -393,7 +393,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 1.8
     },
     {
      "projected": 7.0,
@@ -880,7 +880,7 @@
    ]
   },
   "6": {
-   "points": 106.3,
+   "points": 110.1,
    "players": [
     {
      "projected": 14.9,
@@ -945,7 +945,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 3.8
     },
     {
      "projected": 9.9,
@@ -1195,7 +1195,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 16.1
     },
     {
      "projected": 14.9,
@@ -1965,7 +1965,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 1.7
     },
     {
      "projected": 4.2,
@@ -2032,7 +2032,7 @@
    ]
   },
   "4": {
-   "points": 55.74,
+   "points": 99.84,
    "players": [
     {
      "projected": 21.0,
@@ -2054,7 +2054,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 4.2
     },
     {
      "projected": 12.0,
@@ -2177,7 +2177,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 13.0
     },
     {
      "projected": 0.0,
@@ -2238,7 +2238,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 13.0
     },
     {
      "projected": 20.4,
@@ -2300,7 +2300,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 3.2
     },
     {
      "projected": 4.6,
@@ -2406,12 +2406,12 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 10.7
     }
    ]
   },
   "11": {
-   "points": 105.36,
+   "points": 111.46,
    "players": [
     {
      "projected": 18.0,
@@ -2475,7 +2475,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 6.1
     },
     {
      "projected": 0.0,
@@ -2819,7 +2819,7 @@
    ]
   },
   "7": {
-   "points": 82.7,
+   "points": 108.2,
    "players": [
     {
      "projected": 17.6,
@@ -3047,7 +3047,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 25.5
     },
     {
      "projected": 7.8,
@@ -3582,12 +3582,12 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 6.28
     }
    ]
   },
   "5": {
-   "points": 58.5,
+   "points": 76.9,
    "players": [
     {
      "projected": 12.3,
@@ -3630,7 +3630,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 18.4
     },
     {
      "projected": 0.0,
@@ -3972,7 +3972,7 @@
    ]
   },
   "10": {
-   "points": 81.52,
+   "points": 90.82,
    "players": [
     {
      "projected": 0.0,
@@ -4138,7 +4138,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 4.0
     },
     {
      "projected": 18.7,
@@ -4244,7 +4244,7 @@
       20,
       21
      ],
-     "points": 0.0
+     "points": 5.3
     },
     {
      "projected": 7.0,
