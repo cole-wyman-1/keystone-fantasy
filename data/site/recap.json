@@ -1,0 +1,2604 @@
+{
+"regular_season_weeks":14,
+"through_week":14,
+"final":true,
+"totals":{
+"games":588,
+"points":123359.52,
+"average":104.9,
+"within_one":12
+},
+"sections":[
+{
+"id":"big",
+"title":"The big ones",
+"awards":[
+{
+"id":"best_record",
+"emoji":"🏆",
+"title":"The Wagon",
+"stat":"Best record",
+"blurb":"Everybody hop on.",
+"entries":[
+{
+"slot_id":"HAR-07",
+"owner":"Caroline Scala",
+"team_name":"Sunday Scaries",
+"league_code":"HAR",
+"value":0.8571,
+"display":"12-2",
+"detail":"1,692.12 points for",
+"rank":1
+},
+{
+"slot_id":"C2C-06",
+"owner":"Rich Riley",
+"team_name":"Rich's Rowdy Team",
+"league_code":"C2C",
+"value":0.8571,
+"display":"12-2",
+"detail":"1,635.48 points for",
+"rank":1
+},
+{
+"slot_id":"ALL-09",
+"owner":"Omer Khan",
+"team_name":"Omer's Otherworldly Team",
+"league_code":"ALL",
+"value":0.7857,
+"display":"11-3",
+"detail":"1,843.62 points for",
+"rank":3
+},
+{
+"slot_id":"C2C-03",
+"owner":"Gaby Lichucki",
+"team_name":"yay sports",
+"league_code":"C2C",
+"value":0.7857,
+"display":"11-3",
+"detail":"1,828.50 points for",
+"rank":3
+},
+{
+"slot_id":"EMP-05",
+"owner":"Bradley Hart",
+"team_name":"Synergistic optimization",
+"league_code":"EMP",
+"value":0.7857,
+"display":"11-3",
+"detail":"1,748.58 points for",
+"rank":3
+}
+]
+},
+{
+"id":"most_pf",
+"emoji":"🔥",
+"title":"The Scoring Machine",
+"stat":"Most points for",
+"blurb":"Put up numbers all season long.",
+"entries":[
+{
+"slot_id":"ALL-09",
+"owner":"Omer Khan",
+"team_name":"Omer's Otherworldly Team",
+"league_code":"ALL",
+"value":1843.62,
+"display":"1,843.62",
+"detail":"131.69 per week, 11-3",
+"rank":1
+},
+{
+"slot_id":"ALC-02",
+"owner":"Jonathan Wong",
+"team_name":"J Wong",
+"league_code":"ALC",
+"value":1829.2,
+"display":"1,829.20",
+"detail":"130.66 per week, 8-6",
+"rank":2
+},
+{
+"slot_id":"C2C-03",
+"owner":"Gaby Lichucki",
+"team_name":"yay sports",
+"league_code":"C2C",
+"value":1828.5,
+"display":"1,828.50",
+"detail":"130.61 per week, 11-3",
+"rank":3
+},
+{
+"slot_id":"ALC-08",
+"owner":"Hersh lakdawala",
+"team_name":"The Ja’Marrican Dream",
+"league_code":"ALC",
+"value":1799.94,
+"display":"1,799.94",
+"detail":"128.57 per week, 7-7",
+"rank":4
+},
+{
+"slot_id":"EMP-08",
+"owner":"Cole Wyman",
+"team_name":"Manhattan Elitists",
+"league_code":"EMP",
+"value":1758.64,
+"display":"1,758.64",
+"detail":"125.62 per week, 9-5",
+"rank":5
+}
+]
+},
+{
+"id":"least_pa",
+"emoji":"🧱",
+"title":"The Brick Wall",
+"stat":"Fewest points against",
+"blurb":"Best defense in a game where nobody plays defense.",
+"entries":[
+{
+"slot_id":"GOT-06",
+"owner":"Zoe Stern",
+"team_name":"Zoe's Team",
+"league_code":"GOT",
+"value":1266.8,
+"display":"1,266.80",
+"detail":"90.49 allowed per week, 9-5",
+"rank":1
+},
+{
+"slot_id":"HAR-07",
+"owner":"Caroline Scala",
+"team_name":"Sunday Scaries",
+"league_code":"HAR",
+"value":1273.14,
+"display":"1,273.14",
+"detail":"90.94 allowed per week, 12-2",
+"rank":2
+},
+{
+"slot_id":"HAR-03",
+"owner":"Samuel Peter",
+"team_name":"Team 17",
+"league_code":"HAR",
+"value":1287.0,
+"display":"1,287.00",
+"detail":"91.93 allowed per week, 9-5",
+"rank":3
+},
+{
+"slot_id":"BEA-04",
+"owner":"Jacqui Lemire",
+"team_name":"Uncommon Champions",
+"league_code":"BEA",
+"value":1302.1,
+"display":"1,302.10",
+"detail":"93.01 allowed per week, 9-5",
+"rank":4
+},
+{
+"slot_id":"EMP-10",
+"owner":"Jacob Salant",
+"team_name":"Team Salant",
+"league_code":"EMP",
+"value":1305.42,
+"display":"1,305.42",
+"detail":"93.24 allowed per week, 9-5",
+"rank":5
+}
+]
+},
+{
+"id":"best_week",
+"emoji":"💥",
+"title":"The Nuke",
+"stat":"Most points in a week",
+"blurb":"No survivors.",
+"entries":[
+{
+"slot_id":"ALL-09",
+"owner":"Omer Khan",
+"team_name":"Omer's Otherworldly Team",
+"league_code":"ALL",
+"value":204.5,
+"display":"204.50",
+"detail":"vs Seapigeons, 204.50 to 131.32",
+"week":1,
+"matchup_key":"all-w1-6",
+"rank":1
+},
+{
+"slot_id":"ALC-02",
+"owner":"Jonathan Wong",
+"team_name":"J Wong",
+"league_code":"ALC",
+"value":196.46,
+"display":"196.46",
+"detail":"vs RL Remarkables, 196.46 to 90.20",
+"week":10,
+"matchup_key":"alc-w10-57",
+"rank":2
+},
+{
+"slot_id":"BEA-10",
+"owner":"Nadir Tekarli",
+"team_name":"Salt Lake Dirty Sodas",
+"league_code":"BEA",
+"value":188.66,
+"display":"188.66",
+"detail":"vs LIFO The Party, 188.66 to 125.44",
+"week":5,
+"matchup_key":"bea-w5-25",
+"rank":3
+},
+{
+"slot_id":"EMP-09",
+"owner":"Matt Gates",
+"team_name":"Aussie Aussie Aussie Oi Oi Oi",
+"league_code":"EMP",
+"value":187.26,
+"display":"187.26",
+"detail":"vs Manhattan Elitists, 187.26 to 155.40",
+"week":5,
+"matchup_key":"emp-w5-27",
+"rank":4
+},
+{
+"slot_id":"ALL-04",
+"owner":"Jacob Lehman",
+"team_name":"K-Pop Lehman's Punters",
+"league_code":"ALL",
+"value":178.04,
+"display":"178.04",
+"detail":"vs ben's Brilliant Team, 178.04 to 97.78",
+"week":14,
+"matchup_key":"all-w14-81",
+"rank":5
+}
+]
+},
+{
+"id":"worst_week",
+"emoji":"🧊",
+"title":"The Ice Age",
+"stat":"Fewest points in a week",
+"blurb":"We have all been there. Not quite this far, though.",
+"entries":[
+{
+"slot_id":"EMP-07",
+"owner":"Kelton Berry",
+"team_name":"Kelton's Deluxe Team",
+"league_code":"EMP",
+"value":15.04,
+"display":"15.04",
+"detail":"vs Team Salant, 15.04 to 113.34",
+"week":12,
+"matchup_key":"emp-w12-67",
+"rank":1
+},
+{
+"slot_id":"EMP-07",
+"owner":"Kelton Berry",
+"team_name":"Kelton's Deluxe Team",
+"league_code":"EMP",
+"value":26.04,
+"display":"26.04",
+"detail":"vs Amelia's Awesome Team, 26.04 to 100.86",
+"week":10,
+"matchup_key":"emp-w10-55",
+"rank":2
+},
+{
+"slot_id":"C2C-09",
+"owner":"Ande Shen",
+"team_name":"Ande's Awesome Team",
+"league_code":"C2C",
+"value":32.8,
+"display":"32.80",
+"detail":"vs Aseem's Team, 32.80 to 94.30",
+"week":10,
+"matchup_key":"c2c-w10-59",
+"rank":3
+},
+{
+"slot_id":"HAR-10",
+"owner":"Sowmya Sridhar",
+"team_name":"clueless part three",
+"league_code":"HAR",
+"value":33.46,
+"display":"33.46",
+"detail":"vs All Vibes, 33.46 to 96.58",
+"week":9,
+"matchup_key":"har-w9-52",
+"rank":4
+},
+{
+"slot_id":"HAR-11",
+"owner":"Gabriele Corbetta",
+"team_name":"Gabriele's Great Team",
+"league_code":"HAR",
+"value":33.5,
+"display":"33.50",
+"detail":"vs clueless part three, 33.50 to 94.82",
+"week":7,
+"matchup_key":"har-w7-42",
+"rank":5
+}
+]
+},
+{
+"id":"most_pa",
+"emoji":"🎯",
+"title":"The Dartboard",
+"stat":"Most points against",
+"blurb":"Everybody brought their A game against this team.",
+"entries":[
+{
+"slot_id":"ALL-11",
+"owner":"Max Gross",
+"team_name":"Max's Magnificent Team",
+"league_code":"ALL",
+"value":1694.92,
+"display":"1,694.92",
+"detail":"121.07 allowed per week, 5-9",
+"rank":1
+},
+{
+"slot_id":"ALL-10",
+"owner":"Benjamin Christensen",
+"team_name":"Seapigeons",
+"league_code":"ALL",
+"value":1682.54,
+"display":"1,682.54",
+"detail":"120.18 allowed per week, 6-8",
+"rank":2
+},
+{
+"slot_id":"GOT-07",
+"owner":"Rohan Bhargava",
+"team_name":"Rohan's Rowdy Team",
+"league_code":"GOT",
+"value":1626.64,
+"display":"1,626.64",
+"detail":"116.19 allowed per week, 8-6",
+"rank":3
+},
+{
+"slot_id":"ALL-05",
+"owner":"Ben Klopack",
+"team_name":"ben's Brilliant Team",
+"league_code":"ALL",
+"value":1626.28,
+"display":"1,626.28",
+"detail":"116.16 allowed per week, 5-9",
+"rank":4
+},
+{
+"slot_id":"HAR-11",
+"owner":"Gabriele Corbetta",
+"team_name":"Gabriele's Great Team",
+"league_code":"HAR",
+"value":1620.76,
+"display":"1,620.76",
+"detail":"115.77 allowed per week, 3-11",
+"rank":5
+}
+]
+},
+{
+"id":"worst_record",
+"emoji":"🚽",
+"title":"The Basement",
+"stat":"Worst record",
+"blurb":"There is always next year.",
+"entries":[
+{
+"slot_id":"EMP-01",
+"owner":"Prajeet Sarker",
+"team_name":"TheGenoSmithExperience",
+"league_code":"EMP",
+"value":0.0714,
+"display":"1-13",
+"detail":"1,049.40 points for",
+"rank":1
+},
+{
+"slot_id":"HAR-10",
+"owner":"Sowmya Sridhar",
+"team_name":"clueless part three",
+"league_code":"HAR",
+"value":0.1429,
+"display":"2-12",
+"detail":"1,113.42 points for",
+"rank":2
+},
+{
+"slot_id":"EMP-07",
+"owner":"Kelton Berry",
+"team_name":"Kelton's Deluxe Team",
+"league_code":"EMP",
+"value":0.1429,
+"display":"2-12",
+"detail":"749.64 points for",
+"rank":2
+},
+{
+"slot_id":"HAR-11",
+"owner":"Gabriele Corbetta",
+"team_name":"Gabriele's Great Team",
+"league_code":"HAR",
+"value":0.2143,
+"display":"3-11",
+"detail":"1,251.98 points for",
+"rank":4
+},
+{
+"slot_id":"C2C-07",
+"owner":"Evan Sexton",
+"team_name":"Evan's Excellent Team",
+"league_code":"C2C",
+"value":0.2143,
+"display":"3-11",
+"detail":"1,218.84 points for",
+"rank":4
+}
+]
+},
+{
+"id":"least_pf",
+"emoji":"🪫",
+"title":"Low Battery",
+"stat":"Fewest points for",
+"blurb":"Please plug in your team.",
+"entries":[
+{
+"slot_id":"EMP-07",
+"owner":"Kelton Berry",
+"team_name":"Kelton's Deluxe Team",
+"league_code":"EMP",
+"value":749.64,
+"display":"749.64",
+"detail":"53.55 per week, 2-12",
+"rank":1
+},
+{
+"slot_id":"EMP-01",
+"owner":"Prajeet Sarker",
+"team_name":"TheGenoSmithExperience",
+"league_code":"EMP",
+"value":1049.4,
+"display":"1,049.40",
+"detail":"74.96 per week, 1-13",
+"rank":2
+},
+{
+"slot_id":"ALC-10",
+"owner":"Ranjeet Laungani",
+"team_name":"RL Remarkables",
+"league_code":"ALC",
+"value":1054.44,
+"display":"1,054.44",
+"detail":"75.32 per week, 3-11",
+"rank":3
+},
+{
+"slot_id":"GOT-04",
+"owner":"Sahil Singh",
+"team_name":"Sahil's Game of Throws",
+"league_code":"GOT",
+"value":1062.88,
+"display":"1,062.88",
+"detail":"75.92 per week, 3-11",
+"rank":4
+},
+{
+"slot_id":"C2C-09",
+"owner":"Ande Shen",
+"team_name":"Ande's Awesome Team",
+"league_code":"C2C",
+"value":1091.88,
+"display":"1,091.88",
+"detail":"77.99 per week, 3-11",
+"rank":5
+}
+]
+}
+]
+},
+{
+"id":"dominance",
+"title":"Hot hands and cold spells",
+"awards":[
+{
+"id":"weekly_highs",
+"emoji":"👑",
+"title":"The Crown Collector",
+"stat":"Most weekly high scores",
+"blurb":"Times finishing as the top score in their league.",
+"entries":[
+{
+"slot_id":"EMP-05",
+"owner":"Bradley Hart",
+"team_name":"Synergistic optimization",
+"league_code":"EMP",
+"value":6,
+"display":"6",
+"detail":"of 14 weeks",
+"rank":1
+},
+{
+"slot_id":"C2C-03",
+"owner":"Gaby Lichucki",
+"team_name":"yay sports",
+"league_code":"C2C",
+"value":5,
+"display":"5",
+"detail":"of 14 weeks",
+"rank":2
+},
+{
+"slot_id":"GOT-01",
+"owner":"Alice Khayami",
+"team_name":"Bijan Mustard",
+"league_code":"GOT",
+"value":5,
+"display":"5",
+"detail":"of 14 weeks",
+"rank":2
+},
+{
+"slot_id":"BEA-02",
+"owner":"Justin Metz",
+"team_name":"LIFO The Party",
+"league_code":"BEA",
+"value":4,
+"display":"4",
+"detail":"of 14 weeks",
+"rank":4
+},
+{
+"slot_id":"ALC-08",
+"owner":"Hersh lakdawala",
+"team_name":"The Ja’Marrican Dream",
+"league_code":"ALC",
+"value":3,
+"display":"3",
+"detail":"of 14 weeks",
+"rank":5
+}
+]
+},
+{
+"id":"all_play",
+"emoji":"🌍",
+"title":"Would Beat Anybody",
+"stat":"Best all-play record",
+"blurb":"The record if you played your whole league every single week.",
+"entries":[
+{
+"slot_id":"C2C-03",
+"owner":"Gaby Lichucki",
+"team_name":"yay sports",
+"league_code":"C2C",
+"value":0.844,
+"display":"84.4%",
+"detail":"130-24 all-play, 11-3 real",
+"rank":1
+},
+{
+"slot_id":"BEA-02",
+"owner":"Justin Metz",
+"team_name":"LIFO The Party",
+"league_code":"BEA",
+"value":0.779,
+"display":"77.9%",
+"detail":"120-34 all-play, 8-6 real",
+"rank":2
+},
+{
+"slot_id":"EMP-08",
+"owner":"Cole Wyman",
+"team_name":"Manhattan Elitists",
+"league_code":"EMP",
+"value":0.753,
+"display":"75.3%",
+"detail":"116-38 all-play, 9-5 real",
+"rank":3
+},
+{
+"slot_id":"EMP-05",
+"owner":"Bradley Hart",
+"team_name":"Synergistic optimization",
+"league_code":"EMP",
+"value":0.753,
+"display":"75.3%",
+"detail":"116-38 all-play, 11-3 real",
+"rank":3
+},
+{
+"slot_id":"ALC-08",
+"owner":"Hersh lakdawala",
+"team_name":"The Ja’Marrican Dream",
+"league_code":"ALC",
+"value":0.734,
+"display":"73.4%",
+"detail":"113-41 all-play, 7-7 real",
+"rank":5
+}
+]
+},
+{
+"id":"win_streak",
+"emoji":"🚀",
+"title":"Can't Lose",
+"stat":"Longest win streak",
+"blurb":"Insufferable in the group chat.",
+"entries":[
+{
+"slot_id":"HAR-07",
+"owner":"Caroline Scala",
+"team_name":"Sunday Scaries",
+"league_code":"HAR",
+"value":8,
+"display":"8 wins",
+"detail":"finished 12-2",
+"rank":1
+},
+{
+"slot_id":"C2C-06",
+"owner":"Rich Riley",
+"team_name":"Rich's Rowdy Team",
+"league_code":"C2C",
+"value":8,
+"display":"8 wins",
+"detail":"finished 12-2",
+"rank":1
+},
+{
+"slot_id":"ALC-01",
+"owner":"Roberto Zuban",
+"team_name":"Like a Good Nabers",
+"league_code":"ALC",
+"value":7,
+"display":"7 wins",
+"detail":"finished 9-5",
+"rank":3
+},
+{
+"slot_id":"C2C-02",
+"owner":"Alec Brockell",
+"team_name":"futbol americano",
+"league_code":"C2C",
+"value":7,
+"display":"7 wins",
+"detail":"finished 10-4",
+"rank":3
+},
+{
+"slot_id":"HAR-08",
+"owner":"Ranmit Pantle",
+"team_name":"Ranmit's Rudderless Randos",
+"league_code":"HAR",
+"value":7,
+"display":"7 wins",
+"detail":"finished 8-6",
+"rank":3
+}
+]
+},
+{
+"id":"loss_streak",
+"emoji":"🕳️",
+"title":"The Sinkhole",
+"stat":"Longest losing streak",
+"blurb":"Thoughts and prayers.",
+"entries":[
+{
+"slot_id":"C2C-07",
+"owner":"Evan Sexton",
+"team_name":"Evan's Excellent Team",
+"league_code":"C2C",
+"value":10,
+"display":"10 losses",
+"detail":"finished 3-11",
+"rank":1
+},
+{
+"slot_id":"GOT-04",
+"owner":"Sahil Singh",
+"team_name":"Sahil's Game of Throws",
+"league_code":"GOT",
+"value":10,
+"display":"10 losses",
+"detail":"finished 3-11",
+"rank":1
+},
+{
+"slot_id":"EMP-01",
+"owner":"Prajeet Sarker",
+"team_name":"TheGenoSmithExperience",
+"league_code":"EMP",
+"value":10,
+"display":"10 losses",
+"detail":"finished 1-13",
+"rank":1
+},
+{
+"slot_id":"ALC-03",
+"owner":"Catherine Goel",
+"team_name":"Brady Bunch",
+"league_code":"ALC",
+"value":9,
+"display":"9 losses",
+"detail":"finished 5-9",
+"rank":4
+},
+{
+"slot_id":"HAR-10",
+"owner":"Sowmya Sridhar",
+"team_name":"clueless part three",
+"league_code":"HAR",
+"value":7,
+"display":"7 losses",
+"detail":"finished 2-12",
+"rank":5
+}
+]
+},
+{
+"id":"hot_finish",
+"emoji":"🌶️",
+"title":"Peaking at the Right Time",
+"stat":"Best finish, last 4 weeks",
+"blurb":"Nobody wants to see this team in the playoffs.",
+"entries":[
+{
+"slot_id":"GOT-03",
+"owner":"Ashutosh Bajpai",
+"team_name":"Ashutosh's Astounding Team",
+"league_code":"GOT",
+"value":137.28,
+"display":"137.28",
+"detail":"per week, went 4-0",
+"rank":1
+},
+{
+"slot_id":"ALL-04",
+"owner":"Jacob Lehman",
+"team_name":"K-Pop Lehman's Punters",
+"league_code":"ALL",
+"value":133.105,
+"display":"133.10",
+"detail":"per week, went 4-0",
+"rank":2
+},
+{
+"slot_id":"ALC-08",
+"owner":"Hersh lakdawala",
+"team_name":"The Ja’Marrican Dream",
+"league_code":"ALC",
+"value":130.295,
+"display":"130.29",
+"detail":"per week, went 4-0",
+"rank":3
+},
+{
+"slot_id":"ALC-04",
+"owner":"Akshay Goel",
+"team_name":"First and Goel",
+"league_code":"ALC",
+"value":128.29,
+"display":"128.29",
+"detail":"per week, went 3-1",
+"rank":4
+},
+{
+"slot_id":"HAR-02",
+"owner":"Nhi Dang",
+"team_name":"Mimi Family",
+"league_code":"HAR",
+"value":127.805,
+"display":"127.80",
+"detail":"per week, went 3-1",
+"rank":5
+}
+]
+},
+{
+"id":"blowout",
+"emoji":"🚂",
+"title":"The Steamroller",
+"stat":"Biggest blowout",
+"blurb":"It was over by the early games.",
+"entries":[
+{
+"slot_id":"ALC-04",
+"owner":"Akshay Goel",
+"team_name":"First and Goel",
+"league_code":"ALC",
+"value":113.78,
+"display":"+113.78",
+"detail":"vs RL Remarkables, 172.34 to 58.56",
+"week":12,
+"matchup_key":"alc-w12-67",
+"rank":1
+},
+{
+"slot_id":"ALL-05",
+"owner":"Ben Klopack",
+"team_name":"ben's Brilliant Team",
+"league_code":"ALL",
+"value":109.96,
+"display":"+109.96",
+"detail":"vs Jack's Scary Team, 169.76 to 59.80",
+"week":2,
+"matchup_key":"all-w2-10",
+"rank":2
+},
+{
+"slot_id":"ALC-02",
+"owner":"Jonathan Wong",
+"team_name":"J Wong",
+"league_code":"ALC",
+"value":106.26,
+"display":"+106.26",
+"detail":"vs RL Remarkables, 196.46 to 90.20",
+"week":10,
+"matchup_key":"alc-w10-57",
+"rank":3
+},
+{
+"slot_id":"EMP-05",
+"owner":"Bradley Hart",
+"team_name":"Synergistic optimization",
+"league_code":"EMP",
+"value":101.04,
+"display":"+101.04",
+"detail":"vs Kelton's Deluxe Team, 160.26 to 59.22",
+"week":2,
+"matchup_key":"emp-w2-7",
+"rank":4
+},
+{
+"slot_id":"HAR-09",
+"owner":"Tyler Richards",
+"team_name":"CoolName?utm_source=chatgpt.com",
+"league_code":"HAR",
+"value":99.6,
+"display":"+99.60",
+"detail":"vs clueless part three, 170.50 to 70.90",
+"week":5,
+"matchup_key":"har-w5-29",
+"rank":5
+}
+]
+}
+]
+},
+{
+"id":"luck",
+"title":"Luck and heartbreak",
+"awards":[
+{
+"id":"luckiest",
+"emoji":"🍀",
+"title":"The Horseshoe",
+"stat":"Luckiest team",
+"blurb":"Wins above what their scoring deserved (all-play expected wins).",
+"entries":[
+{
+"slot_id":"ALC-12",
+"owner":"League Manager",
+"team_name":"Key's Top-Notch Team",
+"league_code":"ALC",
+"value":4.09,
+"display":"+4.09",
+"detail":"9-5, expected 4.9 wins",
+"rank":1
+},
+{
+"slot_id":"EMP-11",
+"owner":"Victoire Cagniart",
+"team_name":"Victoire's Spirited Team",
+"league_code":"EMP",
+"value":2.86,
+"display":"+2.86",
+"detail":"10-4, expected 7.1 wins",
+"rank":2
+},
+{
+"slot_id":"C2C-06",
+"owner":"Rich Riley",
+"team_name":"Rich's Rowdy Team",
+"league_code":"C2C",
+"value":2.27,
+"display":"+2.27",
+"detail":"12-2, expected 9.7 wins",
+"rank":3
+},
+{
+"slot_id":"HAR-02",
+"owner":"Nhi Dang",
+"team_name":"Mimi Family",
+"league_code":"HAR",
+"value":2.27,
+"display":"+2.27",
+"detail":"10-4, expected 7.7 wins",
+"rank":3
+},
+{
+"slot_id":"GOT-11",
+"owner":"Robert Mueller",
+"team_name":"Rob-in the Win",
+"league_code":"GOT",
+"value":2.18,
+"display":"+2.18",
+"detail":"10-4, expected 7.8 wins",
+"rank":5
+}
+]
+},
+{
+"id":"unluckiest",
+"emoji":"🐈‍⬛",
+"title":"Snakebitten",
+"stat":"Unluckiest team",
+"blurb":"Wins below what their scoring deserved. The schedule maker owes them one.",
+"entries":[
+{
+"slot_id":"ALC-08",
+"owner":"Hersh lakdawala",
+"team_name":"The Ja’Marrican Dream",
+"league_code":"ALC",
+"value":-3.27,
+"display":"-3.27",
+"detail":"7-7, expected 10.3 wins",
+"rank":1
+},
+{
+"slot_id":"ALL-03",
+"owner":"Jeff Marowits",
+"team_name":"Unreasonable Hostility",
+"league_code":"ALL",
+"value":-3.0,
+"display":"-3.00",
+"detail":"5-9, expected 8.0 wins",
+"rank":2
+},
+{
+"slot_id":"BEA-02",
+"owner":"Justin Metz",
+"team_name":"LIFO The Party",
+"league_code":"BEA",
+"value":-2.91,
+"display":"-2.91",
+"detail":"8-6, expected 10.9 wins",
+"rank":3
+},
+{
+"slot_id":"HAR-11",
+"owner":"Gabriele Corbetta",
+"team_name":"Gabriele's Great Team",
+"league_code":"HAR",
+"value":-2.55,
+"display":"-2.55",
+"detail":"3-11, expected 5.5 wins",
+"rank":4
+},
+{
+"slot_id":"C2C-04",
+"owner":"Michael Gary",
+"team_name":"12th man",
+"league_code":"C2C",
+"value":-2.45,
+"display":"-2.45",
+"detail":"6-8, expected 8.4 wins",
+"rank":5
+}
+]
+},
+{
+"id":"best_loss",
+"emoji":"💔",
+"title":"The Moral Victory",
+"stat":"Most points in a loss",
+"blurb":"Did everything right. Still lost.",
+"entries":[
+{
+"slot_id":"EMP-08",
+"owner":"Cole Wyman",
+"team_name":"Manhattan Elitists",
+"league_code":"EMP",
+"value":155.4,
+"display":"155.40",
+"detail":"vs Aussie Aussie Aussie Oi Oi Oi, 155.40 to 187.26",
+"week":5,
+"matchup_key":"emp-w5-27",
+"rank":1
+},
+{
+"slot_id":"BEA-02",
+"owner":"Justin Metz",
+"team_name":"LIFO The Party",
+"league_code":"BEA",
+"value":154.22,
+"display":"154.22",
+"detail":"vs Prateek's Perfect Team, 154.22 to 163.42",
+"week":12,
+"matchup_key":"bea-w12-71",
+"rank":2
+},
+{
+"slot_id":"ALL-09",
+"owner":"Omer Khan",
+"team_name":"Omer's Otherworldly Team",
+"league_code":"ALL",
+"value":153.74,
+"display":"153.74",
+"detail":"vs Andre's Astounding Team, 153.74 to 176.86",
+"week":5,
+"matchup_key":"all-w5-26",
+"rank":3
+},
+{
+"slot_id":"GOT-06",
+"owner":"Zoe Stern",
+"team_name":"Zoe's Team",
+"league_code":"GOT",
+"value":148.54,
+"display":"148.54",
+"detail":"vs Bogdan's Brilliant Team, 148.54 to 154.52",
+"week":3,
+"matchup_key":"got-w3-17",
+"rank":4
+},
+{
+"slot_id":"ALL-07",
+"owner":"Mike Latona",
+"team_name":"The Bills Make Me Wanna, Shout!",
+"league_code":"ALL",
+"value":146.9,
+"display":"146.90",
+"detail":"vs Unreasonable Hostility, 146.90 to 147.66",
+"week":1,
+"matchup_key":"all-w1-2",
+"rank":5
+}
+]
+},
+{
+"id":"worst_win",
+"emoji":"🥷",
+"title":"The Heist",
+"stat":"Fewest points in a win",
+"blurb":"A win is a win. Don't ask questions.",
+"entries":[
+{
+"slot_id":"EMP-07",
+"owner":"Kelton Berry",
+"team_name":"Kelton's Deluxe Team",
+"league_code":"EMP",
+"value":56.1,
+"display":"56.10",
+"detail":"vs System of a 1st Down, 56.10 to 43.60",
+"week":6,
+"matchup_key":"emp-w6-31",
+"rank":1
+},
+{
+"slot_id":"EMP-05",
+"owner":"Bradley Hart",
+"team_name":"Synergistic optimization",
+"league_code":"EMP",
+"value":62.02,
+"display":"62.02",
+"detail":"vs Kelton's Deluxe Team, 62.02 to 35.38",
+"week":13,
+"matchup_key":"emp-w13-73",
+"rank":2
+},
+{
+"slot_id":"ALC-11",
+"owner":"Cedric Garcia",
+"team_name":"Cedric's Competitive Team",
+"league_code":"ALC",
+"value":64.12,
+"display":"64.12",
+"detail":"vs RL Remarkables, 64.12 to 57.88",
+"week":6,
+"matchup_key":"alc-w6-36",
+"rank":3
+},
+{
+"slot_id":"C2C-09",
+"owner":"Ande Shen",
+"team_name":"Ande's Awesome Team",
+"league_code":"C2C",
+"value":65.2,
+"display":"65.20",
+"detail":"vs Evan's Excellent Team, 65.20 to 60.30",
+"week":6,
+"matchup_key":"c2c-w6-31",
+"rank":4
+},
+{
+"slot_id":"ALL-07",
+"owner":"Mike Latona",
+"team_name":"The Bills Make Me Wanna, Shout!",
+"league_code":"ALL",
+"value":66.88,
+"display":"66.88",
+"detail":"vs The Commissioner, 66.88 to 64.80",
+"week":13,
+"matchup_key":"all-w13-73",
+"rank":5
+}
+]
+},
+{
+"id":"closest",
+"emoji":"📏",
+"title":"By a Whisker",
+"stat":"Closest win",
+"blurb":"Somebody is still thinking about this one.",
+"entries":[
+{
+"slot_id":"HAR-08",
+"owner":"Ranmit Pantle",
+"team_name":"Ranmit's Rudderless Randos",
+"league_code":"HAR",
+"value":0.02,
+"display":"+0.02",
+"detail":"vs All Sleepers, 108.16 to 108.14",
+"week":9,
+"matchup_key":"har-w9-50",
+"rank":1
+},
+{
+"slot_id":"ALL-11",
+"owner":"Max Gross",
+"team_name":"Max's Magnificent Team",
+"league_code":"ALL",
+"value":0.02,
+"display":"+0.02",
+"detail":"vs The Commissioner, 108.08 to 108.06",
+"week":8,
+"matchup_key":"all-w8-43",
+"rank":1
+},
+{
+"slot_id":"ALC-07",
+"owner":"Danielle Collazo",
+"team_name":"The Jets",
+"league_code":"ALC",
+"value":0.08,
+"display":"+0.08",
+"detail":"vs The Ja’Marrican Dream, 93.90 to 93.82",
+"week":7,
+"matchup_key":"alc-w7-40",
+"rank":3
+},
+{
+"slot_id":"ALL-04",
+"owner":"Jacob Lehman",
+"team_name":"K-Pop Lehman's Punters",
+"league_code":"ALL",
+"value":0.12,
+"display":"+0.12",
+"detail":"vs Unreasonable Hostility, 108.90 to 108.78",
+"week":6,
+"matchup_key":"all-w6-36",
+"rank":4
+},
+{
+"slot_id":"BEA-05",
+"owner":"Lukas Marmanis",
+"team_name":"Ackshually Tyler SHOUGH",
+"league_code":"BEA",
+"value":0.18,
+"display":"+0.18",
+"detail":"vs Maye Flower, 77.14 to 76.96",
+"week":3,
+"matchup_key":"bea-w3-14",
+"rank":5
+}
+]
+}
+]
+},
+{
+"id":"coaching",
+"title":"Coaching decisions",
+"awards":[
+{
+"id":"efficiency",
+"emoji":"🧠",
+"title":"Coach of the Year",
+"stat":"Best lineup efficiency",
+"blurb":"Share of the best possible lineup's points actually started.",
+"entries":[
+{
+"slot_id":"ALL-09",
+"owner":"Omer Khan",
+"team_name":"Omer's Otherworldly Team",
+"league_code":"ALL",
+"value":0.918,
+"display":"91.8%",
+"detail":"left 164.6 points on the table",
+"rank":1
+},
+{
+"slot_id":"ALC-06",
+"owner":"Cuau Trevino",
+"team_name":"Cuau MX",
+"league_code":"ALC",
+"value":0.9167,
+"display":"91.7%",
+"detail":"left 158.7 points on the table",
+"rank":2
+},
+{
+"slot_id":"ALL-07",
+"owner":"Mike Latona",
+"team_name":"The Bills Make Me Wanna, Shout!",
+"league_code":"ALL",
+"value":0.9141,
+"display":"91.4%",
+"detail":"left 143.7 points on the table",
+"rank":3
+},
+{
+"slot_id":"ALC-01",
+"owner":"Roberto Zuban",
+"team_name":"Like a Good Nabers",
+"league_code":"ALC",
+"value":0.9132,
+"display":"91.3%",
+"detail":"left 160.6 points on the table",
+"rank":4
+},
+{
+"slot_id":"ALL-03",
+"owner":"Jeff Marowits",
+"team_name":"Unreasonable Hostility",
+"league_code":"ALL",
+"value":0.9114,
+"display":"91.1%",
+"detail":"left 156.8 points on the table",
+"rank":5
+}
+]
+},
+{
+"id":"left_on_table",
+"emoji":"🪑",
+"title":"Bench Boss",
+"stat":"Most points left on the table",
+"blurb":"Season total, best possible lineup minus the one that was started.",
+"entries":[
+{
+"slot_id":"GOT-04",
+"owner":"Sahil Singh",
+"team_name":"Sahil's Game of Throws",
+"league_code":"GOT",
+"value":553.1,
+"display":"553.10",
+"detail":"39.5 per week",
+"rank":1
+},
+{
+"slot_id":"BEA-08",
+"owner":"Bill Leith",
+"team_name":"Bill's Best Team",
+"league_code":"BEA",
+"value":535.6,
+"display":"535.60",
+"detail":"38.3 per week",
+"rank":2
+},
+{
+"slot_id":"C2C-10",
+"owner":"Kylie Sagisi",
+"team_name":"Slim Reapers",
+"league_code":"C2C",
+"value":520.52,
+"display":"520.52",
+"detail":"37.2 per week",
+"rank":3
+},
+{
+"slot_id":"BEA-12",
+"owner":"Charlie Fairfax",
+"team_name":"Charlie's Team",
+"league_code":"BEA",
+"value":500.94,
+"display":"500.94",
+"detail":"35.8 per week",
+"rank":4
+},
+{
+"slot_id":"HAR-10",
+"owner":"Sowmya Sridhar",
+"team_name":"clueless part three",
+"league_code":"HAR",
+"value":498.6,
+"display":"498.60",
+"detail":"35.6 per week",
+"rank":5
+}
+]
+},
+{
+"id":"thrown",
+"emoji":"🤦",
+"title":"Beat Themselves",
+"stat":"Most losses a better lineup would have won",
+"blurb":"The winning lineup was on the roster the whole time.",
+"entries":[
+{
+"slot_id":"BEA-08",
+"owner":"Bill Leith",
+"team_name":"Bill's Best Team",
+"league_code":"BEA",
+"value":8,
+"display":"8",
+"detail":"of 10 losses",
+"rank":1
+},
+{
+"slot_id":"EMP-04",
+"owner":"Zach Macdonald",
+"team_name":"System of a 1st Down",
+"league_code":"EMP",
+"value":7,
+"display":"7",
+"detail":"of 8 losses",
+"rank":2
+},
+{
+"slot_id":"C2C-04",
+"owner":"Michael Gary",
+"team_name":"12th man",
+"league_code":"C2C",
+"value":6,
+"display":"6",
+"detail":"of 8 losses",
+"rank":3
+},
+{
+"slot_id":"C2C-12",
+"owner":"Aseem Mahajan",
+"team_name":"Aseem's Team",
+"league_code":"C2C",
+"value":6,
+"display":"6",
+"detail":"of 11 losses",
+"rank":3
+},
+{
+"slot_id":"ALL-03",
+"owner":"Jeff Marowits",
+"team_name":"Unreasonable Hostility",
+"league_code":"ALL",
+"value":5,
+"display":"5",
+"detail":"of 9 losses",
+"rank":5
+}
+]
+},
+{
+"id":"bench_week",
+"emoji":"🛋️",
+"title":"Loaded Couch",
+"stat":"Most bench points in a week",
+"blurb":"All of it counted for nothing.",
+"entries":[
+{
+"slot_id":"GOT-02",
+"owner":"Santiago Castillo",
+"team_name":"Fries in the Bag",
+"league_code":"GOT",
+"value":123.38,
+"display":"123.38",
+"detail":"on the bench, starters scored 61.80",
+"week":11,
+"matchup_key":"got-w11-64",
+"rank":1
+},
+{
+"slot_id":"ALL-05",
+"owner":"Ben Klopack",
+"team_name":"ben's Brilliant Team",
+"league_code":"ALL",
+"value":114.28,
+"display":"114.28",
+"detail":"on the bench, starters scored 128.44",
+"week":4,
+"matchup_key":"all-w4-20",
+"rank":2
+},
+{
+"slot_id":"C2C-10",
+"owner":"Kylie Sagisi",
+"team_name":"Slim Reapers",
+"league_code":"C2C",
+"value":113.78,
+"display":"113.78",
+"detail":"on the bench, starters scored 67.72",
+"week":4,
+"matchup_key":"c2c-w4-24",
+"rank":3
+},
+{
+"slot_id":"GOT-02",
+"owner":"Santiago Castillo",
+"team_name":"Fries in the Bag",
+"league_code":"GOT",
+"value":109.64,
+"display":"109.64",
+"detail":"on the bench, starters scored 95.20",
+"week":4,
+"matchup_key":"got-w4-23",
+"rank":4
+},
+{
+"slot_id":"C2C-05",
+"owner":"Terrence Dai",
+"team_name":"The Hypothetical Monopolists",
+"league_code":"C2C",
+"value":106.96,
+"display":"106.96",
+"detail":"on the bench, starters scored 110.10",
+"week":13,
+"matchup_key":"c2c-w13-74",
+"rank":5
+}
+]
+}
+]
+},
+{
+"id":"personality",
+"title":"Team personalities",
+"awards":[
+{
+"id":"consistent",
+"emoji":"⏱️",
+"title":"The Metronome",
+"stat":"Most consistent",
+"blurb":"Smallest week-to-week swing in scoring (standard deviation).",
+"entries":[
+{
+"slot_id":"C2C-02",
+"owner":"Alec Brockell",
+"team_name":"futbol americano",
+"league_code":"C2C",
+"value":10.6187,
+"display":"±10.6",
+"detail":"102.60 low, 130.06 high",
+"rank":1
+},
+{
+"slot_id":"ALC-07",
+"owner":"Danielle Collazo",
+"team_name":"The Jets",
+"league_code":"ALC",
+"value":11.9851,
+"display":"±12.0",
+"detail":"77.78 low, 123.84 high",
+"rank":2
+},
+{
+"slot_id":"C2C-11",
+"owner":"Karthick Hemmanuer",
+"team_name":"We're a basketball city anyways",
+"league_code":"C2C",
+"value":13.3476,
+"display":"±13.3",
+"detail":"69.54 low, 121.04 high",
+"rank":3
+},
+{
+"slot_id":"C2C-03",
+"owner":"Gaby Lichucki",
+"team_name":"yay sports",
+"league_code":"C2C",
+"value":14.2019,
+"display":"±14.2",
+"detail":"109.26 low, 158.18 high",
+"rank":4
+},
+{
+"slot_id":"BEA-01",
+"owner":"Brittany Halks",
+"team_name":"Brittany's Brilliant Team",
+"league_code":"BEA",
+"value":14.568,
+"display":"±14.6",
+"detail":"67.00 low, 120.88 high",
+"rank":5
+}
+]
+},
+{
+"id":"volatile",
+"emoji":"🎢",
+"title":"The Roller Coaster",
+"stat":"Most unpredictable",
+"blurb":"Biggest week-to-week swing in scoring (standard deviation).",
+"entries":[
+{
+"slot_id":"ALC-03",
+"owner":"Catherine Goel",
+"team_name":"Brady Bunch",
+"league_code":"ALC",
+"value":36.0141,
+"display":"±36.0",
+"detail":"45.88 low, 163.76 high",
+"rank":1
+},
+{
+"slot_id":"GOT-09",
+"owner":"Julian Kurtzman",
+"team_name":"Julian's Scary Team",
+"league_code":"GOT",
+"value":32.0269,
+"display":"±32.0",
+"detail":"57.86 low, 164.84 high",
+"rank":2
+},
+{
+"slot_id":"C2C-10",
+"owner":"Kylie Sagisi",
+"team_name":"Slim Reapers",
+"league_code":"C2C",
+"value":31.7169,
+"display":"±31.7",
+"detail":"40.96 low, 142.44 high",
+"rank":3
+},
+{
+"slot_id":"HAR-02",
+"owner":"Nhi Dang",
+"team_name":"Mimi Family",
+"league_code":"HAR",
+"value":30.5147,
+"display":"±30.5",
+"detail":"56.46 low, 163.12 high",
+"rank":4
+},
+{
+"slot_id":"EMP-09",
+"owner":"Matt Gates",
+"team_name":"Aussie Aussie Aussie Oi Oi Oi",
+"league_code":"EMP",
+"value":29.8346,
+"display":"±29.8",
+"detail":"77.12 low, 187.26 high",
+"rank":5
+}
+]
+},
+{
+"id":"glow_up",
+"emoji":"📈",
+"title":"The Glow-Up",
+"stat":"Biggest second-half improvement",
+"blurb":"Points per week, weeks 8-14 against weeks 1-7.",
+"entries":[
+{
+"slot_id":"GOT-03",
+"owner":"Ashutosh Bajpai",
+"team_name":"Ashutosh's Astounding Team",
+"league_code":"GOT",
+"value":28.72,
+"display":"+28.72",
+"detail":"from 104.3 to 133.1 per week",
+"rank":1
+},
+{
+"slot_id":"HAR-05",
+"owner":"Jin Paik",
+"team_name":"Little Giants",
+"league_code":"HAR",
+"value":26.36,
+"display":"+26.36",
+"detail":"from 97.1 to 123.4 per week",
+"rank":2
+},
+{
+"slot_id":"GOT-04",
+"owner":"Sahil Singh",
+"team_name":"Sahil's Game of Throws",
+"league_code":"GOT",
+"value":26.0571,
+"display":"+26.06",
+"detail":"from 62.9 to 88.9 per week",
+"rank":3
+},
+{
+"slot_id":"ALC-04",
+"owner":"Akshay Goel",
+"team_name":"First and Goel",
+"league_code":"ALC",
+"value":21.8629,
+"display":"+21.86",
+"detail":"from 101.6 to 123.5 per week",
+"rank":4
+},
+{
+"slot_id":"ALL-04",
+"owner":"Jacob Lehman",
+"team_name":"K-Pop Lehman's Punters",
+"league_code":"ALL",
+"value":13.7571,
+"display":"+13.76",
+"detail":"from 115.0 to 128.7 per week",
+"rank":5
+}
+]
+},
+{
+"id":"fell_off",
+"emoji":"📉",
+"title":"Fell Off",
+"stat":"Biggest second-half drop",
+"blurb":"Points per week, weeks 8-14 against weeks 1-7.",
+"entries":[
+{
+"slot_id":"GOT-02",
+"owner":"Santiago Castillo",
+"team_name":"Fries in the Bag",
+"league_code":"GOT",
+"value":-30.8143,
+"display":"-30.81",
+"detail":"from 105.4 to 74.6 per week",
+"rank":1
+},
+{
+"slot_id":"C2C-08",
+"owner":"Amelie Gantert",
+"team_name":"The A(melie) Team",
+"league_code":"C2C",
+"value":-30.3714,
+"display":"-30.37",
+"detail":"from 116.6 to 86.2 per week",
+"rank":2
+},
+{
+"slot_id":"ALC-03",
+"owner":"Catherine Goel",
+"team_name":"Brady Bunch",
+"league_code":"ALC",
+"value":-27.9514,
+"display":"-27.95",
+"detail":"from 113.3 to 85.4 per week",
+"rank":3
+},
+{
+"slot_id":"BEA-03",
+"owner":"James Mulcahy",
+"team_name":"James learns football",
+"league_code":"BEA",
+"value":-25.9971,
+"display":"-26.00",
+"detail":"from 111.8 to 85.8 per week",
+"rank":4
+},
+{
+"slot_id":"HAR-04",
+"owner":"Douglas Kirkpatrick",
+"team_name":"Doug's Dangerous Team",
+"league_code":"HAR",
+"value":-25.6114,
+"display":"-25.61",
+"detail":"from 116.7 to 91.1 per week",
+"rank":5
+}
+]
+}
+]
+},
+{
+"id":"players",
+"title":"Players and position rooms",
+"note":"Points count only while the player was in the starting lineup.",
+"awards":[
+{
+"id":"franchise",
+"emoji":"⭐",
+"title":"The Franchise Player",
+"stat":"Most points by one player for one team",
+"blurb":"Draft pick of the year.",
+"entries":[
+{
+"slot_id":null,
+"owner":"",
+"league_code":"",
+"team_name":"Jahmyr Gibbs (RB)",
+"value":325.4,
+"display":"325.40",
+"detail":"for 7 teams",
+"holders":[
+{
+"slot_id":"EMP-05",
+"team_name":"Synergistic optimization",
+"league_code":"EMP"
+},
+{
+"slot_id":"GOT-10",
+"team_name":"Bogdan's Brilliant Team",
+"league_code":"GOT"
+},
+{
+"slot_id":"BEA-02",
+"team_name":"LIFO The Party",
+"league_code":"BEA"
+},
+{
+"slot_id":"HAR-03",
+"team_name":"Team 17",
+"league_code":"HAR"
+},
+{
+"slot_id":"ALC-06",
+"team_name":"Cuau MX",
+"league_code":"ALC"
+},
+{
+"slot_id":"ALL-09",
+"team_name":"Omer's Otherworldly Team",
+"league_code":"ALL"
+},
+{
+"slot_id":"C2C-01",
+"team_name":"Touch base in the end zone",
+"league_code":"C2C"
+}
+],
+"rank":1
+},
+{
+"slot_id":null,
+"owner":"",
+"league_code":"",
+"team_name":"Joe Burrow (QB)",
+"value":296.26,
+"display":"296.26",
+"detail":"for 2 teams",
+"holders":[
+{
+"slot_id":"EMP-12",
+"team_name":"Amelia's Awesome Team",
+"league_code":"EMP"
+},
+{
+"slot_id":"ALL-03",
+"team_name":"Unreasonable Hostility",
+"league_code":"ALL"
+}
+],
+"rank":2
+},
+{
+"slot_id":null,
+"owner":"",
+"league_code":"",
+"team_name":"Josh Allen (QB)",
+"value":295.04,
+"display":"295.04",
+"detail":"for 6 teams",
+"holders":[
+{
+"slot_id":"EMP-07",
+"team_name":"Kelton's Deluxe Team",
+"league_code":"EMP"
+},
+{
+"slot_id":"GOT-07",
+"team_name":"Rohan's Rowdy Team",
+"league_code":"GOT"
+},
+{
+"slot_id":"BEA-03",
+"team_name":"James learns football",
+"league_code":"BEA"
+},
+{
+"slot_id":"HAR-09",
+"team_name":"CoolName?utm_source=chatgpt.com",
+"league_code":"HAR"
+},
+{
+"slot_id":"ALL-04",
+"team_name":"K-Pop Lehman's Punters",
+"league_code":"ALL"
+},
+{
+"slot_id":"C2C-07",
+"team_name":"Evan's Excellent Team",
+"league_code":"C2C"
+}
+],
+"rank":3
+},
+{
+"slot_id":null,
+"owner":"",
+"league_code":"",
+"team_name":"Jaxon Smith-Njigba (WR)",
+"value":289.76,
+"display":"289.76",
+"detail":"for 7 teams",
+"holders":[
+{
+"slot_id":"EMP-10",
+"team_name":"Team Salant",
+"league_code":"EMP"
+},
+{
+"slot_id":"GOT-06",
+"team_name":"Zoe's Team",
+"league_code":"GOT"
+},
+{
+"slot_id":"BEA-11",
+"team_name":"Prateek's Perfect Team",
+"league_code":"BEA"
+},
+{
+"slot_id":"HAR-02",
+"team_name":"Mimi Family",
+"league_code":"HAR"
+},
+{
+"slot_id":"ALC-02",
+"team_name":"J Wong",
+"league_code":"ALC"
+},
+{
+"slot_id":"ALL-11",
+"team_name":"Max's Magnificent Team",
+"league_code":"ALL"
+},
+{
+"slot_id":"C2C-08",
+"team_name":"The A(melie) Team",
+"league_code":"C2C"
+}
+],
+"rank":4
+},
+{
+"slot_id":null,
+"owner":"",
+"league_code":"",
+"team_name":"Chuba Hubbard (RB)",
+"value":283.0,
+"display":"283.00",
+"detail":"for 1 team",
+"holders":[
+{
+"slot_id":"ALL-04",
+"team_name":"K-Pop Lehman's Punters",
+"league_code":"ALL"
+}
+],
+"rank":5
+}
+]
+},
+{
+"id":"solo",
+"emoji":"🦸",
+"title":"One-Man Show",
+"stat":"Best single-player week",
+"blurb":"Carried the whole roster on one back.",
+"entries":[
+{
+"slot_id":null,
+"owner":"",
+"league_code":"",
+"team_name":"Jahmyr Gibbs (RB)",
+"value":45.7,
+"display":"45.70",
+"detail":"week 12, started by 7 teams",
+"holders":[
+{
+"slot_id":"EMP-05",
+"team_name":"Synergistic optimization",
+"league_code":"EMP"
+},
+{
+"slot_id":"GOT-10",
+"team_name":"Bogdan's Brilliant Team",
+"league_code":"GOT"
+},
+{
+"slot_id":"BEA-02",
+"team_name":"LIFO The Party",
+"league_code":"BEA"
+},
+{
+"slot_id":"HAR-03",
+"team_name":"Team 17",
+"league_code":"HAR"
+},
+{
+"slot_id":"ALC-06",
+"team_name":"Cuau MX",
+"league_code":"ALC"
+},
+{
+"slot_id":"ALL-09",
+"team_name":"Omer's Otherworldly Team",
+"league_code":"ALL"
+},
+{
+"slot_id":"C2C-01",
+"team_name":"Touch base in the end zone",
+"league_code":"C2C"
+}
+],
+"rank":1
+},
+{
+"slot_id":null,
+"owner":"",
+"league_code":"",
+"team_name":"Christian McCaffrey (RB)",
+"value":44.3,
+"display":"44.30",
+"detail":"week 10, started by 7 teams",
+"holders":[
+{
+"slot_id":"EMP-08",
+"team_name":"Manhattan Elitists",
+"league_code":"EMP"
+},
+{
+"slot_id":"GOT-07",
+"team_name":"Rohan's Rowdy Team",
+"league_code":"GOT"
+},
+{
+"slot_id":"BEA-12",
+"team_name":"Charlie's Team",
+"league_code":"BEA"
+},
+{
+"slot_id":"HAR-08",
+"team_name":"Ranmit's Rudderless Randos",
+"league_code":"HAR"
+},
+{
+"slot_id":"ALC-04",
+"team_name":"First and Goel",
+"league_code":"ALC"
+},
+{
+"slot_id":"ALL-10",
+"team_name":"Seapigeons",
+"league_code":"ALL"
+},
+{
+"slot_id":"C2C-03",
+"team_name":"yay sports",
+"league_code":"C2C"
+}
+],
+"rank":2
+},
+{
+"slot_id":null,
+"owner":"",
+"league_code":"",
+"team_name":"Chuba Hubbard (RB)",
+"value":42.0,
+"display":"42.00",
+"detail":"week 12, started by 6 teams",
+"holders":[
+{
+"slot_id":"EMP-08",
+"team_name":"Manhattan Elitists",
+"league_code":"EMP"
+},
+{
+"slot_id":"GOT-03",
+"team_name":"Ashutosh's Astounding Team",
+"league_code":"GOT"
+},
+{
+"slot_id":"HAR-05",
+"team_name":"Little Giants",
+"league_code":"HAR"
+},
+{
+"slot_id":"ALC-08",
+"team_name":"The Ja’Marrican Dream",
+"league_code":"ALC"
+},
+{
+"slot_id":"ALL-04",
+"team_name":"K-Pop Lehman's Punters",
+"league_code":"ALL"
+},
+{
+"slot_id":"C2C-05",
+"team_name":"The Hypothetical Monopolists",
+"league_code":"C2C"
+}
+],
+"rank":3
+},
+{
+"slot_id":null,
+"owner":"",
+"league_code":"",
+"team_name":"Josh Allen (QB)",
+"value":40.82,
+"display":"40.82",
+"detail":"week 2, started by 7 teams",
+"holders":[
+{
+"slot_id":"EMP-07",
+"team_name":"Kelton's Deluxe Team",
+"league_code":"EMP"
+},
+{
+"slot_id":"GOT-07",
+"team_name":"Rohan's Rowdy Team",
+"league_code":"GOT"
+},
+{
+"slot_id":"BEA-03",
+"team_name":"James learns football",
+"league_code":"BEA"
+},
+{
+"slot_id":"HAR-09",
+"team_name":"CoolName?utm_source=chatgpt.com",
+"league_code":"HAR"
+},
+{
+"slot_id":"ALC-03",
+"team_name":"Brady Bunch",
+"league_code":"ALC"
+},
+{
+"slot_id":"ALL-04",
+"team_name":"K-Pop Lehman's Punters",
+"league_code":"ALL"
+},
+{
+"slot_id":"C2C-07",
+"team_name":"Evan's Excellent Team",
+"league_code":"C2C"
+}
+],
+"rank":4
+},
+{
+"slot_id":null,
+"owner":"",
+"league_code":"",
+"team_name":"Rhamondre Stevenson (RB)",
+"value":40.0,
+"display":"40.00",
+"detail":"week 12, started by 5 teams",
+"holders":[
+{
+"slot_id":"EMP-06",
+"team_name":"Benjamin's Best Team",
+"league_code":"EMP"
+},
+{
+"slot_id":"GOT-06",
+"team_name":"Zoe's Team",
+"league_code":"GOT"
+},
+{
+"slot_id":"BEA-03",
+"team_name":"James learns football",
+"league_code":"BEA"
+},
+{
+"slot_id":"HAR-12",
+"team_name":"Dumb Luck Club",
+"league_code":"HAR"
+},
+{
+"slot_id":"ALL-02",
+"team_name":"Jack's Scary Team",
+"league_code":"ALL"
+}
+],
+"rank":5
+}
+]
+},
+{
+"id":"qb",
+"emoji":"🏈",
+"title":"QB Room",
+"stat":"Most quarterback points",
+"blurb":"",
+"entries":[
+{
+"slot_id":"HAR-07",
+"owner":"Caroline Scala",
+"team_name":"Sunday Scaries",
+"league_code":"HAR",
+"value":330.02,
+"display":"330.02",
+"detail":"23.6 per week",
+"rank":1
+},
+{
+"slot_id":"ALC-02",
+"owner":"Jonathan Wong",
+"team_name":"J Wong",
+"league_code":"ALC",
+"value":325.84,
+"display":"325.84",
+"detail":"23.3 per week",
+"rank":2
+},
+{
+"slot_id":"GOT-07",
+"owner":"Rohan Bhargava",
+"team_name":"Rohan's Rowdy Team",
+"league_code":"GOT",
+"value":309.02,
+"display":"309.02",
+"detail":"22.1 per week",
+"rank":3
+},
+{
+"slot_id":"GOT-03",
+"owner":"Ashutosh Bajpai",
+"team_name":"Ashutosh's Astounding Team",
+"league_code":"GOT",
+"value":305.48,
+"display":"305.48",
+"detail":"21.8 per week",
+"rank":4
+},
+{
+"slot_id":"HAR-09",
+"owner":"Tyler Richards",
+"team_name":"CoolName?utm_source=chatgpt.com",
+"league_code":"HAR",
+"value":305.22,
+"display":"305.22",
+"detail":"21.8 per week",
+"rank":5
+}
+]
+},
+{
+"id":"rb",
+"emoji":"🐎",
+"title":"RB Room",
+"stat":"Most running back points",
+"blurb":"",
+"entries":[
+{
+"slot_id":"ALL-04",
+"owner":"Jacob Lehman",
+"team_name":"K-Pop Lehman's Punters",
+"league_code":"ALL",
+"value":761.4,
+"display":"761.40",
+"detail":"54.4 per week",
+"rank":1
+},
+{
+"slot_id":"ALL-09",
+"owner":"Omer Khan",
+"team_name":"Omer's Otherworldly Team",
+"league_code":"ALL",
+"value":747.9,
+"display":"747.90",
+"detail":"53.4 per week",
+"rank":2
+},
+{
+"slot_id":"ALC-08",
+"owner":"Hersh lakdawala",
+"team_name":"The Ja’Marrican Dream",
+"league_code":"ALC",
+"value":725.6,
+"display":"725.60",
+"detail":"51.8 per week",
+"rank":3
+},
+{
+"slot_id":"ALC-06",
+"owner":"Cuau Trevino",
+"team_name":"Cuau MX",
+"league_code":"ALC",
+"value":714.9,
+"display":"714.90",
+"detail":"51.1 per week",
+"rank":4
+},
+{
+"slot_id":"HAR-03",
+"owner":"Samuel Peter",
+"team_name":"Team 17",
+"league_code":"HAR",
+"value":692.9,
+"display":"692.90",
+"detail":"49.5 per week",
+"rank":5
+}
+]
+},
+{
+"id":"wr",
+"emoji":"🧤",
+"title":"WR Room",
+"stat":"Most wide receiver points",
+"blurb":"",
+"entries":[
+{
+"slot_id":"HAR-11",
+"owner":"Gabriele Corbetta",
+"team_name":"Gabriele's Great Team",
+"league_code":"HAR",
+"value":709.7,
+"display":"709.70",
+"detail":"50.7 per week",
+"rank":1
+},
+{
+"slot_id":"ALC-02",
+"owner":"Jonathan Wong",
+"team_name":"J Wong",
+"league_code":"ALC",
+"value":699.46,
+"display":"699.46",
+"detail":"50.0 per week",
+"rank":2
+},
+{
+"slot_id":"ALL-11",
+"owner":"Max Gross",
+"team_name":"Max's Magnificent Team",
+"league_code":"ALL",
+"value":688.26,
+"display":"688.26",
+"detail":"49.2 per week",
+"rank":3
+},
+{
+"slot_id":"BEA-11",
+"owner":"Prateek Mehta",
+"team_name":"Prateek's Perfect Team",
+"league_code":"BEA",
+"value":679.86,
+"display":"679.86",
+"detail":"48.6 per week",
+"rank":4
+},
+{
+"slot_id":"GOT-09",
+"owner":"Julian Kurtzman",
+"team_name":"Julian's Scary Team",
+"league_code":"GOT",
+"value":662.3,
+"display":"662.30",
+"detail":"47.3 per week",
+"rank":5
+}
+]
+},
+{
+"id":"te",
+"emoji":"🧲",
+"title":"TE Room",
+"stat":"Most tight end points",
+"blurb":"",
+"entries":[
+{
+"slot_id":"BEA-01",
+"owner":"Brittany Halks",
+"team_name":"Brittany's Brilliant Team",
+"league_code":"BEA",
+"value":302.2,
+"display":"302.20",
+"detail":"21.6 per week",
+"rank":1
+},
+{
+"slot_id":"C2C-08",
+"owner":"Amelie Gantert",
+"team_name":"The A(melie) Team",
+"league_code":"C2C",
+"value":244.5,
+"display":"244.50",
+"detail":"17.5 per week",
+"rank":2
+},
+{
+"slot_id":"ALL-08",
+"owner":"Andre Costa",
+"team_name":"Andre's Astounding Team",
+"league_code":"ALL",
+"value":210.6,
+"display":"210.60",
+"detail":"15.0 per week",
+"rank":3
+},
+{
+"slot_id":"GOT-05",
+"owner":"Benjamin Sango",
+"team_name":"Benjy's Pass Breakup",
+"league_code":"GOT",
+"value":210.3,
+"display":"210.30",
+"detail":"15.0 per week",
+"rank":4
+},
+{
+"slot_id":"HAR-01",
+"owner":"Aaron White",
+"team_name":"All Vibes",
+"league_code":"HAR",
+"value":209.2,
+"display":"209.20",
+"detail":"14.9 per week",
+"rank":5
+}
+]
+},
+{
+"id":"k",
+"emoji":"🦵",
+"title":"The Golden Boot",
+"stat":"Most kicker points",
+"blurb":"Yes, kickers get an award.",
+"entries":[
+{
+"slot_id":"ALL-06",
+"owner":"Ben Lieber",
+"team_name":"Beliebe In Miracles",
+"league_code":"ALL",
+"value":171.0,
+"display":"171.00",
+"detail":"12.2 per week",
+"rank":1
+},
+{
+"slot_id":"EMP-05",
+"owner":"Bradley Hart",
+"team_name":"Synergistic optimization",
+"league_code":"EMP",
+"value":169.0,
+"display":"169.00",
+"detail":"12.1 per week",
+"rank":2
+},
+{
+"slot_id":"HAR-07",
+"owner":"Caroline Scala",
+"team_name":"Sunday Scaries",
+"league_code":"HAR",
+"value":159.0,
+"display":"159.00",
+"detail":"11.4 per week",
+"rank":3
+},
+{
+"slot_id":"ALC-01",
+"owner":"Roberto Zuban",
+"team_name":"Like a Good Nabers",
+"league_code":"ALC",
+"value":156.0,
+"display":"156.00",
+"detail":"11.1 per week",
+"rank":4
+},
+{
+"slot_id":"C2C-05",
+"owner":"Terrence Dai",
+"team_name":"The Hypothetical Monopolists",
+"league_code":"C2C",
+"value":144.0,
+"display":"144.00",
+"detail":"10.3 per week",
+"rank":5
+}
+]
+},
+{
+"id":"dst",
+"emoji":"🛡️",
+"title":"The Steel Curtain",
+"stat":"Most D/ST points",
+"blurb":"",
+"entries":[
+{
+"slot_id":"ALC-02",
+"owner":"Jonathan Wong",
+"team_name":"J Wong",
+"league_code":"ALC",
+"value":174.0,
+"display":"174.00",
+"detail":"12.4 per week",
+"rank":1
+},
+{
+"slot_id":"C2C-03",
+"owner":"Gaby Lichucki",
+"team_name":"yay sports",
+"league_code":"C2C",
+"value":149.0,
+"display":"149.00",
+"detail":"10.6 per week",
+"rank":2
+},
+{
+"slot_id":"GOT-01",
+"owner":"Alice Khayami",
+"team_name":"Bijan Mustard",
+"league_code":"GOT",
+"value":144.0,
+"display":"144.00",
+"detail":"10.3 per week",
+"rank":3
+},
+{
+"slot_id":"ALL-05",
+"owner":"Ben Klopack",
+"team_name":"ben's Brilliant Team",
+"league_code":"ALL",
+"value":143.0,
+"display":"143.00",
+"detail":"10.2 per week",
+"rank":4
+},
+{
+"slot_id":"HAR-05",
+"owner":"Jin Paik",
+"team_name":"Little Giants",
+"league_code":"HAR",
+"value":143.0,
+"display":"143.00",
+"detail":"10.2 per week",
+"rank":4
+}
+]
+}
+]
+},
+{
+"id":"leagues",
+"title":"League bragging rights",
+"awards":[
+{
+"id":"league_ppg",
+"emoji":"🏟️",
+"title":"Toughest League",
+"stat":"Highest average score",
+"blurb":"Points per team per week.",
+"entries":[
+{
+"slot_id":null,
+"owner":"",
+"team_name":"Alumni Legends",
+"league_code":"ALL",
+"value":110.577,
+"display":"110.58",
+"detail":"11 scores of 150 or more",
+"rank":1
+},
+{
+"slot_id":null,
+"owner":"",
+"team_name":"Alumni Classic",
+"league_code":"ALC",
+"value":108.4114,
+"display":"108.41",
+"detail":"12 scores of 150 or more",
+"rank":2
+},
+{
+"slot_id":null,
+"owner":"",
+"team_name":"Gotham League",
+"league_code":"GOT",
+"value":104.3262,
+"display":"104.33",
+"detail":"8 scores of 150 or more",
+"rank":3
+},
+{
+"slot_id":null,
+"owner":"",
+"team_name":"Harbor League",
+"league_code":"HAR",
+"value":104.1176,
+"display":"104.12",
+"detail":"9 scores of 150 or more",
+"rank":4
+},
+{
+"slot_id":null,
+"owner":"",
+"team_name":"Freedom League",
+"league_code":"C2C",
+"value":102.8143,
+"display":"102.81",
+"detail":"3 scores of 150 or more",
+"rank":5
+}
+]
+},
+{
+"id":"league_crowns",
+"emoji":"🎆",
+"title":"Home of the Haymakers",
+"stat":"Most top scores of the week",
+"blurb":"Weeks in which this league had the best score of all seven.",
+"entries":[
+{
+"slot_id":null,
+"owner":"",
+"team_name":"Alumni Legends",
+"league_code":"ALL",
+"value":6,
+"display":"6",
+"detail":"of 14 weeks",
+"rank":1
+},
+{
+"slot_id":null,
+"owner":"",
+"team_name":"Alumni Classic",
+"league_code":"ALC",
+"value":4,
+"display":"4",
+"detail":"of 14 weeks",
+"rank":2
+},
+{
+"slot_id":null,
+"owner":"",
+"team_name":"Gotham League",
+"league_code":"GOT",
+"value":2,
+"display":"2",
+"detail":"of 14 weeks",
+"rank":3
+},
+{
+"slot_id":null,
+"owner":"",
+"team_name":"Harbor League",
+"league_code":"HAR",
+"value":1,
+"display":"1",
+"detail":"of 14 weeks",
+"rank":4
+},
+{
+"slot_id":null,
+"owner":"",
+"team_name":"Beantown League",
+"league_code":"BEA",
+"value":1,
+"display":"1",
+"detail":"of 14 weeks",
+"rank":4
+}
+]
+}
+]
+}
+]
+}

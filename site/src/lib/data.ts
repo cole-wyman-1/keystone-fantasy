@@ -19,6 +19,11 @@ export const power: any[] = load('power');
 /** code -> week -> ESPN team id -> { starters: [{slot, player|null}], bench, ir } */
 export const lineups: Record<string, Record<string, Record<string, any>>> = load('lineups');
 
+/** Combined 7-league bracket, podium, league champions. */
+export const playoffs: any = load('playoffs');
+/** Regular-season superlatives. */
+export const recap: any = load('recap');
+
 /** Monday Night Sweats snapshot, or null before the first Monday refresh. */
 export const sweats: any | null = existsSync(path.join(DATA, 'sweats.json')) ? load('sweats') : null;
 

@@ -100,3 +100,13 @@ Cole: manager names link to keystone.com (current) or LinkedIn (alumni); team pa
   GitHub Pages and Webhooks"; jobs API returned 502, cancel/force-cancel ignored. Dispatched a backup run (39280547331) queued behind it.
 - Incident cleared ~16:30 UTC: old run cancelled, backup run succeeded 16:34 UTC, live /sweats/ shows Week 6. Snapshot refetched at ~16:30, still in window.
 - Lesson: the sweats snapshot lives in the committed data, so a late deploy still publishes it; the only real risk is the cron not firing before MNF.
+
+## 2026-12-15 — Claude Code (Fable 5.2), playoff bracket + regular-season recap
+
+Cole: combine the 7 league playoffs into one bracket with a fun Final 14 graphic, blank podium and league-champion slots; plus a superlatives page (top 5 each).
+- Fetched ESPN locally at 14:30 UTC: week 14 final in all leagues, week 15 brackets posted.
+- `lib/playoffs.py`, `lib/superlatives.py`, `compute.py` -> `playoffs.json`, `recap.json`; pages `/playoffs/` and `/recap/`, both in the nav after Home.
+- `fetch_espn.py` now stops at ESPN's final scoring period (guards against an empty "week 18 in progress" after the season).
+- `test_standings_match_espn_records` skips once playoff weeks complete: our standings freeze at week 14 and ESPN's record might not, which would block deploys.
+- Home page top-10 caption no longer says "All 84 teams" in playoff weeks (byes do not play).
+- Tests 27 -> 37. Verified with simulated postseasons in a scratch copy (semis live, finals live, season over) at 1400 / 900 / 375px; no simulated data in the repo.

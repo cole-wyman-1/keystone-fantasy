@@ -5,6 +5,8 @@ const stale = isStale(meta.last_successful_fetch_utc);
 const path = Astro.url.pathname;
 const nav = [
   { href: u('/'), label: 'Home' },
+  { href: u('playoffs/'), label: 'Playoffs' },
+  { href: u('recap/'), label: 'Recap' },
   { href: u('weekly-highs/'), label: 'Weekly Highs' },
   { href: u('records/'), label: 'Records' },
   { href: u('power/'), label: 'Power' },

@@ -1,0 +1,1041 @@
+{
+"weeks":[
+15,
+16,
+17
+],
+"leagues":[
+{
+"code":"EMP",
+"name":"Empire League",
+"seeds_final":true,
+"round1":[
+{
+"week":15,
+"matchup_id":86,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":4,
+"seed":4,
+"points":null,
+"waiting_for":"",
+"league_code":"EMP",
+"slot_id":"EMP-09",
+"owner":"Matt Gates",
+"team_name":"Aussie Aussie Aussie Oi Oi Oi"
+},
+{
+"team_id":3,
+"seed":5,
+"points":null,
+"waiting_for":"",
+"league_code":"EMP",
+"slot_id":"EMP-06",
+"owner":"Ben Feldman",
+"team_name":"Benjamin's Best Team"
+}
+],
+"key":"emp-w15-86"
+},
+{
+"week":15,
+"matchup_id":87,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":1,
+"seed":3,
+"points":null,
+"waiting_for":"",
+"league_code":"EMP",
+"slot_id":"EMP-08",
+"owner":"Cole Wyman",
+"team_name":"Manhattan Elitists"
+},
+{
+"team_id":6,
+"seed":6,
+"points":null,
+"waiting_for":"",
+"league_code":"EMP",
+"slot_id":"EMP-10",
+"owner":"Jacob Salant",
+"team_name":"Team Salant"
+}
+],
+"key":"emp-w15-87"
+}
+],
+"semis":[
+{
+"week":16,
+"matchup_id":null,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":10,
+"seed":1,
+"points":null,
+"waiting_for":"",
+"league_code":"EMP",
+"slot_id":"EMP-05",
+"owner":"Bradley Hart",
+"team_name":"Synergistic optimization"
+},
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"Winner of 4 / 5",
+"league_code":"EMP"
+}
+],
+"key":null
+},
+{
+"week":16,
+"matchup_id":null,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":12,
+"seed":2,
+"points":null,
+"waiting_for":"",
+"league_code":"EMP",
+"slot_id":"EMP-11",
+"owner":"Victoire Cagniart",
+"team_name":"Victoire's Spirited Team"
+},
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"Winner of 3 / 6",
+"league_code":"EMP"
+}
+],
+"key":null
+}
+],
+"final":{
+"week":17,
+"matchup_id":null,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"",
+"league_code":"EMP"
+},
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"",
+"league_code":"EMP"
+}
+],
+"key":null
+}
+},
+{
+"code":"GOT",
+"name":"Gotham League",
+"seeds_final":true,
+"round1":[
+{
+"week":15,
+"matchup_id":86,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":7,
+"seed":4,
+"points":null,
+"waiting_for":"",
+"league_code":"GOT",
+"slot_id":"GOT-01",
+"owner":"Alice Khayami",
+"team_name":"Bijan Mustard"
+},
+{
+"team_id":10,
+"seed":5,
+"points":null,
+"waiting_for":"",
+"league_code":"GOT",
+"slot_id":"GOT-07",
+"owner":"Rohan Bhargava",
+"team_name":"Rohan's Rowdy Team"
+}
+],
+"key":"got-w15-86"
+},
+{
+"week":15,
+"matchup_id":87,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":8,
+"seed":3,
+"points":null,
+"waiting_for":"",
+"league_code":"GOT",
+"slot_id":"GOT-06",
+"owner":"Zoe Stern",
+"team_name":"Zoe's Team"
+},
+{
+"team_id":9,
+"seed":6,
+"points":null,
+"waiting_for":"",
+"league_code":"GOT",
+"slot_id":"GOT-10",
+"owner":"Bogdan Hamilton",
+"team_name":"Bogdan's Brilliant Team"
+}
+],
+"key":"got-w15-87"
+}
+],
+"semis":[
+{
+"week":16,
+"matchup_id":null,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":5,
+"seed":1,
+"points":null,
+"waiting_for":"",
+"league_code":"GOT",
+"slot_id":"GOT-11",
+"owner":"Robert Mueller",
+"team_name":"Rob-in the Win"
+},
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"Winner of 4 / 5",
+"league_code":"GOT"
+}
+],
+"key":null
+},
+{
+"week":16,
+"matchup_id":null,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":12,
+"seed":2,
+"points":null,
+"waiting_for":"",
+"league_code":"GOT",
+"slot_id":"GOT-03",
+"owner":"Ashutosh Bajpai",
+"team_name":"Ashutosh's Astounding Team"
+},
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"Winner of 3 / 6",
+"league_code":"GOT"
+}
+],
+"key":null
+}
+],
+"final":{
+"week":17,
+"matchup_id":null,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"",
+"league_code":"GOT"
+},
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"",
+"league_code":"GOT"
+}
+],
+"key":null
+}
+},
+{
+"code":"BEA",
+"name":"Beantown League",
+"seeds_final":true,
+"round1":[
+{
+"week":15,
+"matchup_id":86,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":12,
+"seed":4,
+"points":null,
+"waiting_for":"",
+"league_code":"BEA",
+"slot_id":"BEA-05",
+"owner":"Lukas Marmanis",
+"team_name":"Ackshually Tyler SHOUGH"
+},
+{
+"team_id":10,
+"seed":5,
+"points":null,
+"waiting_for":"",
+"league_code":"BEA",
+"slot_id":"BEA-02",
+"owner":"Justin Metz",
+"team_name":"LIFO The Party"
+}
+],
+"key":"bea-w15-86"
+},
+{
+"week":15,
+"matchup_id":87,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":11,
+"seed":3,
+"points":null,
+"waiting_for":"",
+"league_code":"BEA",
+"slot_id":"BEA-04",
+"owner":"Jacqui Lemire",
+"team_name":"Uncommon Champions"
+},
+{
+"team_id":1,
+"seed":6,
+"points":null,
+"waiting_for":"",
+"league_code":"BEA",
+"slot_id":"BEA-12",
+"owner":"Charlie Fairfax",
+"team_name":"Charlie's Team"
+}
+],
+"key":"bea-w15-87"
+}
+],
+"semis":[
+{
+"week":16,
+"matchup_id":null,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":6,
+"seed":1,
+"points":null,
+"waiting_for":"",
+"league_code":"BEA",
+"slot_id":"BEA-07",
+"owner":"Christopher Teixeira",
+"team_name":"Maye Flower"
+},
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"Winner of 4 / 5",
+"league_code":"BEA"
+}
+],
+"key":null
+},
+{
+"week":16,
+"matchup_id":null,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":9,
+"seed":2,
+"points":null,
+"waiting_for":"",
+"league_code":"BEA",
+"slot_id":"BEA-11",
+"owner":"Prateek Mehta",
+"team_name":"Prateek's Perfect Team"
+},
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"Winner of 3 / 6",
+"league_code":"BEA"
+}
+],
+"key":null
+}
+],
+"final":{
+"week":17,
+"matchup_id":null,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"",
+"league_code":"BEA"
+},
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"",
+"league_code":"BEA"
+}
+],
+"key":null
+}
+},
+{
+"code":"HAR",
+"name":"Harbor League",
+"seeds_final":true,
+"round1":[
+{
+"week":15,
+"matchup_id":86,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":8,
+"seed":4,
+"points":null,
+"waiting_for":"",
+"league_code":"HAR",
+"slot_id":"HAR-03",
+"owner":"Samuel Peter",
+"team_name":"Team 17"
+},
+{
+"team_id":1,
+"seed":5,
+"points":null,
+"waiting_for":"",
+"league_code":"HAR",
+"slot_id":"HAR-08",
+"owner":"Ranmit Pantle",
+"team_name":"Ranmit's Rudderless Randos"
+}
+],
+"key":"har-w15-86"
+},
+{
+"week":15,
+"matchup_id":87,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":9,
+"seed":3,
+"points":null,
+"waiting_for":"",
+"league_code":"HAR",
+"slot_id":"HAR-09",
+"owner":"Tyler Richards",
+"team_name":"CoolName?utm_source=chatgpt.com"
+},
+{
+"team_id":6,
+"seed":6,
+"points":null,
+"waiting_for":"",
+"league_code":"HAR",
+"slot_id":"HAR-05",
+"owner":"Jin Paik",
+"team_name":"Little Giants"
+}
+],
+"key":"har-w15-87"
+}
+],
+"semis":[
+{
+"week":16,
+"matchup_id":null,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":7,
+"seed":1,
+"points":null,
+"waiting_for":"",
+"league_code":"HAR",
+"slot_id":"HAR-07",
+"owner":"Caroline Scala",
+"team_name":"Sunday Scaries"
+},
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"Winner of 4 / 5",
+"league_code":"HAR"
+}
+],
+"key":null
+},
+{
+"week":16,
+"matchup_id":null,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":3,
+"seed":2,
+"points":null,
+"waiting_for":"",
+"league_code":"HAR",
+"slot_id":"HAR-02",
+"owner":"Nhi Dang",
+"team_name":"Mimi Family"
+},
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"Winner of 3 / 6",
+"league_code":"HAR"
+}
+],
+"key":null
+}
+],
+"final":{
+"week":17,
+"matchup_id":null,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"",
+"league_code":"HAR"
+},
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"",
+"league_code":"HAR"
+}
+],
+"key":null
+}
+},
+{
+"code":"ALC",
+"name":"Alumni Classic",
+"seeds_final":true,
+"round1":[
+{
+"week":15,
+"matchup_id":86,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":7,
+"seed":4,
+"points":null,
+"waiting_for":"",
+"league_code":"ALC",
+"slot_id":"ALC-04",
+"owner":"Akshay Goel",
+"team_name":"First and Goel"
+},
+{
+"team_id":1,
+"seed":5,
+"points":null,
+"waiting_for":"",
+"league_code":"ALC",
+"slot_id":"ALC-12",
+"owner":"League Manager",
+"team_name":"Key's Top-Notch Team"
+}
+],
+"key":"alc-w15-86"
+},
+{
+"week":15,
+"matchup_id":87,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":11,
+"seed":3,
+"points":null,
+"waiting_for":"",
+"league_code":"ALC",
+"slot_id":"ALC-05",
+"owner":"Mark Karlson",
+"team_name":"Mark's Magnificent Team"
+},
+{
+"team_id":5,
+"seed":6,
+"points":null,
+"waiting_for":"",
+"league_code":"ALC",
+"slot_id":"ALC-02",
+"owner":"Jonathan Wong",
+"team_name":"J Wong"
+}
+],
+"key":"alc-w15-87"
+}
+],
+"semis":[
+{
+"week":16,
+"matchup_id":null,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":2,
+"seed":1,
+"points":null,
+"waiting_for":"",
+"league_code":"ALC",
+"slot_id":"ALC-06",
+"owner":"Cuau Trevino",
+"team_name":"Cuau MX"
+},
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"Winner of 4 / 5",
+"league_code":"ALC"
+}
+],
+"key":null
+},
+{
+"week":16,
+"matchup_id":null,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":8,
+"seed":2,
+"points":null,
+"waiting_for":"",
+"league_code":"ALC",
+"slot_id":"ALC-01",
+"owner":"Roberto Zuban",
+"team_name":"Like a Good Nabers"
+},
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"Winner of 3 / 6",
+"league_code":"ALC"
+}
+],
+"key":null
+}
+],
+"final":{
+"week":17,
+"matchup_id":null,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"",
+"league_code":"ALC"
+},
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"",
+"league_code":"ALC"
+}
+],
+"key":null
+}
+},
+{
+"code":"ALL",
+"name":"Alumni Legends",
+"seeds_final":true,
+"round1":[
+{
+"week":15,
+"matchup_id":86,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":3,
+"seed":4,
+"points":null,
+"waiting_for":"",
+"league_code":"ALL",
+"slot_id":"ALL-01",
+"owner":"Fraser Thompson",
+"team_name":"Fraser's Fantastic Team"
+},
+{
+"team_id":8,
+"seed":5,
+"points":null,
+"waiting_for":"",
+"league_code":"ALL",
+"slot_id":"ALL-08",
+"owner":"Andre Costa",
+"team_name":"Andre's Astounding Team"
+}
+],
+"key":"all-w15-86"
+},
+{
+"week":15,
+"matchup_id":87,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":11,
+"seed":3,
+"points":null,
+"waiting_for":"",
+"league_code":"ALL",
+"slot_id":"ALL-06",
+"owner":"Ben Lieber",
+"team_name":"Beliebe In Miracles"
+},
+{
+"team_id":6,
+"seed":6,
+"points":null,
+"waiting_for":"",
+"league_code":"ALL",
+"slot_id":"ALL-10",
+"owner":"Benjamin Christensen",
+"team_name":"Seapigeons"
+}
+],
+"key":"all-w15-87"
+}
+],
+"semis":[
+{
+"week":16,
+"matchup_id":null,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":7,
+"seed":1,
+"points":null,
+"waiting_for":"",
+"league_code":"ALL",
+"slot_id":"ALL-09",
+"owner":"Omer Khan",
+"team_name":"Omer's Otherworldly Team"
+},
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"Winner of 4 / 5",
+"league_code":"ALL"
+}
+],
+"key":null
+},
+{
+"week":16,
+"matchup_id":null,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":2,
+"seed":2,
+"points":null,
+"waiting_for":"",
+"league_code":"ALL",
+"slot_id":"ALL-04",
+"owner":"Jacob Lehman",
+"team_name":"K-Pop Lehman's Punters"
+},
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"Winner of 3 / 6",
+"league_code":"ALL"
+}
+],
+"key":null
+}
+],
+"final":{
+"week":17,
+"matchup_id":null,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"",
+"league_code":"ALL"
+},
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"",
+"league_code":"ALL"
+}
+],
+"key":null
+}
+},
+{
+"code":"C2C",
+"name":"Freedom League",
+"seeds_final":true,
+"round1":[
+{
+"week":15,
+"matchup_id":86,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":6,
+"seed":4,
+"points":null,
+"waiting_for":"",
+"league_code":"C2C",
+"slot_id":"C2C-05",
+"owner":"Terrence Dai",
+"team_name":"The Hypothetical Monopolists"
+},
+{
+"team_id":3,
+"seed":5,
+"points":null,
+"waiting_for":"",
+"league_code":"C2C",
+"slot_id":"C2C-01",
+"owner":"ManYee Yu",
+"team_name":"Touch base in the end zone"
+}
+],
+"key":"c2c-w15-86"
+},
+{
+"week":15,
+"matchup_id":87,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":7,
+"seed":3,
+"points":null,
+"waiting_for":"",
+"league_code":"C2C",
+"slot_id":"C2C-02",
+"owner":"Alec Brockell",
+"team_name":"futbol americano"
+},
+{
+"team_id":4,
+"seed":6,
+"points":null,
+"waiting_for":"",
+"league_code":"C2C",
+"slot_id":"C2C-08",
+"owner":"Amelie Gantert",
+"team_name":"The A(melie) Team"
+}
+],
+"key":"c2c-w15-87"
+}
+],
+"semis":[
+{
+"week":16,
+"matchup_id":null,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":9,
+"seed":1,
+"points":null,
+"waiting_for":"",
+"league_code":"C2C",
+"slot_id":"C2C-06",
+"owner":"Rich Riley",
+"team_name":"Rich's Rowdy Team"
+},
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"Winner of 4 / 5",
+"league_code":"C2C"
+}
+],
+"key":null
+},
+{
+"week":16,
+"matchup_id":null,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":11,
+"seed":2,
+"points":null,
+"waiting_for":"",
+"league_code":"C2C",
+"slot_id":"C2C-03",
+"owner":"Gaby Lichucki",
+"team_name":"yay sports"
+},
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"Winner of 3 / 6",
+"league_code":"C2C"
+}
+],
+"key":null
+}
+],
+"final":{
+"week":17,
+"matchup_id":null,
+"status":"upcoming",
+"winner_team_id":null,
+"sides":[
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"",
+"league_code":"C2C"
+},
+{
+"team_id":null,
+"seed":null,
+"points":null,
+"waiting_for":"",
+"league_code":"C2C"
+}
+],
+"key":null
+}
+}
+],
+"podium":[],
+"champions":[
+{
+"code":"EMP",
+"name":"Empire League",
+"team":null
+},
+{
+"code":"GOT",
+"name":"Gotham League",
+"team":null
+},
+{
+"code":"BEA",
+"name":"Beantown League",
+"team":null
+},
+{
+"code":"HAR",
+"name":"Harbor League",
+"team":null
+},
+{
+"code":"ALC",
+"name":"Alumni Classic",
+"team":null
+},
+{
+"code":"ALL",
+"name":"Alumni Legends",
+"team":null
+},
+{
+"code":"C2C",
+"name":"Freedom League",
+"team":null
+}
+]
+}

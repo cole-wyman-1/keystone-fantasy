@@ -70,6 +70,23 @@
 "opp_team_name":"Manhattan Elitists"
 },
 {
+"week":14,
+"is_playoff":false,
+"team_id":2,
+"points":178.04,
+"opp_id":12,
+"opp_points":97.78,
+"result":"W",
+"league_code":"ALL",
+"league_name":"Alumni Legends",
+"slot_id":"ALL-04",
+"owner":"Jacob Lehman",
+"team_name":"K-Pop Lehman's Punters",
+"opp_slot_id":"ALL-05",
+"opp_owner":"Ben Klopack",
+"opp_team_name":"ben's Brilliant Team"
+},
+{
 "week":5,
 "is_playoff":false,
 "team_id":8,
@@ -153,23 +170,6 @@
 "opp_slot_id":"ALC-02",
 "opp_owner":"Jonathan Wong",
 "opp_team_name":"J Wong"
-},
-{
-"week":5,
-"is_playoff":false,
-"team_id":9,
-"points":170.5,
-"opp_id":5,
-"opp_points":70.9,
-"result":"W",
-"league_code":"HAR",
-"league_name":"Harbor League",
-"slot_id":"HAR-09",
-"owner":"Tyler Richards",
-"team_name":"CoolName?utm_source=chatgpt.com",
-"opp_slot_id":"HAR-10",
-"opp_owner":"Sowmya Sridhar",
-"opp_team_name":"clueless part three"
 }
 ],
 "lowest_score":[
@@ -654,6 +654,24 @@
 "margin":0.4
 },
 {
+"week":14,
+"is_playoff":false,
+"team_id":4,
+"points":119.88,
+"opp_id":12,
+"opp_points":119.34,
+"result":"W",
+"league_code":"C2C",
+"league_name":"Freedom League",
+"slot_id":"C2C-08",
+"owner":"Amelie Gantert",
+"team_name":"The A(melie) Team",
+"opp_slot_id":"C2C-04",
+"opp_owner":"Michael Gary",
+"opp_team_name":"12th man",
+"margin":0.54
+},
+{
 "week":5,
 "is_playoff":false,
 "team_id":6,
@@ -688,24 +706,6 @@
 "opp_owner":"League Manager",
 "opp_team_name":"The Commissioner",
 "margin":0.6
-},
-{
-"week":1,
-"is_playoff":false,
-"team_id":5,
-"points":147.66,
-"opp_id":10,
-"opp_points":146.9,
-"result":"W",
-"league_code":"ALL",
-"league_name":"Alumni Legends",
-"slot_id":"ALL-03",
-"owner":"Jeff Marowits",
-"team_name":"Unreasonable Hostility",
-"opp_slot_id":"ALL-07",
-"opp_owner":"Mike Latona",
-"opp_team_name":"The Bills Make Me Wanna, Shout!",
-"margin":0.76
 }
 ],
 "most_points_in_loss":[
@@ -1001,6 +1001,23 @@
 "opp_team_name":"TheGenoSmithExperience"
 },
 {
+"week":14,
+"is_playoff":false,
+"team_id":10,
+"points":69.54,
+"opp_id":2,
+"opp_points":40.96,
+"result":"W",
+"league_code":"C2C",
+"league_name":"Freedom League",
+"slot_id":"C2C-11",
+"owner":"Karthick Hemmanuer",
+"team_name":"We're a basketball city anyways",
+"opp_slot_id":"C2C-10",
+"opp_owner":"Kylie Sagisi",
+"opp_team_name":"Slim Reapers"
+},
+{
 "week":11,
 "is_playoff":false,
 "team_id":6,
@@ -1033,23 +1050,6 @@
 "opp_slot_id":"HAR-04",
 "opp_owner":"Douglas Kirkpatrick",
 "opp_team_name":"Doug's Dangerous Team"
-},
-{
-"week":13,
-"is_playoff":false,
-"team_id":8,
-"points":75.66,
-"opp_id":2,
-"opp_points":55.5,
-"result":"W",
-"league_code":"GOT",
-"league_name":"Gotham League",
-"slot_id":"GOT-06",
-"owner":"Zoe Stern",
-"team_name":"Zoe's Team",
-"opp_slot_id":"GOT-02",
-"opp_owner":"Santiago Castillo",
-"opp_team_name":"Fries in the Bag"
 }
 ],
 "most_bench_points":[
@@ -1236,6 +1236,32 @@
 }
 },
 {
+"week":14,
+"is_playoff":false,
+"team_id":7,
+"points":119.78,
+"opp_id":1,
+"opp_points":86.14,
+"result":"W",
+"league_code":"ALC",
+"league_name":"Alumni Classic",
+"slot_id":"ALC-04",
+"owner":"Akshay Goel",
+"team_name":"First and Goel",
+"opp_slot_id":"ALC-12",
+"opp_owner":"League Manager",
+"opp_team_name":"Key's Top-Notch Team",
+"bench_points":103.68,
+"optimal_points":155.08,
+"left_on_table":35.3,
+"top_player":{
+"name":"Jordan Love",
+"position":"QB",
+"points":29.28,
+"started":false
+}
+},
+{
 "week":1,
 "is_playoff":false,
 "team_id":4,
@@ -1262,54 +1288,28 @@
 }
 },
 {
-"week":1,
+"week":14,
 "is_playoff":false,
-"team_id":7,
-"points":104.26,
-"opp_id":10,
-"opp_points":69.84,
-"result":"W",
-"league_code":"ALC",
-"league_name":"Alumni Classic",
-"slot_id":"ALC-04",
-"owner":"Akshay Goel",
-"team_name":"First and Goel",
-"opp_slot_id":"ALC-10",
-"opp_owner":"Ranjeet Laungani",
-"opp_team_name":"RL Remarkables",
-"bench_points":96.34,
-"optimal_points":147.56,
-"left_on_table":43.3,
+"team_id":1,
+"points":76.7,
+"opp_id":11,
+"opp_points":127.44,
+"result":"L",
+"league_code":"BEA",
+"league_name":"Beantown League",
+"slot_id":"BEA-12",
+"owner":"Charlie Fairfax",
+"team_name":"Charlie's Team",
+"opp_slot_id":"BEA-04",
+"opp_owner":"Jacqui Lemire",
+"opp_team_name":"Uncommon Champions",
+"bench_points":98.3,
+"optimal_points":135.8,
+"left_on_table":59.1,
 "top_player":{
-"name":"Jalen Coker",
-"position":"WR",
-"points":29.8,
-"started":false
-}
-},
-{
-"week":7,
-"is_playoff":false,
-"team_id":3,
-"points":85.38,
-"opp_id":8,
-"opp_points":65.5,
-"result":"W",
-"league_code":"C2C",
-"league_name":"Freedom League",
-"slot_id":"C2C-01",
-"owner":"ManYee Yu",
-"team_name":"Touch base in the end zone",
-"opp_slot_id":"C2C-07",
-"opp_owner":"Evan Sexton",
-"opp_team_name":"Evan's Excellent Team",
-"bench_points":95.9,
-"optimal_points":118.38,
-"left_on_table":33.0,
-"top_player":{
-"name":"Joe Burrow",
-"position":"QB",
-"points":28.88,
+"name":"Chuba Hubbard",
+"position":"RB",
+"points":38.5,
 "started":false
 }
 }
@@ -1390,6 +1390,32 @@
 "name":"Brian Robinson Jr.",
 "position":"RB",
 "points":25.2,
+"started":false
+}
+},
+{
+"week":14,
+"is_playoff":false,
+"team_id":5,
+"points":49.3,
+"opp_id":9,
+"opp_points":119.02,
+"result":"L",
+"league_code":"C2C",
+"league_name":"Freedom League",
+"slot_id":"C2C-09",
+"owner":"Ande Shen",
+"team_name":"Ande's Awesome Team",
+"opp_slot_id":"C2C-06",
+"opp_owner":"Rich Riley",
+"opp_team_name":"Rich's Rowdy Team",
+"bench_points":86.64,
+"optimal_points":123.54,
+"left_on_table":74.24,
+"top_player":{
+"name":"Baker Mayfield",
+"position":"QB",
+"points":28.24,
 "started":false
 }
 },
@@ -1546,32 +1572,6 @@
 "name":"Bucky Irving",
 "position":"RB",
 "points":26.5,
-"started":false
-}
-},
-{
-"week":9,
-"is_playoff":false,
-"team_id":11,
-"points":74.42,
-"opp_id":6,
-"opp_points":87.98,
-"result":"L",
-"league_code":"GOT",
-"league_name":"Gotham League",
-"slot_id":"GOT-04",
-"owner":"Sahil Singh",
-"team_name":"Sahil's Game of Throws",
-"opp_slot_id":"GOT-08",
-"opp_owner":"Sloane Winters Holtzman",
-"opp_team_name":"End Zone Sloane",
-"bench_points":79.7,
-"optimal_points":134.8,
-"left_on_table":60.38,
-"top_player":{
-"name":"Matthew Golden",
-"position":"WR",
-"points":27.4,
 "started":false
 }
 }
@@ -2850,6 +2850,23 @@
 "opp_team_name":"Key's Top-Notch Team"
 },
 {
+"week":14,
+"is_playoff":false,
+"team_id":12,
+"points":166.48,
+"opp_id":5,
+"opp_points":109.08,
+"result":"W",
+"league_code":"GOT",
+"league_name":"Gotham League",
+"slot_id":"GOT-03",
+"owner":"Ashutosh Bajpai",
+"team_name":"Ashutosh's Astounding Team",
+"opp_slot_id":"GOT-11",
+"opp_owner":"Robert Mueller",
+"opp_team_name":"Rob-in the Win"
+},
+{
 "week":12,
 "is_playoff":false,
 "team_id":4,
@@ -2899,23 +2916,6 @@
 "opp_slot_id":"GOT-09",
 "opp_owner":"Julian Kurtzman",
 "opp_team_name":"Julian's Scary Team"
-},
-{
-"week":9,
-"is_playoff":false,
-"team_id":7,
-"points":155.9,
-"opp_id":12,
-"opp_points":137.98,
-"result":"W",
-"league_code":"GOT",
-"league_name":"Gotham League",
-"slot_id":"GOT-01",
-"owner":"Alice Khayami",
-"team_name":"Bijan Mustard",
-"opp_slot_id":"GOT-03",
-"opp_owner":"Ashutosh Bajpai",
-"opp_team_name":"Ashutosh's Astounding Team"
 }
 ],
 "lowest_score":[
@@ -3117,6 +3117,24 @@
 "margin":0.58
 },
 {
+"week":14,
+"is_playoff":false,
+"team_id":7,
+"points":135.84,
+"opp_id":6,
+"opp_points":133.68,
+"result":"W",
+"league_code":"GOT",
+"league_name":"Gotham League",
+"slot_id":"GOT-01",
+"owner":"Alice Khayami",
+"team_name":"Bijan Mustard",
+"opp_slot_id":"GOT-08",
+"opp_owner":"Sloane Winters Holtzman",
+"opp_team_name":"End Zone Sloane",
+"margin":2.16
+},
+{
 "week":9,
 "is_playoff":false,
 "team_id":3,
@@ -3169,24 +3187,6 @@
 "opp_owner":"Zoe Stern",
 "opp_team_name":"Zoe's Team",
 "margin":3.4
-},
-{
-"week":5,
-"is_playoff":false,
-"team_id":9,
-"points":148.62,
-"opp_id":1,
-"opp_points":144.8,
-"result":"W",
-"league_code":"GOT",
-"league_name":"Gotham League",
-"slot_id":"GOT-10",
-"owner":"Bogdan Hamilton",
-"team_name":"Bogdan's Brilliant Team",
-"opp_slot_id":"GOT-12",
-"opp_owner":"League Manager",
-"opp_team_name":"Key's Top-Notch Team",
-"margin":3.82
 }
 ],
 "most_points_in_loss":[
@@ -3259,18 +3259,18 @@
 "opp_team_name":"End Zone Sloane"
 },
 {
-"week":1,
+"week":14,
 "is_playoff":false,
-"team_id":1,
-"points":133.04,
+"team_id":6,
+"points":133.68,
 "opp_id":7,
-"opp_points":169.94,
+"opp_points":135.84,
 "result":"L",
 "league_code":"GOT",
 "league_name":"Gotham League",
-"slot_id":"GOT-12",
-"owner":"League Manager",
-"team_name":"Key's Top-Notch Team",
+"slot_id":"GOT-08",
+"owner":"Sloane Winters Holtzman",
+"team_name":"End Zone Sloane",
 "opp_slot_id":"GOT-01",
 "opp_owner":"Alice Khayami",
 "opp_team_name":"Bijan Mustard"
@@ -3329,6 +3329,23 @@
 "opp_team_name":"Sahil's Game of Throws"
 },
 {
+"week":14,
+"is_playoff":false,
+"team_id":2,
+"points":83.66,
+"opp_id":4,
+"opp_points":57.86,
+"result":"W",
+"league_code":"GOT",
+"league_name":"Gotham League",
+"slot_id":"GOT-02",
+"owner":"Santiago Castillo",
+"team_name":"Fries in the Bag",
+"opp_slot_id":"GOT-09",
+"opp_owner":"Julian Kurtzman",
+"opp_team_name":"Julian's Scary Team"
+},
+{
 "week":9,
 "is_playoff":false,
 "team_id":6,
@@ -3344,23 +3361,6 @@
 "opp_slot_id":"GOT-04",
 "opp_owner":"Sahil Singh",
 "opp_team_name":"Sahil's Game of Throws"
-},
-{
-"week":13,
-"is_playoff":false,
-"team_id":6,
-"points":91.38,
-"opp_id":1,
-"opp_points":45.3,
-"result":"W",
-"league_code":"GOT",
-"league_name":"Gotham League",
-"slot_id":"GOT-08",
-"owner":"Sloane Winters Holtzman",
-"team_name":"End Zone Sloane",
-"opp_slot_id":"GOT-12",
-"opp_owner":"League Manager",
-"opp_team_name":"Key's Top-Notch Team"
 }
 ],
 "most_bench_points":[
@@ -4029,22 +4029,22 @@
 "margin":76.8
 },
 {
-"week":4,
+"week":14,
 "is_playoff":false,
-"team_id":10,
-"points":126.38,
+"team_id":4,
+"points":142.38,
 "opp_id":2,
-"opp_points":60.52,
+"opp_points":71.28,
 "result":"W",
 "league_code":"BEA",
 "league_name":"Beantown League",
-"slot_id":"BEA-02",
-"owner":"Justin Metz",
-"team_name":"LIFO The Party",
+"slot_id":"BEA-10",
+"owner":"Nadir Tekarli",
+"team_name":"Salt Lake Dirty Sodas",
 "opp_slot_id":"BEA-09",
 "opp_owner":"Peter Chang",
 "opp_team_name":"Peter's Totally Serious Team",
-"margin":65.86
+"margin":71.1
 }
 ],
 "closest_game":[
@@ -4121,22 +4121,22 @@
 "margin":1.56
 },
 {
-"week":6,
+"week":14,
 "is_playoff":false,
-"team_id":8,
-"points":67.0,
-"opp_id":2,
-"opp_points":64.9,
+"team_id":5,
+"points":88.04,
+"opp_id":3,
+"opp_points":85.98,
 "result":"W",
 "league_code":"BEA",
 "league_name":"Beantown League",
-"slot_id":"BEA-01",
-"owner":"Brittany Halks",
-"team_name":"Brittany's Brilliant Team",
-"opp_slot_id":"BEA-09",
-"opp_owner":"Peter Chang",
-"opp_team_name":"Peter's Totally Serious Team",
-"margin":2.1
+"slot_id":"BEA-03",
+"owner":"James Mulcahy",
+"team_name":"James learns football",
+"opp_slot_id":"BEA-08",
+"opp_owner":"Bill Leith",
+"opp_team_name":"Bill's Best Team",
+"margin":2.06
 }
 ],
 "most_points_in_loss":[
@@ -4341,6 +4341,58 @@
 }
 },
 {
+"week":14,
+"is_playoff":false,
+"team_id":1,
+"points":76.7,
+"opp_id":11,
+"opp_points":127.44,
+"result":"L",
+"league_code":"BEA",
+"league_name":"Beantown League",
+"slot_id":"BEA-12",
+"owner":"Charlie Fairfax",
+"team_name":"Charlie's Team",
+"opp_slot_id":"BEA-04",
+"opp_owner":"Jacqui Lemire",
+"opp_team_name":"Uncommon Champions",
+"bench_points":98.3,
+"optimal_points":135.8,
+"left_on_table":59.1,
+"top_player":{
+"name":"Chuba Hubbard",
+"position":"RB",
+"points":38.5,
+"started":false
+}
+},
+{
+"week":14,
+"is_playoff":false,
+"team_id":11,
+"points":127.44,
+"opp_id":1,
+"opp_points":76.7,
+"result":"W",
+"league_code":"BEA",
+"league_name":"Beantown League",
+"slot_id":"BEA-04",
+"owner":"Jacqui Lemire",
+"team_name":"Uncommon Champions",
+"opp_slot_id":"BEA-12",
+"opp_owner":"Charlie Fairfax",
+"opp_team_name":"Charlie's Team",
+"bench_points":96.04,
+"optimal_points":145.3,
+"left_on_table":17.86,
+"top_player":{
+"name":"Anthony Richardson Sr.",
+"position":"QB",
+"points":26.5,
+"started":false
+}
+},
+{
 "week":4,
 "is_playoff":false,
 "team_id":7,
@@ -4389,58 +4441,6 @@
 "name":"Brock Purdy",
 "position":"QB",
 "points":31.28,
-"started":true
-}
-},
-{
-"week":7,
-"is_playoff":false,
-"team_id":9,
-"points":115.32,
-"opp_id":11,
-"opp_points":99.9,
-"result":"W",
-"league_code":"BEA",
-"league_name":"Beantown League",
-"slot_id":"BEA-11",
-"owner":"Prateek Mehta",
-"team_name":"Prateek's Perfect Team",
-"opp_slot_id":"BEA-04",
-"opp_owner":"Jacqui Lemire",
-"opp_team_name":"Uncommon Champions",
-"bench_points":90.82,
-"optimal_points":165.32,
-"left_on_table":50.0,
-"top_player":{
-"name":"Jaxon Smith-Njigba",
-"position":"WR",
-"points":26.8,
-"started":true
-}
-},
-{
-"week":10,
-"is_playoff":false,
-"team_id":7,
-"points":74.7,
-"opp_id":9,
-"opp_points":114.2,
-"result":"L",
-"league_code":"BEA",
-"league_name":"Beantown League",
-"slot_id":"BEA-06",
-"owner":"Sylee Dandekar",
-"team_name":"Sylee's Super Team",
-"opp_slot_id":"BEA-11",
-"opp_owner":"Prateek Mehta",
-"opp_team_name":"Prateek's Perfect Team",
-"bench_points":89.86,
-"optimal_points":128.72,
-"left_on_table":54.02,
-"top_player":{
-"name":"George Pickens",
-"position":"WR",
-"points":38.0,
 "started":true
 }
 }
@@ -4525,6 +4525,32 @@
 }
 },
 {
+"week":14,
+"is_playoff":false,
+"team_id":1,
+"points":76.7,
+"opp_id":11,
+"opp_points":127.44,
+"result":"L",
+"league_code":"BEA",
+"league_name":"Beantown League",
+"slot_id":"BEA-12",
+"owner":"Charlie Fairfax",
+"team_name":"Charlie's Team",
+"opp_slot_id":"BEA-04",
+"opp_owner":"Jacqui Lemire",
+"opp_team_name":"Uncommon Champions",
+"bench_points":98.3,
+"optimal_points":135.8,
+"left_on_table":59.1,
+"top_player":{
+"name":"Chuba Hubbard",
+"position":"RB",
+"points":38.5,
+"started":false
+}
+},
+{
 "week":13,
 "is_playoff":false,
 "team_id":3,
@@ -4547,32 +4573,6 @@
 "name":"Brock Purdy",
 "position":"QB",
 "points":29.32,
-"started":true
-}
-},
-{
-"week":10,
-"is_playoff":false,
-"team_id":7,
-"points":74.7,
-"opp_id":9,
-"opp_points":114.2,
-"result":"L",
-"league_code":"BEA",
-"league_name":"Beantown League",
-"slot_id":"BEA-06",
-"owner":"Sylee Dandekar",
-"team_name":"Sylee's Super Team",
-"opp_slot_id":"BEA-11",
-"opp_owner":"Prateek Mehta",
-"opp_team_name":"Prateek's Perfect Team",
-"bench_points":89.86,
-"optimal_points":128.72,
-"left_on_table":54.02,
-"top_player":{
-"name":"George Pickens",
-"position":"WR",
-"points":38.0,
 "started":true
 }
 }
@@ -5125,6 +5125,23 @@
 "opp_team_name":"Team 17"
 },
 {
+"week":14,
+"is_playoff":false,
+"team_id":4,
+"points":120.58,
+"opp_id":7,
+"opp_points":134.28,
+"result":"L",
+"league_code":"HAR",
+"league_name":"Harbor League",
+"slot_id":"HAR-11",
+"owner":"Gabriele Corbetta",
+"team_name":"Gabriele's Great Team",
+"opp_slot_id":"HAR-07",
+"opp_owner":"Caroline Scala",
+"opp_team_name":"Sunday Scaries"
+},
+{
 "week":4,
 "is_playoff":false,
 "team_id":11,
@@ -5157,23 +5174,6 @@
 "opp_slot_id":"HAR-04",
 "opp_owner":"Douglas Kirkpatrick",
 "opp_team_name":"Doug's Dangerous Team"
-},
-{
-"week":12,
-"is_playoff":false,
-"team_id":1,
-"points":116.14,
-"opp_id":2,
-"opp_points":124.22,
-"result":"L",
-"league_code":"HAR",
-"league_name":"Harbor League",
-"slot_id":"HAR-08",
-"owner":"Ranmit Pantle",
-"team_name":"Ranmit's Rudderless Randos",
-"opp_slot_id":"HAR-12",
-"opp_owner":"Elisabeth Beltinger",
-"opp_team_name":"Dumb Luck Club"
 }
 ],
 "fewest_points_in_win":[
@@ -5501,28 +5501,28 @@
 }
 },
 {
-"week":10,
+"week":14,
 "is_playoff":false,
 "team_id":5,
-"points":77.9,
-"opp_id":1,
-"opp_points":124.82,
+"points":75.38,
+"opp_id":2,
+"opp_points":116.04,
 "result":"L",
 "league_code":"HAR",
 "league_name":"Harbor League",
 "slot_id":"HAR-10",
 "owner":"Sowmya Sridhar",
 "team_name":"clueless part three",
-"opp_slot_id":"HAR-08",
-"opp_owner":"Ranmit Pantle",
-"opp_team_name":"Ranmit's Rudderless Randos",
-"bench_points":72.0,
-"optimal_points":131.6,
-"left_on_table":53.7,
+"opp_slot_id":"HAR-12",
+"opp_owner":"Elisabeth Beltinger",
+"opp_team_name":"Dumb Luck Club",
+"bench_points":62.0,
+"optimal_points":129.88,
+"left_on_table":54.5,
 "top_player":{
-"name":"George Pickens",
-"position":"WR",
-"points":38.0,
+"name":"Jonathan Taylor",
+"position":"RB",
+"points":21.5,
 "started":true
 }
 }
@@ -6215,6 +6215,32 @@
 ],
 "most_bench_points":[
 {
+"week":14,
+"is_playoff":false,
+"team_id":7,
+"points":119.78,
+"opp_id":1,
+"opp_points":86.14,
+"result":"W",
+"league_code":"ALC",
+"league_name":"Alumni Classic",
+"slot_id":"ALC-04",
+"owner":"Akshay Goel",
+"team_name":"First and Goel",
+"opp_slot_id":"ALC-12",
+"opp_owner":"League Manager",
+"opp_team_name":"Key's Top-Notch Team",
+"bench_points":103.68,
+"optimal_points":155.08,
+"left_on_table":35.3,
+"top_player":{
+"name":"Jordan Love",
+"position":"QB",
+"points":29.28,
+"started":false
+}
+},
+{
 "week":1,
 "is_playoff":false,
 "team_id":7,
@@ -6315,32 +6341,6 @@
 "name":"Brock Purdy",
 "position":"QB",
 "points":29.32,
-"started":true
-}
-},
-{
-"week":1,
-"is_playoff":false,
-"team_id":3,
-"points":150.66,
-"opp_id":11,
-"opp_points":120.16,
-"result":"W",
-"league_code":"ALC",
-"league_name":"Alumni Classic",
-"slot_id":"ALC-09",
-"owner":"Sam Hoffman",
-"team_name":"Sam's Calling for Hikes",
-"opp_slot_id":"ALC-05",
-"opp_owner":"Mark Karlson",
-"opp_team_name":"Mark's Magnificent Team",
-"bench_points":79.94,
-"optimal_points":152.06,
-"left_on_table":1.4,
-"top_player":{
-"name":"Bijan Robinson",
-"position":"RB",
-"points":27.3,
 "started":true
 }
 }
@@ -6650,6 +6650,23 @@
 "opp_team_name":"Seapigeons"
 },
 {
+"week":14,
+"is_playoff":false,
+"team_id":2,
+"points":178.04,
+"opp_id":12,
+"opp_points":97.78,
+"result":"W",
+"league_code":"ALL",
+"league_name":"Alumni Legends",
+"slot_id":"ALL-04",
+"owner":"Jacob Lehman",
+"team_name":"K-Pop Lehman's Punters",
+"opp_slot_id":"ALL-05",
+"opp_owner":"Ben Klopack",
+"opp_team_name":"ben's Brilliant Team"
+},
+{
 "week":5,
 "is_playoff":false,
 "team_id":8,
@@ -6699,23 +6716,6 @@
 "opp_slot_id":"ALL-02",
 "opp_owner":"Jack Cardwell",
 "opp_team_name":"Jack's Scary Team"
-},
-{
-"week":7,
-"is_playoff":false,
-"team_id":11,
-"points":167.92,
-"opp_id":12,
-"opp_points":101.28,
-"result":"W",
-"league_code":"ALL",
-"league_name":"Alumni Legends",
-"slot_id":"ALL-06",
-"owner":"Ben Lieber",
-"team_name":"Beliebe In Miracles",
-"opp_slot_id":"ALL-05",
-"opp_owner":"Ben Klopack",
-"opp_team_name":"ben's Brilliant Team"
 }
 ],
 "lowest_score":[
@@ -6861,6 +6861,24 @@
 "margin":85.04
 },
 {
+"week":14,
+"is_playoff":false,
+"team_id":2,
+"points":178.04,
+"opp_id":12,
+"opp_points":97.78,
+"result":"W",
+"league_code":"ALL",
+"league_name":"Alumni Legends",
+"slot_id":"ALL-04",
+"owner":"Jacob Lehman",
+"team_name":"K-Pop Lehman's Punters",
+"opp_slot_id":"ALL-05",
+"opp_owner":"Ben Klopack",
+"opp_team_name":"ben's Brilliant Team",
+"margin":80.26
+},
+{
 "week":12,
 "is_playoff":false,
 "team_id":11,
@@ -6877,24 +6895,6 @@
 "opp_owner":"Andre Costa",
 "opp_team_name":"Andre's Astounding Team",
 "margin":75.78
-},
-{
-"week":1,
-"is_playoff":false,
-"team_id":7,
-"points":204.5,
-"opp_id":6,
-"opp_points":131.32,
-"result":"W",
-"league_code":"ALL",
-"league_name":"Alumni Legends",
-"slot_id":"ALL-09",
-"owner":"Omer Khan",
-"team_name":"Omer's Otherworldly Team",
-"opp_slot_id":"ALL-10",
-"opp_owner":"Benjamin Christensen",
-"opp_team_name":"Seapigeons",
-"margin":73.18
 }
 ],
 "closest_game":[
@@ -7112,6 +7112,23 @@
 "opp_team_name":"The Commissioner"
 },
 {
+"week":14,
+"is_playoff":false,
+"team_id":8,
+"points":87.98,
+"opp_id":10,
+"opp_points":84.84,
+"result":"W",
+"league_code":"ALL",
+"league_name":"Alumni Legends",
+"slot_id":"ALL-08",
+"owner":"Andre Costa",
+"team_name":"Andre's Astounding Team",
+"opp_slot_id":"ALL-07",
+"opp_owner":"Mike Latona",
+"opp_team_name":"The Bills Make Me Wanna, Shout!"
+},
+{
 "week":3,
 "is_playoff":false,
 "team_id":3,
@@ -7144,23 +7161,6 @@
 "opp_slot_id":"ALL-04",
 "opp_owner":"Jacob Lehman",
 "opp_team_name":"K-Pop Lehman's Punters"
-},
-{
-"week":13,
-"is_playoff":false,
-"team_id":2,
-"points":94.88,
-"opp_id":3,
-"opp_points":86.92,
-"result":"W",
-"league_code":"ALL",
-"league_name":"Alumni Legends",
-"slot_id":"ALL-04",
-"owner":"Jacob Lehman",
-"team_name":"K-Pop Lehman's Punters",
-"opp_slot_id":"ALL-01",
-"opp_owner":"Fraser Thompson",
-"opp_team_name":"Fraser's Fantastic Team"
 }
 ],
 "most_bench_points":[
@@ -7704,6 +7704,23 @@
 "opp_team_name":"12th man"
 },
 {
+"week":14,
+"is_playoff":false,
+"team_id":2,
+"points":40.96,
+"opp_id":10,
+"opp_points":69.54,
+"result":"L",
+"league_code":"C2C",
+"league_name":"Freedom League",
+"slot_id":"C2C-10",
+"owner":"Kylie Sagisi",
+"team_name":"Slim Reapers",
+"opp_slot_id":"C2C-11",
+"opp_owner":"Karthick Hemmanuer",
+"opp_team_name":"We're a basketball city anyways"
+},
+{
 "week":11,
 "is_playoff":false,
 "team_id":2,
@@ -7721,38 +7738,21 @@
 "opp_team_name":"12th man"
 },
 {
-"week":11,
-"is_playoff":false,
-"team_id":4,
-"points":52.0,
-"opp_id":3,
-"opp_points":82.5,
-"result":"L",
-"league_code":"C2C",
-"league_name":"Freedom League",
-"slot_id":"C2C-08",
-"owner":"Amelie Gantert",
-"team_name":"The A(melie) Team",
-"opp_slot_id":"C2C-01",
-"opp_owner":"ManYee Yu",
-"opp_team_name":"Touch base in the end zone"
-},
-{
-"week":8,
+"week":14,
 "is_playoff":false,
 "team_id":5,
-"points":52.4,
-"opp_id":11,
-"opp_points":136.6,
+"points":49.3,
+"opp_id":9,
+"opp_points":119.02,
 "result":"L",
 "league_code":"C2C",
 "league_name":"Freedom League",
 "slot_id":"C2C-09",
 "owner":"Ande Shen",
 "team_name":"Ande's Awesome Team",
-"opp_slot_id":"C2C-03",
-"opp_owner":"Gaby Lichucki",
-"opp_team_name":"yay sports"
+"opp_slot_id":"C2C-06",
+"opp_owner":"Rich Riley",
+"opp_team_name":"Rich's Rowdy Team"
 }
 ],
 "biggest_blowout":[
@@ -7829,25 +7829,43 @@
 "margin":79.24
 },
 {
-"week":7,
+"week":14,
 "is_playoff":false,
 "team_id":11,
-"points":151.12,
-"opp_id":4,
-"opp_points":81.12,
+"points":125.7,
+"opp_id":3,
+"opp_points":54.08,
 "result":"W",
 "league_code":"C2C",
 "league_name":"Freedom League",
 "slot_id":"C2C-03",
 "owner":"Gaby Lichucki",
 "team_name":"yay sports",
-"opp_slot_id":"C2C-08",
-"opp_owner":"Amelie Gantert",
-"opp_team_name":"The A(melie) Team",
-"margin":70.0
+"opp_slot_id":"C2C-01",
+"opp_owner":"ManYee Yu",
+"opp_team_name":"Touch base in the end zone",
+"margin":71.62
 }
 ],
 "closest_game":[
+{
+"week":14,
+"is_playoff":false,
+"team_id":4,
+"points":119.88,
+"opp_id":12,
+"opp_points":119.34,
+"result":"W",
+"league_code":"C2C",
+"league_name":"Freedom League",
+"slot_id":"C2C-08",
+"owner":"Amelie Gantert",
+"team_name":"The A(melie) Team",
+"opp_slot_id":"C2C-04",
+"opp_owner":"Michael Gary",
+"opp_team_name":"12th man",
+"margin":0.54
+},
 {
 "week":8,
 "is_playoff":false,
@@ -7919,24 +7937,6 @@
 "opp_owner":"Ande Shen",
 "opp_team_name":"Ande's Awesome Team",
 "margin":1.56
-},
-{
-"week":1,
-"is_playoff":false,
-"team_id":8,
-"points":116.96,
-"opp_id":6,
-"opp_points":115.06,
-"result":"W",
-"league_code":"C2C",
-"league_name":"Freedom League",
-"slot_id":"C2C-07",
-"owner":"Evan Sexton",
-"team_name":"Evan's Excellent Team",
-"opp_slot_id":"C2C-05",
-"opp_owner":"Terrence Dai",
-"opp_team_name":"The Hypothetical Monopolists",
-"margin":1.9
 }
 ],
 "most_points_in_loss":[
@@ -8045,6 +8045,23 @@
 "opp_team_name":"Evan's Excellent Team"
 },
 {
+"week":14,
+"is_playoff":false,
+"team_id":10,
+"points":69.54,
+"opp_id":2,
+"opp_points":40.96,
+"result":"W",
+"league_code":"C2C",
+"league_name":"Freedom League",
+"slot_id":"C2C-11",
+"owner":"Karthick Hemmanuer",
+"team_name":"We're a basketball city anyways",
+"opp_slot_id":"C2C-10",
+"opp_owner":"Kylie Sagisi",
+"opp_team_name":"Slim Reapers"
+},
+{
 "week":13,
 "is_playoff":false,
 "team_id":5,
@@ -8094,23 +8111,6 @@
 "opp_slot_id":"C2C-08",
 "opp_owner":"Amelie Gantert",
 "opp_team_name":"The A(melie) Team"
-},
-{
-"week":9,
-"is_playoff":false,
-"team_id":6,
-"points":83.06,
-"opp_id":5,
-"opp_points":81.5,
-"result":"W",
-"league_code":"C2C",
-"league_name":"Freedom League",
-"slot_id":"C2C-05",
-"owner":"Terrence Dai",
-"team_name":"The Hypothetical Monopolists",
-"opp_slot_id":"C2C-09",
-"opp_owner":"Ande Shen",
-"opp_team_name":"Ande's Awesome Team"
 }
 ],
 "most_bench_points":[
@@ -8273,6 +8273,32 @@
 }
 },
 {
+"week":14,
+"is_playoff":false,
+"team_id":5,
+"points":49.3,
+"opp_id":9,
+"opp_points":119.02,
+"result":"L",
+"league_code":"C2C",
+"league_name":"Freedom League",
+"slot_id":"C2C-09",
+"owner":"Ande Shen",
+"team_name":"Ande's Awesome Team",
+"opp_slot_id":"C2C-06",
+"opp_owner":"Rich Riley",
+"opp_team_name":"Rich's Rowdy Team",
+"bench_points":86.64,
+"optimal_points":123.54,
+"left_on_table":74.24,
+"top_player":{
+"name":"Baker Mayfield",
+"position":"QB",
+"points":28.24,
+"started":false
+}
+},
+{
 "week":13,
 "is_playoff":false,
 "team_id":5,
@@ -8325,55 +8351,29 @@
 }
 },
 {
-"week":13,
+"week":14,
 "is_playoff":false,
-"team_id":6,
-"points":110.1,
-"opp_id":1,
-"opp_points":86.08,
-"result":"W",
-"league_code":"C2C",
-"league_name":"Freedom League",
-"slot_id":"C2C-05",
-"owner":"Terrence Dai",
-"team_name":"The Hypothetical Monopolists",
-"opp_slot_id":"C2C-12",
-"opp_owner":"Aseem Mahajan",
-"opp_team_name":"Aseem's Team",
-"bench_points":106.96,
-"optimal_points":166.0,
-"left_on_table":55.9,
-"top_player":{
-"name":"Justin Jefferson",
-"position":"WR",
-"points":34.4,
-"started":true
-}
-},
-{
-"week":8,
-"is_playoff":false,
-"team_id":8,
-"points":81.66,
+"team_id":2,
+"points":40.96,
 "opp_id":10,
-"opp_points":90.76,
+"opp_points":69.54,
 "result":"L",
 "league_code":"C2C",
 "league_name":"Freedom League",
-"slot_id":"C2C-07",
-"owner":"Evan Sexton",
-"team_name":"Evan's Excellent Team",
+"slot_id":"C2C-10",
+"owner":"Kylie Sagisi",
+"team_name":"Slim Reapers",
 "opp_slot_id":"C2C-11",
 "opp_owner":"Karthick Hemmanuer",
 "opp_team_name":"We're a basketball city anyways",
-"bench_points":57.7,
-"optimal_points":135.96,
-"left_on_table":54.3,
+"bench_points":72.16,
+"optimal_points":98.96,
+"left_on_table":58.0,
 "top_player":{
-"name":"Josh Allen",
+"name":"Sam Darnold",
 "position":"QB",
-"points":26.56,
-"started":true
+"points":29.36,
+"started":false
 }
 }
 ],
@@ -8539,9 +8539,39 @@
 "team_name":"Key's Top-Notch Team",
 "league_code":"ALC",
 "wins":9,
+"losses":5,
+"expected_wins":4.91,
+"luck":4.09
+},
+{
+"slot_id":"EMP-11",
+"owner":"Victoire Cagniart",
+"team_name":"Victoire's Spirited Team",
+"league_code":"EMP",
+"wins":10,
 "losses":4,
-"expected_wins":4.82,
-"luck":4.18
+"expected_wins":7.14,
+"luck":2.86
+},
+{
+"slot_id":"HAR-02",
+"owner":"Nhi Dang",
+"team_name":"Mimi Family",
+"league_code":"HAR",
+"wins":10,
+"losses":4,
+"expected_wins":7.73,
+"luck":2.27
+},
+{
+"slot_id":"C2C-06",
+"owner":"Rich Riley",
+"team_name":"Rich's Rowdy Team",
+"league_code":"C2C",
+"wins":12,
+"losses":2,
+"expected_wins":9.73,
+"luck":2.27
 },
 {
 "slot_id":"GOT-11",
@@ -8549,69 +8579,39 @@
 "team_name":"Rob-in the Win",
 "league_code":"GOT",
 "wins":10,
-"losses":3,
-"expected_wins":7.27,
-"luck":2.73
-},
-{
-"slot_id":"EMP-11",
-"owner":"Victoire Cagniart",
-"team_name":"Victoire's Spirited Team",
-"league_code":"EMP",
-"wins":9,
 "losses":4,
-"expected_wins":6.59,
-"luck":2.41
-},
-{
-"slot_id":"HAR-02",
-"owner":"Nhi Dang",
-"team_name":"Mimi Family",
-"league_code":"HAR",
-"wins":9,
-"losses":4,
-"expected_wins":6.73,
-"luck":2.27
+"expected_wins":7.82,
+"luck":2.18
 },
 {
 "slot_id":"HAR-07",
 "owner":"Caroline Scala",
 "team_name":"Sunday Scaries",
 "league_code":"HAR",
-"wins":11,
+"wins":12,
 "losses":2,
-"expected_wins":9.0,
-"luck":2.0
+"expected_wins":9.91,
+"luck":2.09
+},
+{
+"slot_id":"GOT-06",
+"owner":"Zoe Stern",
+"team_name":"Zoe's Team",
+"league_code":"GOT",
+"wins":9,
+"losses":5,
+"expected_wins":7.09,
+"luck":1.91
 },
 {
 "slot_id":"ALL-04",
 "owner":"Jacob Lehman",
 "team_name":"K-Pop Lehman's Punters",
 "league_code":"ALL",
-"wins":10,
-"losses":3,
-"expected_wins":8.18,
-"luck":1.82
-},
-{
-"slot_id":"C2C-06",
-"owner":"Rich Riley",
-"team_name":"Rich's Rowdy Team",
-"league_code":"C2C",
 "wins":11,
-"losses":2,
+"losses":3,
 "expected_wins":9.18,
 "luck":1.82
-},
-{
-"slot_id":"BEA-05",
-"owner":"Lukas Marmanis",
-"team_name":"Ackshually Tyler SHOUGH",
-"league_code":"BEA",
-"wins":9,
-"losses":4,
-"expected_wins":7.27,
-"luck":1.73
 },
 {
 "slot_id":"BEA-06",
@@ -8619,9 +8619,9 @@
 "team_name":"Sylee's Super Team",
 "league_code":"BEA",
 "wins":5,
-"losses":8,
-"expected_wins":3.27,
-"luck":1.73
+"losses":9,
+"expected_wins":3.45,
+"luck":1.55
 },
 {
 "slot_id":"BEA-09",
@@ -8629,7 +8629,7 @@
 "team_name":"Peter's Totally Serious Team",
 "league_code":"BEA",
 "wins":4,
-"losses":9,
+"losses":10,
 "expected_wins":2.55,
 "luck":1.45
 }
@@ -8640,20 +8640,10 @@
 "owner":"Hersh lakdawala",
 "team_name":"The Ja’Marrican Dream",
 "league_code":"ALC",
-"wins":6,
-"losses":7,
-"expected_wins":9.27,
-"luck":-3.27
-},
-{
-"slot_id":"BEA-02",
-"owner":"Justin Metz",
-"team_name":"LIFO The Party",
-"league_code":"BEA",
 "wins":7,
-"losses":6,
-"expected_wins":10.09,
-"luck":-3.09
+"losses":7,
+"expected_wins":10.27,
+"luck":-3.27
 },
 {
 "slot_id":"ALL-03",
@@ -8661,39 +8651,19 @@
 "team_name":"Unreasonable Hostility",
 "league_code":"ALL",
 "wins":5,
-"losses":8,
-"expected_wins":7.91,
+"losses":9,
+"expected_wins":8.0,
+"luck":-3.0
+},
+{
+"slot_id":"BEA-02",
+"owner":"Justin Metz",
+"team_name":"LIFO The Party",
+"league_code":"BEA",
+"wins":8,
+"losses":6,
+"expected_wins":10.91,
 "luck":-2.91
-},
-{
-"slot_id":"GOT-01",
-"owner":"Alice Khayami",
-"team_name":"Bijan Mustard",
-"league_code":"GOT",
-"wins":7,
-"losses":6,
-"expected_wins":9.27,
-"luck":-2.27
-},
-{
-"slot_id":"C2C-04",
-"owner":"Michael Gary",
-"team_name":"12th man",
-"league_code":"C2C",
-"wins":6,
-"losses":7,
-"expected_wins":7.82,
-"luck":-1.82
-},
-{
-"slot_id":"GOT-07",
-"owner":"Rohan Bhargava",
-"team_name":"Rohan's Rowdy Team",
-"league_code":"GOT",
-"wins":7,
-"losses":6,
-"expected_wins":8.73,
-"luck":-1.73
 },
 {
 "slot_id":"HAR-11",
@@ -8701,19 +8671,29 @@
 "team_name":"Gabriele's Great Team",
 "league_code":"HAR",
 "wins":3,
-"losses":10,
-"expected_wins":4.73,
-"luck":-1.73
+"losses":11,
+"expected_wins":5.55,
+"luck":-2.55
 },
 {
-"slot_id":"ALC-02",
-"owner":"Jonathan Wong",
-"team_name":"J Wong",
-"league_code":"ALC",
-"wins":7,
+"slot_id":"C2C-04",
+"owner":"Michael Gary",
+"team_name":"12th man",
+"league_code":"C2C",
+"wins":6,
+"losses":8,
+"expected_wins":8.45,
+"luck":-2.45
+},
+{
+"slot_id":"GOT-01",
+"owner":"Alice Khayami",
+"team_name":"Bijan Mustard",
+"league_code":"GOT",
+"wins":8,
 "losses":6,
-"expected_wins":8.64,
-"luck":-1.64
+"expected_wins":10.18,
+"luck":-2.18
 },
 {
 "slot_id":"ALL-05",
@@ -8721,18 +8701,38 @@
 "team_name":"ben's Brilliant Team",
 "league_code":"ALL",
 "wins":5,
-"losses":8,
-"expected_wins":6.64,
-"luck":-1.64
+"losses":9,
+"expected_wins":7.0,
+"luck":-2.0
 },
 {
 "slot_id":"EMP-08",
 "owner":"Cole Wyman",
 "team_name":"Manhattan Elitists",
 "league_code":"EMP",
-"wins":8,
+"wins":9,
 "losses":5,
-"expected_wins":9.55,
+"expected_wins":10.55,
+"luck":-1.55
+},
+{
+"slot_id":"EMP-01",
+"owner":"Prajeet Sarker",
+"team_name":"TheGenoSmithExperience",
+"league_code":"EMP",
+"wins":1,
+"losses":13,
+"expected_wins":2.55,
+"luck":-1.55
+},
+{
+"slot_id":"ALL-10",
+"owner":"Benjamin Christensen",
+"team_name":"Seapigeons",
+"league_code":"ALL",
+"wins":6,
+"losses":8,
+"expected_wins":7.55,
 "luck":-1.55
 }
 ]
@@ -8740,20 +8740,36 @@
 "streaks":{
 "longest_win":[
 {
+"slot_id":"HAR-07",
+"owner":"Caroline Scala",
+"team_name":"Sunday Scaries",
+"league_code":"HAR",
+"longest_win_streak":8,
+"streak":"W8"
+},
+{
+"slot_id":"C2C-06",
+"owner":"Rich Riley",
+"team_name":"Rich's Rowdy Team",
+"league_code":"C2C",
+"longest_win_streak":8,
+"streak":"W8"
+},
+{
+"slot_id":"BEA-04",
+"owner":"Jacqui Lemire",
+"team_name":"Uncommon Champions",
+"league_code":"BEA",
+"longest_win_streak":7,
+"streak":"W7"
+},
+{
 "slot_id":"BEA-05",
 "owner":"Lukas Marmanis",
 "team_name":"Ackshually Tyler SHOUGH",
 "league_code":"BEA",
 "longest_win_streak":7,
-"streak":"L2"
-},
-{
-"slot_id":"HAR-07",
-"owner":"Caroline Scala",
-"team_name":"Sunday Scaries",
-"league_code":"HAR",
-"longest_win_streak":7,
-"streak":"W7"
+"streak":"L3"
 },
 {
 "slot_id":"HAR-08",
@@ -8761,7 +8777,7 @@
 "team_name":"Ranmit's Rudderless Randos",
 "league_code":"HAR",
 "longest_win_streak":7,
-"streak":"L3"
+"streak":"W1"
 },
 {
 "slot_id":"ALC-01",
@@ -8769,15 +8785,7 @@
 "team_name":"Like a Good Nabers",
 "league_code":"ALC",
 "longest_win_streak":7,
-"streak":"L2"
-},
-{
-"slot_id":"C2C-06",
-"owner":"Rich Riley",
-"team_name":"Rich's Rowdy Team",
-"league_code":"C2C",
-"longest_win_streak":7,
-"streak":"W7"
+"streak":"L3"
 },
 {
 "slot_id":"C2C-02",
@@ -8785,7 +8793,7 @@
 "team_name":"futbol americano",
 "league_code":"C2C",
 "longest_win_streak":7,
-"streak":"L1"
+"streak":"W1"
 },
 {
 "slot_id":"EMP-05",
@@ -8793,7 +8801,7 @@
 "team_name":"Synergistic optimization",
 "league_code":"EMP",
 "longest_win_streak":6,
-"streak":"W4"
+"streak":"L1"
 },
 {
 "slot_id":"BEA-07",
@@ -8801,15 +8809,7 @@
 "team_name":"Maye Flower",
 "league_code":"BEA",
 "longest_win_streak":6,
-"streak":"W1"
-},
-{
-"slot_id":"BEA-04",
-"owner":"Jacqui Lemire",
-"team_name":"Uncommon Champions",
-"league_code":"BEA",
-"longest_win_streak":6,
-"streak":"W6"
+"streak":"W2"
 },
 {
 "slot_id":"HAR-02",
@@ -8817,17 +8817,25 @@
 "team_name":"Mimi Family",
 "league_code":"HAR",
 "longest_win_streak":6,
-"streak":"W2"
+"streak":"W3"
 }
 ],
 "longest_loss":[
+{
+"slot_id":"EMP-01",
+"owner":"Prajeet Sarker",
+"team_name":"TheGenoSmithExperience",
+"league_code":"EMP",
+"longest_loss_streak":10,
+"streak":"L10"
+},
 {
 "slot_id":"GOT-04",
 "owner":"Sahil Singh",
 "team_name":"Sahil's Game of Throws",
 "league_code":"GOT",
 "longest_loss_streak":10,
-"streak":"W1"
+"streak":"W2"
 },
 {
 "slot_id":"C2C-07",
@@ -8835,15 +8843,7 @@
 "team_name":"Evan's Excellent Team",
 "league_code":"C2C",
 "longest_loss_streak":10,
-"streak":"L10"
-},
-{
-"slot_id":"EMP-01",
-"owner":"Prajeet Sarker",
-"team_name":"TheGenoSmithExperience",
-"league_code":"EMP",
-"longest_loss_streak":9,
-"streak":"L9"
+"streak":"W1"
 },
 {
 "slot_id":"ALC-03",
@@ -8851,13 +8851,21 @@
 "team_name":"Brady Bunch",
 "league_code":"ALC",
 "longest_loss_streak":9,
-"streak":"L9"
+"streak":"W1"
 },
 {
 "slot_id":"HAR-10",
 "owner":"Sowmya Sridhar",
 "team_name":"clueless part three",
 "league_code":"HAR",
+"longest_loss_streak":7,
+"streak":"L7"
+},
+{
+"slot_id":"BEA-08",
+"owner":"Bill Leith",
+"team_name":"Bill's Best Team",
+"league_code":"BEA",
 "longest_loss_streak":6,
 "streak":"L6"
 },
@@ -8867,7 +8875,7 @@
 "team_name":"The Jets",
 "league_code":"ALC",
 "longest_loss_streak":6,
-"streak":"W1"
+"streak":"L1"
 },
 {
 "slot_id":"ALC-10",
@@ -8875,7 +8883,15 @@
 "team_name":"RL Remarkables",
 "league_code":"ALC",
 "longest_loss_streak":6,
-"streak":"W1"
+"streak":"W2"
+},
+{
+"slot_id":"ALL-11",
+"owner":"Max Gross",
+"team_name":"Max's Magnificent Team",
+"league_code":"ALL",
+"longest_loss_streak":6,
+"streak":"L6"
 },
 {
 "slot_id":"C2C-09",
@@ -8883,23 +8899,7 @@
 "team_name":"Ande's Awesome Team",
 "league_code":"C2C",
 "longest_loss_streak":6,
-"streak":"W1"
-},
-{
-"slot_id":"EMP-12",
-"owner":"Amelia Ockert",
-"team_name":"Amelia's Awesome Team",
-"league_code":"EMP",
-"longest_loss_streak":5,
-"streak":"L2"
-},
-{
-"slot_id":"EMP-04",
-"owner":"Zach Macdonald",
-"team_name":"System of a 1st Down",
-"league_code":"EMP",
-"longest_loss_streak":5,
-"streak":"W1"
+"streak":"L1"
 }
 ]
 }

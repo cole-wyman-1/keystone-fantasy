@@ -1,0 +1,15 @@
+---
+// Round headshot, or initials when we have no photo. Decorative: the name is always printed next to it.
+import { people, u } from '../lib/data';
+const { slotId, size = 44 } = Astro.props;
+const p = slotId ? people[slotId] : null;
+const initials = p ? `${p.first_name?.[0] ?? ''}${p.last_name?.[0] ?? ''}` : '';
+---
+{p?.photo
+  ? <img class="av" src={u(p.photo)} alt="" width={size} height={size} loading="lazy" style={`width:${size}px;height:${size}px`} />
+  : <span class="av av-i" aria-hidden="true" style={`width:${size}px;height:${size}px;font-size:${Math.round(size * 0.36)}px`}>{initials}</span>}
+
+<style>
+  .av { border-radius: 50%; object-fit: cover; flex: none; background: var(--soft); border: 1px solid var(--line); display: block; }
+  .av-i { display: inline-flex; align-items: center; justify-content: center; font-weight: 700; color: var(--muted); }
+</style>

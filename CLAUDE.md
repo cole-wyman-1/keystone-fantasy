@@ -14,8 +14,8 @@ record book / power ranking / trades, rebuild the site, deploy. No server, no da
 ```
 .venv/bin/python scripts/import_master.py   # Starter Files/keystone_ff_2026_master.csv -> data/master.json (validates; no emails)
 .venv/bin/python scripts/fetch_espn.py      # ESPN -> data/espn/<CODE>/{league.json, weeks/N.json, trades.json}, data/espn/players.json, pro_schedule.json
-.venv/bin/python scripts/compute.py         # -> data/site/*.json (meta, leagues, people, standings, weekly, highs, records, power, trades, lineups; sweats = Monday snapshot)
-.venv/bin/python -m pytest -q               # 26 tests
+.venv/bin/python scripts/compute.py         # -> data/site/*.json (meta, leagues, people, standings, weekly, highs, records, power, trades, lineups, playoffs, recap; sweats = Monday snapshot)
+.venv/bin/python -m pytest -q               # 37 tests
 cd site && npm run build                    # -> site/dist (96 pages + one per matchup)
 ```
 Local preview: `cd site && npm run dev` → http://localhost:4321/keystone-fantasy/ . Python venv at `.venv/` (3.14), Node 24, Astro 5.
@@ -35,6 +35,7 @@ the in-progress week is always refetched; trades are refetched for every period 
 - `scripts/compute.py` — all derived data; strips emails (asserts none); attaches logos/icons; writes `data/site/`.
 - `scripts/lib/records.py` — pure functions: standings, streaks, all-play luck, weekly highs, record book, playoff picture, power rank.
 - `scripts/lib/lineup.py` — optimal lineup solver (+ brute-force reference for tests); `display_lineup` (starters in slot order, bench, IR). `lib/sweats.py` — Monday Night Sweats window / remaining starters / pick (pure, tested). `lib/trades.py` — transaction → trade normalization.
+- `scripts/lib/playoffs.py` — per-league bracket from ESPN `WINNERS_BRACKET` matchups + podium (pure). `scripts/lib/superlatives.py` — every recap award, top 5 each, preformatted strings (pure).
 - `scripts/lib/icons.py` — emoji maps (hometown, fallbacks). `scripts/fetch_logos.py` — NFL/college/company PNGs → `site/public/logos/`, `data/logos.json`.
 - `scripts/fetch_profiles.py` — manager → public profile + headshot. keystone.com/our-people cards (slug URL + photo) first, then the
   every other `Starter Files/private/*.xlsx` / `*.csv` (Name, Link = LinkedIn or keystone.com page, pasted picture read from the xlsx zip by anchor row),
@@ -42,7 +43,7 @@ the in-progress week is always refetched; trades are refetched for every period 
 - `scripts/board_schema.sql` — Supabase table, one-level-reply trigger, rate limits, RLS (read + insert only).
 - `site/src/lib/data.ts` — loads `data/site/*.json` at build; `u()` prefixes the `/keystone-fantasy` base path; formatters.
 - `site/src/components/` — Layout (nav + ALL global CSS), TeamCell (team bold link + manager subtext + badges), ProfileBadges (college/NFL/company logos, hometown emoji, tooltips), StandingsTable, Matchups, RecordTable, ScoreChart (inline SVG), TradeCard, MessageBoard (client JS → Supabase REST), Roster (team page lineup table), PlayerCell (player name + pos · NFL team), MondaySweats (score bugs for `/sweats/`; own `is:global` styles).
-- `site/src/pages/` — index, leagues/[code], people/[slug] (slug = slot id lowercased), matchups/[key] (box score; key = `<code>-w<week>-<espn matchup id>`, e.g. `emp-w3-13`), weekly-highs, records, power, trades, sweats.
+- `site/src/pages/` — index, leagues/[code], people/[slug] (slug = slot id lowercased), matchups/[key] (box score; key = `<code>-w<week>-<espn matchup id>`, e.g. `emp-w3-13`), weekly-highs, records, power, trades, sweats, playoffs (`BracketGame.astro`), recap (`Avatar.astro` = headshot or initials).
 - `.github/workflows/refresh.yml` — cron + workflow_dispatch + push (paths-filtered). Fetch fails → no deploy. Bot commits `data/` with `[skip ci]`.
 - `tests/` — fixture league with hand-computed answers; lineup vs brute force; icons; trades; site-data checks (no emails, standings == ESPN records).
 
@@ -84,6 +85,13 @@ the in-progress week is always refetched; trades are refetched for every period 
   Verified 2026-10-05 (first real snapshot): ESPN's `winProbability` is live, within ~5 points of `est_win_prob` on every pick — keep `win_prob` = ESPN.
   GitHub fired the original 11:00 UTC cron 4.5–7.5 h late every time, so on 2026-10-05 it moved to 09:17 UTC (early + off the hour). Still not guaranteed; manual run is the fallback.
 
+- **Playoffs** (`/playoffs/`, 2026-12-15): 7 league brackets combined into one. Week 15 = 4v5, 3v6 (seeds 1, 2 bye), week 16 = semis, week 17 = Final 14.
+  All 7 leagues have ESPN `playoffReseed: false`, so the shape is fixed. League champion = winner of that league's final; Keystone champion = highest
+  week-17 score of the 14 finalists. Podium stays blank until ALL 7 finals are decided, a league-champion slot until its own final is (Cole: slots start blank).
+  Consolation games (`*_CONSOLATION_LADDER`) never enter the bracket. It only moves when ESPN data is refreshed.
+- **Recap** (`/recap/`, 2026-12-15): regular-season superlatives, #1 highlighted + the rest of the top 5, wins/points awards first (Cole). Weeks 1-14 only, so it
+  freezes when the playoffs start. Player awards list each player once (all 7 leagues roster the same stars).
+
 ## Hard-won gotchas
 - **CSS is inlined** (`inlineStylesheets: 'always'` in astro.config). External hashed CSS + frequent deploys + GitHub Pages 10-min cache → cached pages
   lost their stylesheet (2026-09-22). Do not change this.
@@ -107,4 +115,3 @@ the in-progress week is always refetched; trades are refetched for every period 
 - Shipped. First unattended cron run is Fri 2026-09-25 11:00 UTC — worth checking Actions once.
 - Week-3 "in progress" cards show 0.00 until Thursday night; Cole declined hiding them.
 - ~60 members have blank profile fields (site hides them). Two rows have "Boston"/"BOS" as company (hidden by rule).
-- Playoff bracket rendering (weeks 15–17) not yet built; matchups will appear as normal weeks with `playoff_tier != NONE`.

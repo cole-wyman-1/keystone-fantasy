@@ -23,8 +23,11 @@ def test_every_slot_has_a_team_and_league():
 
 
 def test_standings_match_espn_records():
-    """Our standings (from matchups) must agree with ESPN's own W-L and PF for completed weeks."""
+    """Our standings (from matchups) must agree with ESPN's own W-L and PF for completed weeks.
+    Regular season only: our standings freeze after it, and ESPN's record is not guaranteed to."""
     root = SITE.parent / "espn"
+    if json.loads((SITE / "meta.json").read_text())["weeks_complete"] > json.loads((SITE / "recap.json").read_text())["regular_season_weeks"]:
+        pytest.skip("playoffs under way")
     standings = json.loads((SITE / "standings.json").read_text())
     for code, rows in standings.items():
         league = json.loads((root / code / "league.json").read_text())
@@ -62,3 +65,27 @@ def test_profile_links_and_headshots():
             assert p["profile_source"] in ("keystone", "linkedin")
         if p.get("photo"):
             assert (public / p["photo"]).is_file(), (p["slot_id"], p["photo"])
+
+
+def test_bracket_matches_espn_round_one():
+    """Our seeds 3-6 pairings are exactly ESPN's first playoff round, and the two byes are our seeds 1 and 2."""
+    playoffs = json.loads((SITE / "playoffs.json").read_text())
+    assert len(playoffs["leagues"]) == 7 and len(playoffs["champions"]) == 7
+    for lg in playoffs["leagues"]:
+        path = SITE.parent / "espn" / lg["code"] / "weeks" / f"{playoffs['weeks'][0]}.json"
+        if not path.exists():
+            continue
+        espn = [m for m in json.loads(path.read_text())["matchups"] if m["playoff_tier"] == "WINNERS_BRACKET"]
+        assert {frozenset(s["team_id"] for s in g["sides"]) for g in lg["round1"]} == \
+            {frozenset((m["home_team_id"], m["away_team_id"])) for m in espn if m["away_team_id"] is not None}, lg["code"]
+        assert {g["sides"][0]["team_id"] for g in lg["semis"]} == {m["home_team_id"] for m in espn if m["away_team_id"] is None}, lg["code"]
+
+
+def test_recap_agrees_with_standings():
+    recap = json.loads((SITE / "recap.json").read_text())
+    rows = [r for lg in json.loads((SITE / "standings.json").read_text()).values() for r in lg]
+    a = {x["id"]: x["entries"] for s in recap["sections"] for x in s["awards"]}
+    assert a["most_pf"][0]["value"] == max(r["points_for"] for r in rows)
+    assert a["least_pa"][0]["value"] == min(r["points_against"] for r in rows)
+    assert a["best_week"][0]["value"] == max(r["high"] for r in rows)
+    assert a["worst_week"][0]["value"] == min(r["low"] for r in rows)

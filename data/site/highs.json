@@ -805,6 +805,68 @@
 "points":163.12,
 "team_id":3
 }
+},
+{
+"week":14,
+"per_league":{
+"EMP":{
+"slot_id":"EMP-08",
+"owner":"Cole Wyman",
+"team_name":"Manhattan Elitists",
+"points":150.58,
+"team_id":1
+},
+"GOT":{
+"slot_id":"GOT-03",
+"owner":"Ashutosh Bajpai",
+"team_name":"Ashutosh's Astounding Team",
+"points":166.48,
+"team_id":12
+},
+"BEA":{
+"slot_id":"BEA-10",
+"owner":"Nadir Tekarli",
+"team_name":"Salt Lake Dirty Sodas",
+"points":142.38,
+"team_id":4
+},
+"HAR":{
+"slot_id":"HAR-02",
+"owner":"Nhi Dang",
+"team_name":"Mimi Family",
+"points":150.98,
+"team_id":3
+},
+"ALC":{
+"slot_id":"ALC-08",
+"owner":"Hersh lakdawala",
+"team_name":"The Ja’Marrican Dream",
+"points":139.98,
+"team_id":12
+},
+"ALL":{
+"slot_id":"ALL-04",
+"owner":"Jacob Lehman",
+"team_name":"K-Pop Lehman's Punters",
+"points":178.04,
+"team_id":2
+},
+"C2C":{
+"slot_id":"C2C-07",
+"owner":"Evan Sexton",
+"team_name":"Evan's Excellent Team",
+"points":130.54,
+"team_id":8
+}
+},
+"overall":{
+"league_code":"ALL",
+"slot_id":"ALL-04",
+"owner":"Jacob Lehman",
+"team_name":"K-Pop Lehman's Punters",
+"points":178.04,
+"team_id":2
+}
 }
 ],
 "leaderboard":[
@@ -837,6 +899,13 @@
 "count":4
 },
 {
+"slot_id":"EMP-08",
+"owner":"Cole Wyman",
+"league_code":"EMP",
+"team_name":"Manhattan Elitists",
+"count":3
+},
+{
 "slot_id":"GOT-09",
 "owner":"Julian Kurtzman",
 "league_code":"GOT",
@@ -848,6 +917,13 @@
 "owner":"Caroline Scala",
 "league_code":"HAR",
 "team_name":"Sunday Scaries",
+"count":3
+},
+{
+"slot_id":"ALC-08",
+"owner":"Hersh lakdawala",
+"league_code":"ALC",
+"team_name":"The Ja’Marrican Dream",
 "count":3
 },
 {
@@ -872,13 +948,6 @@
 "count":2
 },
 {
-"slot_id":"EMP-08",
-"owner":"Cole Wyman",
-"league_code":"EMP",
-"team_name":"Manhattan Elitists",
-"count":2
-},
-{
 "slot_id":"GOT-07",
 "owner":"Rohan Bhargava",
 "league_code":"GOT",
@@ -886,10 +955,24 @@
 "count":2
 },
 {
+"slot_id":"GOT-03",
+"owner":"Ashutosh Bajpai",
+"league_code":"GOT",
+"team_name":"Ashutosh's Astounding Team",
+"count":2
+},
+{
 "slot_id":"BEA-11",
 "owner":"Prateek Mehta",
 "league_code":"BEA",
 "team_name":"Prateek's Perfect Team",
+"count":2
+},
+{
+"slot_id":"BEA-10",
+"owner":"Nadir Tekarli",
+"league_code":"BEA",
+"team_name":"Salt Lake Dirty Sodas",
 "count":2
 },
 {
@@ -921,6 +1004,13 @@
 "count":2
 },
 {
+"slot_id":"HAR-02",
+"owner":"Nhi Dang",
+"league_code":"HAR",
+"team_name":"Mimi Family",
+"count":2
+},
+{
 "slot_id":"ALC-03",
 "owner":"Catherine Goel",
 "league_code":"ALC",
@@ -939,13 +1029,6 @@
 "owner":"Roberto Zuban",
 "league_code":"ALC",
 "team_name":"Like a Good Nabers",
-"count":2
-},
-{
-"slot_id":"ALC-08",
-"owner":"Hersh lakdawala",
-"league_code":"ALC",
-"team_name":"The Ja’Marrican Dream",
 "count":2
 },
 {
@@ -1026,24 +1109,10 @@
 "count":1
 },
 {
-"slot_id":"GOT-03",
-"owner":"Ashutosh Bajpai",
-"league_code":"GOT",
-"team_name":"Ashutosh's Astounding Team",
-"count":1
-},
-{
 "slot_id":"BEA-03",
 "owner":"James Mulcahy",
 "league_code":"BEA",
 "team_name":"James learns football",
-"count":1
-},
-{
-"slot_id":"BEA-10",
-"owner":"Nadir Tekarli",
-"league_code":"BEA",
-"team_name":"Salt Lake Dirty Sodas",
 "count":1
 },
 {
@@ -1089,13 +1158,6 @@
 "count":1
 },
 {
-"slot_id":"HAR-02",
-"owner":"Nhi Dang",
-"league_code":"HAR",
-"team_name":"Mimi Family",
-"count":1
-},
-{
 "slot_id":"ALC-09",
 "owner":"Sam Hoffman",
 "league_code":"ALC",
@@ -1131,6 +1193,13 @@
 "count":1
 },
 {
+"slot_id":"ALL-04",
+"owner":"Jacob Lehman",
+"league_code":"ALL",
+"team_name":"K-Pop Lehman's Punters",
+"count":1
+},
+{
 "slot_id":"C2C-10",
 "owner":"Kylie Sagisi",
 "league_code":"C2C",
@@ -1149,6 +1218,13 @@
 "owner":"ManYee Yu",
 "league_code":"C2C",
 "team_name":"Touch base in the end zone",
+"count":1
+},
+{
+"slot_id":"C2C-07",
+"owner":"Evan Sexton",
+"league_code":"C2C",
+"team_name":"Evan's Excellent Team",
 "count":1
 }
 ]

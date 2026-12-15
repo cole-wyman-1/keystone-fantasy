@@ -1,0 +1,103 @@
+---
+import Layout from '../components/Layout.astro';
+import Owner from '../components/Owner.astro';
+import Avatar from '../components/Avatar.astro';
+import { recap, meta, personUrl, matchupUrl, leagueUrl, fmt, u } from '../lib/data';
+const t = recap.totals;
+const tied = (a: any, e: any) => a.entries.filter((x: any) => x.rank === e.rank).length > 1;
+const rankLabel = (a: any, e: any) => `${tied(a, e) ? 'T' : ''}${e.rank}`;
+const href = (e: any) => e.slot_id ? personUrl(e.slot_id) : e.league_code ? leagueUrl(e.league_code) : null;
+---
+<Layout title="Regular Season Recap" description="Regular season superlatives across all seven Keystone fantasy leagues.">
+  <header class="hero">
+    <h1>{meta.season} regular season awards</h1>
+    <p>{recap.final ? `${recap.regular_season_weeks} weeks, seven leagues, 84 teams. Time to hand out some hardware.` : `Standings through week ${recap.through_week} of ${recap.regular_season_weeks}. Nothing is final yet.`}</p>
+    <dl>
+      <div><dt>Games played</dt><dd>{fmt(t.games, 0)}</dd></div>
+      <div><dt>Points scored</dt><dd>{fmt(t.points, 0)}</dd></div>
+      <div><dt>Average score</dt><dd>{fmt(t.average, 1)}</dd></div>
+      <div><dt>Decided by under 1 point</dt><dd>{t.within_one}</dd></div>
+    </dl>
+  </header>
+  <nav class="jump" aria-label="Award categories">{recap.sections.map((s: any) => <a href={`#${s.id}`}>{s.title}</a>)}</nav>
+
+  {recap.sections.map((s: any) => (
+    <section id={s.id} class:list={['sec', { big: s.id === 'big', two: s.awards.length <= 4 }]}>
+      <h2>{s.title}</h2>
+      {s.note && <p class="small muted note">{s.note}</p>}
+      <div class="awards">
+        {s.awards.filter((a: any) => a.entries.length).map((a: any) => {
+          const [top, ...rest] = a.entries;
+          return (
+            <article class="award">
+              <div class="a-head"><span class="a-emoji" aria-hidden="true">{a.emoji}</span><div><h3>{a.title}</h3><div class="a-stat">{a.stat}</div></div></div>
+              <div class="a-top">
+                {top.slot_id && <Avatar slotId={top.slot_id} size={s.id === 'big' ? 64 : 52} />}
+                <div class="a-who">
+                  <div class="a-val">{top.display}{tied(a, top) && <span class="a-tie">tied for 1st</span>}</div>
+                  <div class="a-team">{href(top) ? <a href={href(top)}><strong>{top.team_name}</strong></a> : <strong>{top.team_name}</strong>}</div>
+                  {top.slot_id && <div class="a-sub"><Owner slotId={top.slot_id} name={top.owner} /> · {top.league_code}</div>}
+                  <div class="a-sub">{top.detail}{top.week && top.matchup_key && <> · <a href={matchupUrl(top.matchup_key)}>week {top.week}</a></>}</div>
+                  {top.holders && <div class="a-sub">{top.holders.map((h: any, i: number) => <>{i > 0 && ', '}<a href={personUrl(h.slot_id)}>{h.team_name}</a> ({h.league_code})</>)}</div>}
+                </div>
+              </div>
+              {a.blurb && <p class="a-blurb">{a.blurb}</p>}
+              <ol class="a-rest">
+                {rest.map((e: any) => (
+                  <li>
+                    <span class="r">{rankLabel(a, e)}</span>
+                    <span class="n">{href(e) ? <a href={href(e)}><strong>{e.team_name}</strong></a> : <strong>{e.team_name}</strong>}
+                      <span class="a-sub">{e.slot_id ? <><Owner slotId={e.slot_id} name={e.owner} /> · {e.league_code}{e.week && e.matchup_key && <> · <a href={matchupUrl(e.matchup_key)}>week {e.week}</a></>}</> : e.detail}</span></span>
+                    <span class="v">{e.display}</span>
+                  </li>
+                ))}
+              </ol>
+            </article>
+          );
+        })}
+      </div>
+    </section>
+  ))}
+  <p class="small muted">Regular season only (weeks 1-{recap.through_week}). Ties are listed in order of total points scored. See also the <a href={u('records/')}>record book</a>.</p>
+</Layout>
+
+<style>
+  .hero { --hash: repeating-linear-gradient(90deg, transparent 0 22px, rgba(255, 255, 255, 0.6) 22px 24px); background: var(--hash) top / 100% 9px no-repeat, var(--hash) bottom / 100% 9px no-repeat, #1f7645; color: #fff; border-radius: 14px; padding: 28px 24px 26px; margin-top: 16px; }
+  .hero h1 { font-size: clamp(1.5rem, 4.6vw, 2.3rem); margin: 0; line-height: 1.15; font-weight: 800; }
+  .hero p { margin: 6px 0 18px; font-size: 1.02rem; }
+  .hero dl { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; }
+  .hero dl div { background: #fff; color: var(--fg); border-radius: 8px; padding: 8px 14px; display: flex; flex-direction: column-reverse; justify-content: flex-end; flex: 1 1 130px; }
+  .hero dt { font-size: 0.78rem; color: var(--muted); }
+  .hero dd { margin: 0; font-size: 1.35rem; font-weight: 800; line-height: 1.2; font-variant-numeric: tabular-nums; }
+  .jump { display: flex; gap: 8px; overflow-x: auto; padding: 14px 0 4px; scrollbar-width: none; }
+  .jump::-webkit-scrollbar { display: none; }
+  @media (min-width: 760px) { .jump { flex-wrap: wrap; } }
+  .jump a { flex: none; background: var(--soft); border-radius: 99px; padding: 5px 13px; font-size: 0.86rem; font-weight: 600; color: var(--fg); }
+  .jump a:hover { background: var(--accent-soft); text-decoration: none; }
+  .sec { scroll-margin-top: 12px; }
+  .sec > h2 { font-size: 1.35rem; margin: 1.7em 0 0.6em; }
+  .note { margin: -0.5em 0 0.9em; }
+  .awards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr)); gap: 14px; }
+  .big .awards { grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)); gap: 16px; }
+  .two .awards { grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)); }
+  .award { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+  .a-head { display: flex; gap: 11px; align-items: center; padding: 13px 15px 11px; }
+  .a-emoji { font-size: 1.75rem; line-height: 1; }
+  .a-head h3 { margin: 0; font-size: 1.05rem; line-height: 1.2; }
+  .a-stat { color: var(--muted); font-size: 0.85rem; }
+  .a-top { background: var(--gold-soft); display: flex; gap: 13px; align-items: center; padding: 13px 15px; }
+  .a-who { min-width: 0; overflow-wrap: anywhere; line-height: 1.35; }
+  .a-val { font-size: 1.5rem; font-weight: 800; line-height: 1.15; font-variant-numeric: tabular-nums; }
+  .big .a-val { font-size: 1.95rem; }
+  .a-tie { font-size: 0.74rem; font-weight: 700; color: #7c5010; margin-left: 8px; white-space: nowrap; }
+  .a-sub { color: var(--muted); font-size: 0.8rem; }
+  .a-top .a-sub { color: #55606e; }
+  .a-blurb { margin: 0; padding: 10px 15px 0; font-size: 0.86rem; color: var(--muted); }
+  .a-rest { list-style: none; margin: 0; padding: 4px 15px 10px; }
+  .a-rest li { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 7px 0; line-height: 1.25; font-size: 0.9rem; }
+  .a-rest li + li { border-top: 1px solid var(--line); }
+  .a-rest .r { color: var(--muted); font-weight: 700; font-size: 0.8rem; }
+  .a-rest .n { min-width: 0; overflow-wrap: anywhere; }
+  .a-rest .n .a-sub { display: block; }
+  .a-rest .v { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+</style>

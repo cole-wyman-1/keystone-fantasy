@@ -205,7 +205,8 @@ def fetch_league(client, league: dict, force: bool, max_period: int | None, sche
     resolve_players(client, league["espn_league_id"], {m["player_id"] for t in trades for m in t["moves"]})
     (ldir / "trades.json").write_text(json.dumps(trades, indent=1))
     summary["trades"] = sum(1 for t in trades if t["status"] == "EXECUTED")
-    for sp in range(1, min(latest, max_period or latest) + 1):
+    # ESPN's latest period can run past the last fantasy week once the season is over
+    for sp in range(1, min(latest, final, max_period or latest) + 1):
         path = ldir / "weeks" / f"{sp}.json"
         if path.exists() and not force:
             existing = json.loads(path.read_text())

@@ -3,6 +3,7 @@
 Outputs (all JSON, no emails anywhere):
   meta.json, leagues.json, people.json, standings.json, weekly.json, highs.json,
   records.json, power.json, trades.json, lineups.json
+  playoffs.json (combined 7-league bracket, Final 14, podium), recap.json (regular-season superlatives)
   sweats.json (Monday Night Sweats) is a snapshot: rewritten only by a refresh that lands between
   Sunday night and Monday night football, otherwise left as it was.
 """
@@ -19,6 +20,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lib.icons import profile_icons  # noqa: E402
 from lib.espn_ids import LINEUP_SLOT_MAP  # noqa: E402
 from lib.lineup import display_lineup, optimal_lineup  # noqa: E402
+from lib.playoffs import league_bracket, podium  # noqa: E402
+from lib.superlatives import build as build_superlatives  # noqa: E402
 from lib.sweats import estimate_win_prob, in_final_day_window, pick_sweats, remaining_starters  # noqa: E402
 from lib.trades import PRO_TEAMS, sides as trade_sides  # noqa: E402
 from lib.records import (games_from_weeks, playoff_picture, power_rank, record_book, standings,  # noqa: E402
@@ -161,6 +164,7 @@ def main() -> int:
     trades_out = []
     pro_schedule = json.loads((ESPN / "pro_schedule.json").read_text()) if (ESPN / "pro_schedule.json").exists() else {}
     sweat_pool, sweat_as_of = [], None
+    brackets, starts, recap_games = [], {}, []
 
     for lg in master["leagues"]:
         code = lg["code"]
@@ -252,6 +256,24 @@ def main() -> int:
 
         league_records[code] = record_book(games, extras, RECORD_N_LEAGUE)
 
+        # regular-season recap inputs
+        reg_weeks = league["regular_season_weeks"] or 14
+        key_of = {(wk, m[s]["team_id"]): m["key"] for wk, e in weekly_out[code].items() for m in e["matchups"] for s in ("home", "away")}
+        recap_games.extend({**g, "matchup_key": key_of[(str(g["week"]), g["team_id"])]} for g in games if g["week"] <= reg_weeks)
+        for w in complete_weeks:
+            for tid, lu in w["lineups"].items():
+                starts[(code, int(tid), w["matchup_period"])] = [p for p in lu["players"] if p["started"]]
+
+        # playoff bracket, seeded by ESPN
+        seeds = [t["espn_team_id"] for t in sorted(league["teams"], key=lambda t: t["espn_playoff_seed"] or 99)]
+        b = league_bracket(seeds, weeks, reg_weeks)
+        for g in (*b["round1"], *b["semis"], b["final"]):
+            g["key"] = f"{code}-w{g['week']}-{g['matchup_id']}".lower() if g["matchup_id"] is not None else None
+            for s in g["sides"]:
+                s["league_code"] = code
+                s.update({k: label[s["team_id"]][k] for k in ("slot_id", "owner", "team_name")} if s["team_id"] is not None else {})
+        brackets.append({"code": code, "name": lg["name"], "seeds_final": n_complete >= reg_weeks, **b})
+
         for w in weeks:
             kickoffs = [g["utc"] for g in pro_schedule.get(str(w["scoring_period"]), {}).values()]
             if not w["complete"] and in_final_day_window(kickoffs, w["fetched_utc"]):
@@ -319,6 +341,22 @@ def main() -> int:
                    "streaks": {"longest_win": sorted([{k: r[k] for k in ("slot_id", "owner", "team_name", "league_code", "longest_win_streak", "streak")} for r in all_rows], key=lambda r: -r["longest_win_streak"])[:RECORD_N_OVERALL],
                                "longest_loss": sorted([{k: r[k] for k in ("slot_id", "owner", "team_name", "league_code", "longest_loss_streak", "streak")} for r in all_rows], key=lambda r: -r["longest_loss_streak"])[:RECORD_N_OVERALL]}}
 
+    finals = [b["final"] for b in brackets]
+    playoffs_out = {"weeks": [brackets[0]["round1"][0]["week"], brackets[0]["semis"][0]["week"], finals[0]["week"]],
+                    "leagues": brackets, "podium": podium(finals),
+                    "champions": [{"code": b["code"], "name": b["name"],
+                                   "team": next((s for s in b["final"]["sides"] if s["team_id"] == b["final"]["winner_team_id"]), None)
+                                   if b["final"]["winner_team_id"] is not None else None} for b in brackets]}
+    reg = max(l["regular_season_weeks"] or 14 for l in leagues_out)
+    through = min(reg, min(weeks_complete_by_league.values()))
+    recap_games = [g for g in recap_games if g["week"] <= through]
+    recap_out = {"regular_season_weeks": reg, "through_week": through, "final": through == reg,
+                 "totals": {"games": len(recap_games) // 2, "points": round(sum(g["points"] for g in recap_games), 2),
+                            "average": round(sum(g["points"] for g in recap_games) / max(len(recap_games), 1), 2),
+                            "within_one": sum(g["result"] == "W" and g["points"] - g["opp_points"] < 1 for g in recap_games)},
+                 "sections": build_superlatives(all_rows, recap_games, all_extras, starts,
+                                                {l["code"]: l["name"] for l in leagues_out})}
+
     trades_out.sort(key=lambda t: (t["processed_utc"] or t["proposed_utc"] or ""), reverse=True)
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     weeks_complete = min(weeks_complete_by_league.values()) if weeks_complete_by_league else 0
@@ -330,7 +368,7 @@ def main() -> int:
 
     for name, obj in {"meta": meta, "leagues": leagues_out, "people": people, "standings": standings_out, "weekly": weekly_out,
                       "highs": highs_out, "records": records_out, "power": power_out, "trades": trades_out,
-                      "lineups": lineups_out}.items():
+                      "lineups": lineups_out, "playoffs": playoffs_out, "recap": recap_out}.items():
         text = json.dumps(obj, indent=0, ensure_ascii=False, separators=(",", ":"))
         assert not EMAIL_RE.search(text), f"{name}.json would contain an email address"
         (SITE / f"{name}.json").write_text(text)
