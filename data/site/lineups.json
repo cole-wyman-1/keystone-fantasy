@@ -27928,10 +27928,10 @@
 {
 "slot":"QB",
 "player":{
-"id":4685720,
-"name":"Bryce Young",
+"id":4429084,
+"name":"Anthony Richardson Sr.",
 "position":"QB",
-"pro_team":"CAR",
+"pro_team":"IND",
 "points":0.0
 }
 },
@@ -28035,10 +28035,10 @@
 "points":0.0
 },
 {
-"id":4837248,
-"name":"Fernando Mendoza",
+"id":4685720,
+"name":"Bryce Young",
 "position":"QB",
-"pro_team":"LV",
+"pro_team":"CAR",
 "points":0.0
 },
 {
@@ -28077,10 +28077,10 @@
 "points":0.0
 },
 {
-"id":-16002,
-"name":"Bills D/ST",
+"id":-16012,
+"name":"Chiefs D/ST",
 "position":"D/ST",
-"pro_team":"BUF",
+"pro_team":"KC",
 "points":0.0
 }
 ],
@@ -28103,7 +28103,7 @@
 "name":"Brock Purdy",
 "position":"QB",
 "pro_team":"SF",
-"points":0.0
+"points":22.58
 }
 },
 {
@@ -28183,7 +28183,7 @@
 "name":"49ers D/ST",
 "position":"D/ST",
 "pro_team":"SF",
-"points":0.0
+"points":8.0
 }
 },
 {
@@ -28276,7 +28276,7 @@
 "name":"Christian McCaffrey",
 "position":"RB",
 "pro_team":"SF",
-"points":0.0
+"points":24.7
 }
 },
 {
@@ -28342,10 +28342,10 @@
 {
 "slot":"D/ST",
 "player":{
-"id":-16030,
-"name":"Jaguars D/ST",
+"id":-16034,
+"name":"Texans D/ST",
 "position":"D/ST",
-"pro_team":"JAX",
+"pro_team":"HOU",
 "points":0.0
 }
 },
@@ -28376,6 +28376,13 @@
 "points":0.0
 },
 {
+"id":4601080,
+"name":"Raheim Sanders",
+"position":"RB",
+"pro_team":"CLE",
+"points":0.0
+},
+{
 "id":4432773,
 "name":"Brian Thomas Jr.",
 "position":"WR",
@@ -28397,24 +28404,17 @@
 "points":0.0
 },
 {
-"id":4635008,
-"name":"Keon Coleman",
-"position":"WR",
-"pro_team":"BUF",
-"points":0.0
-},
-{
-"id":3116164,
-"name":"Mike Gesicki",
-"position":"TE",
-"pro_team":"CIN",
-"points":0.0
-},
-{
-"id":-16034,
-"name":"Texans D/ST",
+"id":-16030,
+"name":"Jaguars D/ST",
 "position":"D/ST",
-"pro_team":"HOU",
+"pro_team":"JAX",
+"points":0.0
+},
+{
+"id":-16009,
+"name":"Packers D/ST",
+"position":"D/ST",
+"pro_team":"GB",
 "points":0.0
 }
 ],
@@ -28433,10 +28433,10 @@
 {
 "slot":"QB",
 "player":{
-"id":14880,
-"name":"Kirk Cousins",
+"id":4688380,
+"name":"Cam Ward",
 "position":"QB",
-"pro_team":"MIN",
+"pro_team":"TEN",
 "points":0.0
 }
 },
@@ -28453,10 +28453,10 @@
 {
 "slot":"RB",
 "player":{
-"id":4038441,
-"name":"Justice Hill",
+"id":4430871,
+"name":"Sean Tucker",
 "position":"RB",
-"pro_team":"BAL",
+"pro_team":"TB",
 "points":0.0
 }
 },
@@ -28533,10 +28533,24 @@
 ],
 "bench":[
 {
+"id":14880,
+"name":"Kirk Cousins",
+"position":"QB",
+"pro_team":"MIN",
+"points":0.0
+},
+{
 "id":4870808,
 "name":"Jeremiyah Love",
 "position":"RB",
 "pro_team":"ARI",
+"points":0.0
+},
+{
+"id":4038441,
+"name":"Justice Hill",
+"position":"RB",
+"pro_team":"BAL",
 "points":0.0
 },
 {
@@ -28561,24 +28575,10 @@
 "points":0.0
 },
 {
-"id":4710855,
-"name":"Konata Mumpfield",
-"position":"WR",
-"pro_team":"LAR",
-"points":0.0
-},
-{
 "id":3929645,
 "name":"Juwan Johnson",
 "position":"TE",
 "pro_team":"NO",
-"points":0.0
-},
-{
-"id":4430539,
-"name":"Brenton Strange",
-"position":"TE",
-"pro_team":"JAX",
 "points":0.0
 },
 {
@@ -28650,7 +28650,7 @@
 "name":"Mike Evans",
 "position":"WR",
 "pro_team":"SF",
-"points":0.0
+"points":13.1
 }
 },
 {
@@ -28660,7 +28660,7 @@
 "name":"George Kittle",
 "position":"TE",
 "pro_team":"SF",
-"points":0.0
+"points":11.8
 }
 },
 {
@@ -29147,7 +29147,7 @@
 "name":"Deebo Samuel Sr.",
 "position":"WR",
 "pro_team":"SF",
-"points":0.0
+"points":7.5
 }
 },
 {
@@ -29310,7 +29310,7 @@
 "name":"Ladd McConkey",
 "position":"WR",
 "pro_team":"LAC",
-"points":0.0
+"points":2.8
 }
 },
 {
@@ -29363,6 +29363,13 @@
 "points":0.0
 },
 {
+"id":4596334,
+"name":"Keaton Mitchell",
+"position":"RB",
+"pro_team":"LAC",
+"points":1.4
+},
+{
 "id":4697815,
 "name":"Rachaad White",
 "position":"RB",
@@ -29381,13 +29388,6 @@
 "name":"Zach Charbonnet",
 "position":"RB",
 "pro_team":"SEA",
-"points":0.0
-},
-{
-"id":4596334,
-"name":"Keaton Mitchell",
-"position":"RB",
-"pro_team":"LAC",
 "points":0.0
 },
 {
@@ -29596,7 +29596,7 @@
 "name":"Omarion Hampton",
 "position":"RB",
 "pro_team":"LAC",
-"points":0.0
+"points":6.6
 }
 },
 {
@@ -29682,6 +29682,13 @@
 ],
 "bench":[
 {
+"id":4696044,
+"name":"Kaelon Black",
+"position":"RB",
+"pro_team":"SF",
+"points":9.1
+},
+{
 "id":4429059,
 "name":"Woody Marks",
 "position":"RB",
@@ -29696,11 +29703,11 @@
 "points":0.0
 },
 {
-"id":4696044,
-"name":"Kaelon Black",
-"position":"RB",
+"id":15818,
+"name":"Keenan Allen",
+"position":"WR",
 "pro_team":"SF",
-"points":0.0
+"points":2.3
 },
 {
 "id":3116165,
@@ -29721,13 +29728,6 @@
 "name":"Jalen McMillan",
 "position":"WR",
 "pro_team":"TB",
-"points":0.0
-},
-{
-"id":15818,
-"name":"Keenan Allen",
-"position":"WR",
-"pro_team":"SF",
 "points":0.0
 },
 {
@@ -57948,10 +57948,10 @@
 {
 "slot":"D/ST",
 "player":{
-"id":-16016,
-"name":"Vikings D/ST",
+"id":-16009,
+"name":"Packers D/ST",
 "position":"D/ST",
-"pro_team":"MIN",
+"pro_team":"GB",
 "points":0.0
 }
 },
@@ -57989,13 +57989,6 @@
 "points":0.0
 },
 {
-"id":5083754,
-"name":"Ryan Flournoy",
-"position":"WR",
-"pro_team":"DAL",
-"points":0.0
-},
-{
 "id":4710855,
 "name":"Konata Mumpfield",
 "position":"WR",
@@ -58021,6 +58014,13 @@
 "name":"Chig Okonkwo",
 "position":"TE",
 "pro_team":"WSH",
+"points":0.0
+},
+{
+"id":-16016,
+"name":"Vikings D/ST",
+"position":"D/ST",
+"pro_team":"MIN",
 "points":0.0
 }
 ],
@@ -58053,16 +58053,16 @@
 "name":"Christian McCaffrey",
 "position":"RB",
 "pro_team":"SF",
-"points":0.0
+"points":24.7
 }
 },
 {
 "slot":"RB",
 "player":{
-"id":4596448,
-"name":"Bucky Irving",
+"id":4047365,
+"name":"Josh Jacobs",
 "position":"RB",
-"pro_team":"TB",
+"pro_team":"GB",
 "points":0.0
 }
 },
@@ -58083,16 +58083,16 @@
 "name":"Ladd McConkey",
 "position":"WR",
 "pro_team":"LAC",
-"points":0.0
+"points":2.8
 }
 },
 {
 "slot":"WR",
 "player":{
-"id":4432708,
-"name":"Marvin Harrison Jr.",
+"id":5220680,
+"name":"Ted Hurst III",
 "position":"WR",
-"pro_team":"HOU",
+"pro_team":"TB",
 "points":0.0
 }
 },
@@ -58119,10 +58119,10 @@
 {
 "slot":"D/ST",
 "player":{
-"id":-16002,
-"name":"Bills D/ST",
+"id":-16023,
+"name":"Steelers D/ST",
 "position":"D/ST",
-"pro_team":"BUF",
+"pro_team":"PIT",
 "points":0.0
 }
 },
@@ -58139,10 +58139,17 @@
 ],
 "bench":[
 {
-"id":4047365,
-"name":"Josh Jacobs",
+"id":4596448,
+"name":"Bucky Irving",
 "position":"RB",
-"pro_team":"GB",
+"pro_team":"TB",
+"points":0.0
+},
+{
+"id":4430871,
+"name":"Sean Tucker",
+"position":"RB",
+"pro_team":"TB",
 "points":0.0
 },
 {
@@ -58160,17 +58167,17 @@
 "points":0.0
 },
 {
-"id":4565185,
-"name":"Tai Felton",
-"position":"WR",
-"pro_team":"MIN",
-"points":0.0
-},
-{
 "id":4241463,
 "name":"Jerry Jeudy",
 "position":"WR",
 "pro_team":"CLE",
+"points":0.0
+},
+{
+"id":4432708,
+"name":"Marvin Harrison Jr.",
+"position":"WR",
+"pro_team":"HOU",
 "points":0.0
 },
 {
@@ -58181,17 +58188,10 @@
 "points":0.0
 },
 {
-"id":3116164,
-"name":"Mike Gesicki",
-"position":"TE",
-"pro_team":"CIN",
-"points":0.0
-},
-{
-"id":-16023,
-"name":"Steelers D/ST",
+"id":-16002,
+"name":"Bills D/ST",
 "position":"D/ST",
-"pro_team":"PIT",
+"pro_team":"BUF",
 "points":0.0
 }
 ],
@@ -58540,7 +58540,7 @@
 "name":"Brock Purdy",
 "position":"QB",
 "pro_team":"SF",
-"points":0.0
+"points":22.58
 }
 },
 {
@@ -58600,7 +58600,7 @@
 "name":"George Kittle",
 "position":"TE",
 "pro_team":"SF",
-"points":0.0
+"points":11.8
 }
 },
 {
@@ -58620,7 +58620,7 @@
 "name":"49ers D/ST",
 "position":"D/ST",
 "pro_team":"SF",
-"points":0.0
+"points":8.0
 }
 },
 {
@@ -58709,10 +58709,10 @@
 {
 "slot":"RB",
 "player":{
-"id":3929630,
-"name":"Saquon Barkley",
+"id":4360569,
+"name":"Jordan Mason",
 "position":"RB",
-"pro_team":"PHI",
+"pro_team":"MIN",
 "points":0.0
 }
 },
@@ -58729,6 +58729,16 @@
 {
 "slot":"WR",
 "player":{
+"id":4241389,
+"name":"CeeDee Lamb",
+"position":"WR",
+"pro_team":"DAL",
+"points":0.0
+}
+},
+{
+"slot":"WR",
+"player":{
 "id":4241478,
 "name":"DeVonta Smith",
 "position":"WR",
@@ -58739,34 +58749,30 @@
 {
 "slot":"WR",
 "player":{
-"id":4431299,
-"name":"Rome Odunze",
-"position":"WR",
-"pro_team":"CHI",
-"points":0.0
-}
-},
-{
-"slot":"WR",
-"player":{
 "id":3126486,
 "name":"Deebo Samuel Sr.",
 "position":"WR",
 "pro_team":"SF",
-"points":0.0
+"points":7.5
 }
 },
 {
 "slot":"TE",
-"player":null
+"player":{
+"id":4431459,
+"name":"Tyler Warren",
+"position":"TE",
+"pro_team":"IND",
+"points":0.0
+}
 },
 {
 "slot":"FLEX",
 "player":{
-"id":4832955,
-"name":"Emmett Johnson",
-"position":"RB",
-"pro_team":"KC",
+"id":4429615,
+"name":"Zay Flowers",
+"position":"WR",
+"pro_team":"BAL",
 "points":0.0
 }
 },
@@ -58783,10 +58789,10 @@
 {
 "slot":"K",
 "player":{
-"id":3055899,
-"name":"Harrison Butker",
+"id":4869461,
+"name":"Trey Smack",
 "position":"K",
-"pro_team":"KC",
+"pro_team":"GB",
 "points":0.0
 }
 }
@@ -58800,10 +58806,17 @@
 "points":0.0
 },
 {
-"id":4360569,
-"name":"Jordan Mason",
+"id":3929630,
+"name":"Saquon Barkley",
 "position":"RB",
-"pro_team":"MIN",
+"pro_team":"PHI",
+"points":0.0
+},
+{
+"id":4832955,
+"name":"Emmett Johnson",
+"position":"RB",
+"pro_team":"KC",
 "points":0.0
 },
 {
@@ -58814,17 +58827,10 @@
 "points":0.0
 },
 {
-"id":4241389,
-"name":"CeeDee Lamb",
+"id":4431299,
+"name":"Rome Odunze",
 "position":"WR",
-"pro_team":"DAL",
-"points":0.0
-},
-{
-"id":4429615,
-"name":"Zay Flowers",
-"position":"WR",
-"pro_team":"BAL",
+"pro_team":"CHI",
 "points":0.0
 },
 {
@@ -58839,13 +58845,6 @@
 "name":"Omar Cooper Jr.",
 "position":"WR",
 "pro_team":"NYJ",
-"points":0.0
-},
-{
-"id":4431459,
-"name":"Tyler Warren",
-"position":"TE",
-"pro_team":"IND",
 "points":0.0
 },
 {
@@ -59076,7 +59075,7 @@
 "name":"Mike Evans",
 "position":"WR",
 "pro_team":"SF",
-"points":0.0
+"points":13.1
 }
 },
 {
@@ -59195,7 +59194,7 @@
 "name":"Chargers D/ST",
 "position":"D/ST",
 "pro_team":"LAC",
-"points":0.0
+"points":10.0
 }
 ],
 "ir":[]
@@ -59219,7 +59218,7 @@
 "name":"Omarion Hampton",
 "position":"RB",
 "pro_team":"LAC",
-"points":0.0
+"points":6.6
 }
 },
 {
@@ -59368,10 +59367,10 @@
 {
 "slot":"QB",
 "player":{
-"id":4837248,
-"name":"Fernando Mendoza",
+"id":4688380,
+"name":"Cam Ward",
 "position":"QB",
-"pro_team":"LV",
+"pro_team":"TEN",
 "points":0.0
 }
 },
@@ -59388,10 +59387,10 @@
 {
 "slot":"RB",
 "player":{
-"id":3068267,
-"name":"Austin Ekeler",
+"id":4601080,
+"name":"Raheim Sanders",
 "position":"RB",
-"pro_team":"WSH",
+"pro_team":"CLE",
 "points":0.0
 }
 },
@@ -59438,10 +59437,10 @@
 {
 "slot":"FLEX",
 "player":{
-"id":4429205,
-"name":"Jordan Addison",
-"position":"WR",
-"pro_team":"MIN",
+"id":4432665,
+"name":"Brock Bowers",
+"position":"TE",
+"pro_team":"LV",
 "points":0.0
 }
 },
@@ -59468,10 +59467,10 @@
 ],
 "bench":[
 {
-"id":4688380,
-"name":"Cam Ward",
+"id":4837248,
+"name":"Fernando Mendoza",
 "position":"QB",
-"pro_team":"TEN",
+"pro_team":"LV",
 "points":0.0
 },
 {
@@ -59489,6 +59488,13 @@
 "points":0.0
 },
 {
+"id":4429205,
+"name":"Jordan Addison",
+"position":"WR",
+"pro_team":"MIN",
+"points":0.0
+},
+{
 "id":4032473,
 "name":"Rashid Shaheed",
 "position":"WR",
@@ -59500,13 +59506,6 @@
 "name":"Rashod Bateman",
 "position":"WR",
 "pro_team":"BAL",
-"points":0.0
-},
-{
-"id":4432665,
-"name":"Brock Bowers",
-"position":"TE",
-"pro_team":"LV",
 "points":0.0
 },
 {
@@ -59543,7 +59542,7 @@
 "name":"Justin Herbert",
 "position":"QB",
 "pro_team":"LAC",
-"points":0.0
+"points":22.44
 }
 },
 {
@@ -59633,7 +59632,7 @@
 "name":"Eddy Pineiro",
 "position":"K",
 "pro_team":"SF",
-"points":0.0
+"points":5.0
 }
 }
 ],
@@ -59644,6 +59643,13 @@
 "position":"QB",
 "pro_team":"NO",
 "points":0.0
+},
+{
+"id":4696044,
+"name":"Kaelon Black",
+"position":"RB",
+"pro_team":"SF",
+"points":9.1
 },
 {
 "id":4608686,
@@ -59674,24 +59680,17 @@
 "points":0.0
 },
 {
-"id":4696044,
-"name":"Kaelon Black",
-"position":"RB",
+"id":15818,
+"name":"Keenan Allen",
+"position":"WR",
 "pro_team":"SF",
-"points":0.0
+"points":2.3
 },
 {
 "id":4701936,
 "name":"Matthew Golden",
 "position":"WR",
 "pro_team":"GB",
-"points":0.0
-},
-{
-"id":15818,
-"name":"Keenan Allen",
-"position":"WR",
-"pro_team":"SF",
 "points":0.0
 }
 ],
@@ -88057,7 +88056,14 @@
 "name":"Justin Herbert",
 "position":"QB",
 "pro_team":"LAC",
-"points":0.0
+"points":22.44
+},
+{
+"id":4696044,
+"name":"Kaelon Black",
+"position":"RB",
+"pro_team":"SF",
+"points":9.1
 },
 {
 "id":4361579,
@@ -88078,13 +88084,6 @@
 "name":"Jonathon Brooks",
 "position":"RB",
 "pro_team":"CAR",
-"points":0.0
-},
-{
-"id":4696044,
-"name":"Kaelon Black",
-"position":"RB",
-"pro_team":"SF",
 "points":0.0
 },
 {
@@ -88144,10 +88143,10 @@
 {
 "slot":"RB",
 "player":{
-"id":4568490,
-"name":"RJ Harvey",
+"id":4259545,
+"name":"D'Andre Swift",
 "position":"RB",
-"pro_team":"DEN",
+"pro_team":"CHI",
 "points":0.0
 }
 },
@@ -88174,10 +88173,10 @@
 {
 "slot":"WR",
 "player":{
-"id":4832800,
-"name":"Denzel Boston",
+"id":4686422,
+"name":"Xavier Hutchinson",
 "position":"WR",
-"pro_team":"CLE",
+"pro_team":"HOU",
 "points":0.0
 }
 },
@@ -88194,10 +88193,10 @@
 {
 "slot":"FLEX",
 "player":{
-"id":4259545,
-"name":"D'Andre Swift",
+"id":4568490,
+"name":"RJ Harvey",
 "position":"RB",
-"pro_team":"CHI",
+"pro_team":"DEN",
 "points":0.0
 }
 },
@@ -88245,17 +88244,17 @@
 "points":0.0
 },
 {
+"id":4832800,
+"name":"Denzel Boston",
+"position":"WR",
+"pro_team":"CLE",
+"points":0.0
+},
+{
 "id":4428718,
 "name":"Tre Tucker",
 "position":"WR",
 "pro_team":"LV",
-"points":0.0
-},
-{
-"id":4686422,
-"name":"Xavier Hutchinson",
-"position":"WR",
-"pro_team":"HOU",
 "points":0.0
 },
 {
@@ -88349,7 +88348,7 @@
 "name":"Ladd McConkey",
 "position":"WR",
 "pro_team":"LAC",
-"points":0.0
+"points":2.8
 }
 },
 {
@@ -88359,7 +88358,7 @@
 "name":"George Kittle",
 "position":"TE",
 "pro_team":"SF",
-"points":0.0
+"points":11.8
 }
 },
 {
@@ -88375,10 +88374,10 @@
 {
 "slot":"D/ST",
 "player":{
-"id":-16003,
-"name":"Bears D/ST",
+"id":-16013,
+"name":"Raiders D/ST",
 "position":"D/ST",
-"pro_team":"CHI",
+"pro_team":"LV",
 "points":0.0
 }
 },
@@ -88409,13 +88408,6 @@
 "points":0.0
 },
 {
-"id":4912274,
-"name":"Sione Vaki",
-"position":"RB",
-"pro_team":"DET",
-"points":0.0
-},
-{
 "id":4430871,
 "name":"Sean Tucker",
 "position":"RB",
@@ -88428,6 +88420,13 @@
 "position":"RB",
 "pro_team":"BAL",
 "points":0.0
+},
+{
+"id":4429025,
+"name":"Quentin Johnston",
+"position":"WR",
+"pro_team":"LAC",
+"points":9.2
 },
 {
 "id":4870653,
@@ -88444,10 +88443,10 @@
 "points":0.0
 },
 {
-"id":2573401,
-"name":"Tyler Higbee",
-"position":"TE",
-"pro_team":"LAR",
+"id":5220680,
+"name":"Ted Hurst III",
+"position":"WR",
+"pro_team":"TB",
 "points":0.0
 }
 ],
@@ -88472,7 +88471,7 @@
 "name":"Christian McCaffrey",
 "position":"RB",
 "pro_team":"SF",
-"points":0.0
+"points":24.7
 }
 },
 {
@@ -88482,7 +88481,7 @@
 "name":"Omarion Hampton",
 "position":"RB",
 "pro_team":"LAC",
-"points":0.0
+"points":6.6
 }
 },
 {
@@ -88675,7 +88674,7 @@
 "name":"Mike Evans",
 "position":"WR",
 "pro_team":"SF",
-"points":0.0
+"points":13.1
 }
 },
 {
@@ -88701,22 +88700,16 @@
 {
 "slot":"D/ST",
 "player":{
-"id":-16029,
-"name":"Panthers D/ST",
+"id":-16004,
+"name":"Bengals D/ST",
 "position":"D/ST",
-"pro_team":"CAR",
+"pro_team":"CIN",
 "points":0.0
 }
 },
 {
 "slot":"K",
-"player":{
-"id":3150744,
-"name":"Chase McLaughlin",
-"position":"K",
-"pro_team":"TB",
-"points":0.0
-}
+"player":null
 }
 ],
 "bench":[
@@ -88756,6 +88749,20 @@
 "points":0.0
 },
 {
+"id":4568024,
+"name":"Josh Williams",
+"position":"RB",
+"pro_team":"TB",
+"points":0.0
+},
+{
+"id":4685246,
+"name":"Kaytron Allen",
+"position":"RB",
+"pro_team":"MIA",
+"points":0.0
+},
+{
 "id":4869645,
 "name":"Caleb Douglas",
 "position":"WR",
@@ -88767,13 +88774,6 @@
 "name":"Harrison Wallace III",
 "position":"WR",
 "pro_team":"ARI",
-"points":0.0
-},
-{
-"id":4432708,
-"name":"Marvin Harrison Jr.",
-"position":"WR",
-"pro_team":"HOU",
 "points":0.0
 }
 ],
@@ -89017,10 +89017,10 @@
 {
 "slot":"FLEX",
 "player":{
-"id":4239996,
-"name":"Travis Etienne Jr.",
+"id":4575131,
+"name":"Jacory Croskey-Merritt",
 "position":"RB",
-"pro_team":"NO",
+"pro_team":"WSH",
 "points":0.0
 }
 },
@@ -89054,10 +89054,10 @@
 "points":0.0
 },
 {
-"id":4575131,
-"name":"Jacory Croskey-Merritt",
+"id":4239996,
+"name":"Travis Etienne Jr.",
 "position":"RB",
-"pro_team":"WSH",
+"pro_team":"NO",
 "points":0.0
 },
 {
@@ -89068,17 +89068,17 @@
 "points":0.0
 },
 {
-"id":16800,
-"name":"Davante Adams",
-"position":"WR",
-"pro_team":"LAR",
-"points":0.0
-},
-{
 "id":15818,
 "name":"Keenan Allen",
 "position":"WR",
 "pro_team":"SF",
+"points":2.3
+},
+{
+"id":16800,
+"name":"Davante Adams",
+"position":"WR",
+"pro_team":"LAR",
 "points":0.0
 },
 {
@@ -89256,7 +89256,7 @@
 "name":"49ers D/ST",
 "position":"D/ST",
 "pro_team":"SF",
-"points":0.0
+"points":8.0
 },
 {
 "id":-16009,
@@ -89375,7 +89375,7 @@
 "name":"Eddy Pineiro",
 "position":"K",
 "pro_team":"SF",
-"points":0.0
+"points":5.0
 }
 }
 ],
@@ -89448,7 +89448,7 @@
 "name":"Brock Purdy",
 "position":"QB",
 "pro_team":"SF",
-"points":0.0
+"points":22.58
 }
 },
 {
@@ -89558,6 +89558,13 @@
 "points":0.0
 },
 {
+"id":3126486,
+"name":"Deebo Samuel Sr.",
+"position":"WR",
+"pro_team":"SF",
+"points":7.5
+},
+{
 "id":4871023,
 "name":"Carnell Tate",
 "position":"WR",
@@ -89569,13 +89576,6 @@
 "name":"Wan'Dale Robinson",
 "position":"WR",
 "pro_team":"TEN",
-"points":0.0
-},
-{
-"id":3126486,
-"name":"Deebo Samuel Sr.",
-"position":"WR",
-"pro_team":"SF",
 "points":0.0
 },
 {
@@ -117888,10 +117888,10 @@
 {
 "slot":"D/ST",
 "player":{
-"id":-16024,
-"name":"Chargers D/ST",
+"id":-16006,
+"name":"Cowboys D/ST",
 "position":"D/ST",
-"pro_team":"LAC",
+"pro_team":"DAL",
 "points":0.0
 }
 },
@@ -117957,11 +117957,11 @@
 "points":0.0
 },
 {
-"id":-16006,
-"name":"Cowboys D/ST",
+"id":-16024,
+"name":"Chargers D/ST",
 "position":"D/ST",
-"pro_team":"DAL",
-"points":0.0
+"pro_team":"LAC",
+"points":10.0
 }
 ],
 "ir":[
@@ -118142,10 +118142,10 @@
 {
 "slot":"QB",
 "player":{
-"id":4432577,
-"name":"C.J. Stroud",
+"id":4429084,
+"name":"Anthony Richardson Sr.",
 "position":"QB",
-"pro_team":"HOU",
+"pro_team":"IND",
 "points":0.0
 }
 },
@@ -118156,7 +118156,7 @@
 "name":"Christian McCaffrey",
 "position":"RB",
 "pro_team":"SF",
-"points":0.0
+"points":24.7
 }
 },
 {
@@ -118196,7 +118196,7 @@
 "name":"Deebo Samuel Sr.",
 "position":"WR",
 "pro_team":"SF",
-"points":0.0
+"points":7.5
 }
 },
 {
@@ -118242,6 +118242,13 @@
 ],
 "bench":[
 {
+"id":4432577,
+"name":"C.J. Stroud",
+"position":"QB",
+"pro_team":"HOU",
+"points":0.0
+},
+{
 "id":4428718,
 "name":"Tre Tucker",
 "position":"WR",
@@ -118263,13 +118270,6 @@
 "points":0.0
 },
 {
-"id":4368003,
-"name":"Andrei Iosivas",
-"position":"WR",
-"pro_team":"CIN",
-"points":0.0
-},
-{
 "id":4600981,
 "name":"Pat Bryant",
 "position":"WR",
@@ -118277,10 +118277,10 @@
 "points":0.0
 },
 {
-"id":4572680,
-"name":"Tucker Kraft",
+"id":2573401,
+"name":"Tyler Higbee",
 "position":"TE",
-"pro_team":"GB",
+"pro_team":"LAR",
 "points":0.0
 },
 {
@@ -118291,10 +118291,10 @@
 "points":0.0
 },
 {
-"id":-16013,
-"name":"Raiders D/ST",
+"id":-16034,
+"name":"Texans D/ST",
 "position":"D/ST",
-"pro_team":"LV",
+"pro_team":"HOU",
 "points":0.0
 }
 ],
@@ -118333,8 +118333,8 @@
 {
 "slot":"RB",
 "player":{
-"id":4596448,
-"name":"Bucky Irving",
+"id":4430871,
+"name":"Sean Tucker",
 "position":"RB",
 "pro_team":"TB",
 "points":0.0
@@ -118393,10 +118393,10 @@
 {
 "slot":"D/ST",
 "player":{
-"id":-16003,
-"name":"Bears D/ST",
+"id":-16007,
+"name":"Broncos D/ST",
 "position":"D/ST",
-"pro_team":"CHI",
+"pro_team":"DEN",
 "points":0.0
 }
 },
@@ -118413,6 +118413,13 @@
 ],
 "bench":[
 {
+"id":4596448,
+"name":"Bucky Irving",
+"position":"RB",
+"pro_team":"TB",
+"points":0.0
+},
+{
 "id":4038815,
 "name":"Rico Dowdle",
 "position":"RB",
@@ -118424,13 +118431,6 @@
 "name":"Dylan Sampson",
 "position":"RB",
 "pro_team":"CLE",
-"points":0.0
-},
-{
-"id":4686422,
-"name":"Xavier Hutchinson",
-"position":"WR",
-"pro_team":"HOU",
 "points":0.0
 },
 {
@@ -118462,10 +118462,10 @@
 "points":0.0
 },
 {
-"id":-16007,
-"name":"Broncos D/ST",
+"id":-16003,
+"name":"Bears D/ST",
 "position":"D/ST",
-"pro_team":"DEN",
+"pro_team":"CHI",
 "points":0.0
 }
 ],
@@ -118494,20 +118494,20 @@
 {
 "slot":"RB",
 "player":{
-"id":4241416,
-"name":"Chuba Hubbard",
+"id":4882093,
+"name":"Bhayshul Tuten",
 "position":"RB",
-"pro_team":"CAR",
+"pro_team":"JAX",
 "points":0.0
 }
 },
 {
 "slot":"RB",
 "player":{
-"id":4887558,
-"name":"Emanuel Wilson",
+"id":4241416,
+"name":"Chuba Hubbard",
 "position":"RB",
-"pro_team":"SEA",
+"pro_team":"CAR",
 "points":0.0
 }
 },
@@ -118538,16 +118538,16 @@
 "name":"Ladd McConkey",
 "position":"WR",
 "pro_team":"LAC",
-"points":0.0
+"points":2.8
 }
 },
 {
 "slot":"TE",
 "player":{
-"id":3117256,
-"name":"Dalton Schultz",
+"id":4361307,
+"name":"Trey McBride",
 "position":"TE",
-"pro_team":"HOU",
+"pro_team":"ARI",
 "points":0.0
 }
 },
@@ -118574,10 +118574,10 @@
 {
 "slot":"K",
 "player":{
-"id":5082424,
-"name":"Dominic Zvada",
+"id":17427,
+"name":"Cairo Santos",
 "position":"K",
-"pro_team":"NYG",
+"pro_team":"CHI",
 "points":0.0
 }
 }
@@ -118591,17 +118591,17 @@
 "points":0.0
 },
 {
-"id":4882093,
-"name":"Bhayshul Tuten",
-"position":"RB",
-"pro_team":"JAX",
-"points":0.0
-},
-{
 "id":4426386,
 "name":"Roschon Johnson",
 "position":"RB",
 "pro_team":"CHI",
+"points":0.0
+},
+{
+"id":4887558,
+"name":"Emanuel Wilson",
+"position":"RB",
+"pro_team":"SEA",
 "points":0.0
 },
 {
@@ -118626,10 +118626,10 @@
 "points":0.0
 },
 {
-"id":4361307,
-"name":"Trey McBride",
+"id":3117256,
+"name":"Dalton Schultz",
 "position":"TE",
-"pro_team":"ARI",
+"pro_team":"HOU",
 "points":0.0
 },
 {
@@ -118659,7 +118659,7 @@
 "name":"Brock Purdy",
 "position":"QB",
 "pro_team":"SF",
-"points":0.0
+"points":22.58
 }
 },
 {
@@ -118725,8 +118725,8 @@
 {
 "slot":"FLEX",
 "player":{
-"id":4682745,
-"name":"Jaylen Wright",
+"id":4711533,
+"name":"Ollie Gordon II",
 "position":"RB",
 "pro_team":"MIA",
 "points":0.0
@@ -118769,10 +118769,10 @@
 "points":0.0
 },
 {
-"id":4711533,
-"name":"Ollie Gordon II",
+"id":4601080,
+"name":"Raheim Sanders",
 "position":"RB",
-"pro_team":"MIA",
+"pro_team":"CLE",
 "points":0.0
 },
 {
@@ -118790,17 +118790,17 @@
 "points":0.0
 },
 {
-"id":4883647,
-"name":"Elic Ayomanor",
-"position":"WR",
-"pro_team":"TEN",
-"points":0.0
-},
-{
 "id":4699354,
 "name":"Harrison Wallace III",
 "position":"WR",
 "pro_team":"ARI",
+"points":0.0
+},
+{
+"id":5220680,
+"name":"Ted Hurst III",
+"position":"WR",
+"pro_team":"TB",
 "points":0.0
 },
 {
@@ -118925,17 +118925,17 @@
 "points":0.0
 },
 {
-"id":4429096,
-"name":"Blake Corum",
-"position":"RB",
-"pro_team":"LAR",
-"points":0.0
-},
-{
 "id":4596334,
 "name":"Keaton Mitchell",
 "position":"RB",
 "pro_team":"LAC",
+"points":1.4
+},
+{
+"id":4429096,
+"name":"Blake Corum",
+"position":"RB",
+"pro_team":"LAR",
 "points":0.0
 },
 {
@@ -119053,7 +119053,7 @@
 "name":"George Kittle",
 "position":"TE",
 "pro_team":"SF",
-"points":0.0
+"points":11.8
 }
 },
 {
@@ -119204,7 +119204,7 @@
 "name":"Mike Evans",
 "position":"WR",
 "pro_team":"SF",
-"points":0.0
+"points":13.1
 }
 },
 {
@@ -119244,7 +119244,7 @@
 "name":"49ers D/ST",
 "position":"D/ST",
 "pro_team":"SF",
-"points":0.0
+"points":8.0
 }
 },
 {
@@ -119323,10 +119323,10 @@
 {
 "slot":"QB",
 "player":{
-"id":12483,
-"name":"Matthew Stafford",
+"id":4426338,
+"name":"Bo Nix",
 "position":"QB",
-"pro_team":"LAR",
+"pro_team":"DEN",
 "points":0.0
 }
 },
@@ -119430,10 +119430,10 @@
 "points":0.0
 },
 {
-"id":3122840,
-"name":"Deshaun Watson",
+"id":12483,
+"name":"Matthew Stafford",
 "position":"QB",
-"pro_team":"CLE",
+"pro_team":"LAR",
 "points":0.0
 },
 {
@@ -119498,7 +119498,7 @@
 "name":"Justin Herbert",
 "position":"QB",
 "pro_team":"LAC",
-"points":0.0
+"points":22.44
 }
 },
 {
@@ -119508,7 +119508,7 @@
 "name":"Omarion Hampton",
 "position":"RB",
 "pro_team":"LAC",
-"points":0.0
+"points":6.6
 }
 },
 {
@@ -119588,7 +119588,7 @@
 "name":"Eddy Pineiro",
 "position":"K",
 "pro_team":"SF",
-"points":0.0
+"points":5.0
 }
 }
 ],
@@ -119757,6 +119757,13 @@
 ],
 "bench":[
 {
+"id":4696044,
+"name":"Kaelon Black",
+"position":"RB",
+"pro_team":"SF",
+"points":9.1
+},
+{
 "id":4429059,
 "name":"Woody Marks",
 "position":"RB",
@@ -119771,11 +119778,11 @@
 "points":0.0
 },
 {
-"id":4696044,
-"name":"Kaelon Black",
-"position":"RB",
+"id":15818,
+"name":"Keenan Allen",
+"position":"WR",
 "pro_team":"SF",
-"points":0.0
+"points":2.3
 },
 {
 "id":3916433,
@@ -119789,13 +119796,6 @@
 "name":"Josh Downs",
 "position":"WR",
 "pro_team":"KC",
-"points":0.0
-},
-{
-"id":15818,
-"name":"Keenan Allen",
-"position":"WR",
-"pro_team":"SF",
 "points":0.0
 },
 {
@@ -147996,7 +147996,7 @@
 "name":"Keaton Mitchell",
 "position":"RB",
 "pro_team":"LAC",
-"points":0.0
+"points":1.4
 },
 {
 "id":4429205,
@@ -148070,26 +148070,16 @@
 "name":"Christian McCaffrey",
 "position":"RB",
 "pro_team":"SF",
-"points":0.0
+"points":24.7
 }
 },
 {
 "slot":"RB",
 "player":{
-"id":4685382,
-"name":"Omarion Hampton",
+"id":4047365,
+"name":"Josh Jacobs",
 "position":"RB",
-"pro_team":"LAC",
-"points":0.0
-}
-},
-{
-"slot":"WR",
-"player":{
-"id":4241478,
-"name":"DeVonta Smith",
-"position":"WR",
-"pro_team":"PHI",
+"pro_team":"GB",
 "points":0.0
 }
 },
@@ -148114,6 +148104,16 @@
 }
 },
 {
+"slot":"WR",
+"player":{
+"id":3126486,
+"name":"Deebo Samuel Sr.",
+"position":"WR",
+"pro_team":"SF",
+"points":7.5
+}
+},
+{
 "slot":"TE",
 "player":{
 "id":4243331,
@@ -148126,20 +148126,20 @@
 {
 "slot":"FLEX",
 "player":{
-"id":4047365,
-"name":"Josh Jacobs",
-"position":"RB",
-"pro_team":"GB",
+"id":3915416,
+"name":"DJ Moore",
+"position":"WR",
+"pro_team":"BUF",
 "points":0.0
 }
 },
 {
 "slot":"D/ST",
 "player":{
-"id":-16013,
-"name":"Raiders D/ST",
+"id":-16012,
+"name":"Chiefs D/ST",
 "position":"D/ST",
-"pro_team":"LV",
+"pro_team":"KC",
 "points":0.0
 }
 },
@@ -148163,6 +148163,20 @@
 "points":0.0
 },
 {
+"id":4696044,
+"name":"Kaelon Black",
+"position":"RB",
+"pro_team":"SF",
+"points":9.1
+},
+{
+"id":4685382,
+"name":"Omarion Hampton",
+"position":"RB",
+"pro_team":"LAC",
+"points":6.6
+},
+{
 "id":4608686,
 "name":"Kyle Monangai",
 "position":"RB",
@@ -148170,24 +148184,17 @@
 "points":0.0
 },
 {
-"id":4696044,
-"name":"Kaelon Black",
+"id":4601080,
+"name":"Raheim Sanders",
 "position":"RB",
-"pro_team":"SF",
+"pro_team":"CLE",
 "points":0.0
 },
 {
-"id":3915416,
-"name":"DJ Moore",
+"id":4241478,
+"name":"DeVonta Smith",
 "position":"WR",
-"pro_team":"BUF",
-"points":0.0
-},
-{
-"id":3126486,
-"name":"Deebo Samuel Sr.",
-"position":"WR",
-"pro_team":"SF",
+"pro_team":"PHI",
 "points":0.0
 },
 {
@@ -148195,13 +148202,6 @@
 "name":"Jalen Coker",
 "position":"WR",
 "pro_team":"CAR",
-"points":0.0
-},
-{
-"id":3116365,
-"name":"Mark Andrews",
-"position":"TE",
-"pro_team":"BAL",
 "points":0.0
 },
 {
@@ -148283,26 +148283,26 @@
 "name":"George Kittle",
 "position":"TE",
 "pro_team":"SF",
-"points":0.0
+"points":11.8
 }
 },
 {
 "slot":"FLEX",
 "player":{
-"id":4362619,
-"name":"Chris Rodriguez Jr.",
-"position":"RB",
-"pro_team":"JAX",
+"id":4372016,
+"name":"Jaylen Waddle",
+"position":"WR",
+"pro_team":"DEN",
 "points":0.0
 }
 },
 {
 "slot":"D/ST",
 "player":{
-"id":-16029,
-"name":"Panthers D/ST",
+"id":-16009,
+"name":"Packers D/ST",
 "position":"D/ST",
-"pro_team":"CAR",
+"pro_team":"GB",
 "points":0.0
 }
 },
@@ -148319,13 +148319,6 @@
 ],
 "bench":[
 {
-"id":4360689,
-"name":"Tyler Shough",
-"position":"QB",
-"pro_team":"NO",
-"points":0.0
-},
-{
 "id":4035538,
 "name":"David Montgomery",
 "position":"RB",
@@ -148340,10 +148333,10 @@
 "points":0.0
 },
 {
-"id":4372016,
-"name":"Jaylen Waddle",
-"position":"WR",
-"pro_team":"DEN",
+"id":4362619,
+"name":"Chris Rodriguez Jr.",
+"position":"RB",
+"pro_team":"JAX",
 "points":0.0
 },
 {
@@ -148368,25 +148361,33 @@
 "points":0.0
 },
 {
-"id":-16009,
-"name":"Packers D/ST",
+"id":-16029,
+"name":"Panthers D/ST",
 "position":"D/ST",
-"pro_team":"GB",
+"pro_team":"CAR",
 "points":0.0
 }
 ],
-"ir":[]
+"ir":[
+{
+"id":4360689,
+"name":"Tyler Shough",
+"position":"QB",
+"pro_team":"NO",
+"points":0.0
+}
+]
 },
 "11":{
 "starters":[
 {
 "slot":"QB",
 "player":{
-"id":4433970,
-"name":"J.J. McCarthy",
+"id":4038941,
+"name":"Justin Herbert",
 "position":"QB",
-"pro_team":"NYG",
-"points":0.0
+"pro_team":"LAC",
+"points":22.44
 }
 },
 {
@@ -148482,6 +148483,13 @@
 ],
 "bench":[
 {
+"id":4433970,
+"name":"J.J. McCarthy",
+"position":"QB",
+"pro_team":"NYG",
+"points":0.0
+},
+{
 "id":4360698,
 "name":"Joe Milton III",
 "position":"QB",
@@ -148507,13 +148515,6 @@
 "name":"Braelon Allen",
 "position":"RB",
 "pro_team":"NYJ",
-"points":0.0
-},
-{
-"id":4047646,
-"name":"A.J. Brown",
-"position":"WR",
-"pro_team":"NE",
 "points":0.0
 },
 {
@@ -148557,7 +148558,7 @@
 "name":"Brock Purdy",
 "position":"QB",
 "pro_team":"SF",
-"points":0.0
+"points":22.58
 }
 },
 {
@@ -148613,20 +148614,20 @@
 {
 "slot":"TE",
 "player":{
-"id":4572680,
-"name":"Tucker Kraft",
+"id":4372780,
+"name":"Tommy Tremble",
 "position":"TE",
-"pro_team":"GB",
+"pro_team":"CAR",
 "points":0.0
 }
 },
 {
 "slot":"FLEX",
 "player":{
-"id":4870653,
-"name":"KC Concepcion",
-"position":"WR",
-"pro_team":"CLE",
+"id":4430871,
+"name":"Sean Tucker",
+"position":"RB",
+"pro_team":"TB",
 "points":0.0
 }
 },
@@ -148637,16 +148638,16 @@
 "name":"49ers D/ST",
 "position":"D/ST",
 "pro_team":"SF",
-"points":0.0
+"points":8.0
 }
 },
 {
 "slot":"K",
 "player":{
-"id":2971573,
-"name":"Ka'imi Fairbairn",
+"id":3124679,
+"name":"Jason Sanders",
 "position":"K",
-"pro_team":"HOU",
+"pro_team":"NYJ",
 "points":0.0
 }
 }
@@ -148674,24 +148675,24 @@
 "points":0.0
 },
 {
-"id":4912274,
-"name":"Sione Vaki",
-"position":"RB",
-"pro_team":"DET",
+"id":4870653,
+"name":"KC Concepcion",
+"position":"WR",
+"pro_team":"CLE",
 "points":0.0
 },
 {
-"id":4682745,
-"name":"Jaylen Wright",
-"position":"RB",
-"pro_team":"MIA",
+"id":4600981,
+"name":"Pat Bryant",
+"position":"WR",
+"pro_team":"DEN",
 "points":0.0
 },
 {
-"id":4567104,
-"name":"Will Reichard",
+"id":2971573,
+"name":"Ka'imi Fairbairn",
 "position":"K",
-"pro_team":"MIN",
+"pro_team":"HOU",
 "points":0.0
 },
 {
@@ -148724,10 +148725,10 @@
 {
 "slot":"QB",
 "player":{
-"id":4360310,
-"name":"Trevor Lawrence",
+"id":4429084,
+"name":"Anthony Richardson Sr.",
 "position":"QB",
-"pro_team":"JAX",
+"pro_team":"IND",
 "points":0.0
 }
 },
@@ -148778,7 +148779,7 @@
 "name":"Ladd McConkey",
 "position":"WR",
 "pro_team":"LAC",
-"points":0.0
+"points":2.8
 }
 },
 {
@@ -148804,10 +148805,10 @@
 {
 "slot":"D/ST",
 "player":{
-"id":-16004,
-"name":"Bengals D/ST",
+"id":-16020,
+"name":"Jets D/ST",
 "position":"D/ST",
-"pro_team":"CIN",
+"pro_team":"NYJ",
 "points":0.0
 }
 },
@@ -148824,6 +148825,20 @@
 ],
 "bench":[
 {
+"id":4360310,
+"name":"Trevor Lawrence",
+"position":"QB",
+"pro_team":"JAX",
+"points":0.0
+},
+{
+"id":15864,
+"name":"Geno Smith",
+"position":"QB",
+"pro_team":"NYJ",
+"points":0.0
+},
+{
 "id":4685702,
 "name":"Quinshon Judkins",
 "position":"RB",
@@ -148838,31 +148853,17 @@
 "points":0.0
 },
 {
-"id":4569682,
-"name":"Audric Estime",
-"position":"RB",
-"pro_team":"NO",
-"points":0.0
-},
-{
-"id":4879194,
-"name":"Josh Cameron",
-"position":"WR",
-"pro_team":"JAX",
-"points":0.0
-},
-{
-"id":2991662,
-"name":"Mack Hollins",
-"position":"WR",
-"pro_team":"NE",
-"points":0.0
-},
-{
 "id":4682648,
 "name":"Malachi Fields",
 "position":"WR",
 "pro_team":"NYG",
+"points":0.0
+},
+{
+"id":5220680,
+"name":"Ted Hurst III",
+"position":"WR",
+"pro_team":"TB",
 "points":0.0
 },
 {
@@ -148873,10 +148874,10 @@
 "points":0.0
 },
 {
-"id":-16003,
-"name":"Bears D/ST",
+"id":-16004,
+"name":"Bengals D/ST",
 "position":"D/ST",
-"pro_team":"CHI",
+"pro_team":"CIN",
 "points":0.0
 }
 ],
@@ -148965,10 +148966,10 @@
 {
 "slot":"FLEX",
 "player":{
-"id":4596448,
-"name":"Bucky Irving",
-"position":"RB",
-"pro_team":"TB",
+"id":4373678,
+"name":"Khalil Shakir",
+"position":"WR",
+"pro_team":"BUF",
 "points":0.0
 }
 },
@@ -149002,6 +149003,13 @@
 "points":0.0
 },
 {
+"id":4596448,
+"name":"Bucky Irving",
+"position":"RB",
+"pro_team":"TB",
+"points":0.0
+},
+{
 "id":3054850,
 "name":"Alvin Kamara",
 "position":"RB",
@@ -149020,13 +149028,6 @@
 "name":"Marvin Harrison Jr.",
 "position":"WR",
 "pro_team":"HOU",
-"points":0.0
-},
-{
-"id":4373678,
-"name":"Khalil Shakir",
-"position":"WR",
-"pro_team":"BUF",
 "points":0.0
 },
 {
@@ -149263,7 +149264,7 @@
 "name":"Mike Evans",
 "position":"WR",
 "pro_team":"SF",
-"points":0.0
+"points":13.1
 }
 },
 {
@@ -149279,10 +149280,10 @@
 {
 "slot":"WR",
 "player":{
-"id":4686422,
-"name":"Xavier Hutchinson",
+"id":4699354,
+"name":"Harrison Wallace III",
 "position":"WR",
-"pro_team":"HOU",
+"pro_team":"ARI",
 "points":0.0
 }
 },
@@ -149299,8 +149300,8 @@
 {
 "slot":"FLEX",
 "player":{
-"id":4870808,
-"name":"Jeremiyah Love",
+"id":4373626,
+"name":"Tyler Allgeier",
 "position":"RB",
 "pro_team":"ARI",
 "points":0.0
@@ -149329,24 +149330,10 @@
 ],
 "bench":[
 {
-"id":4242512,
-"name":"Malik Willis",
-"position":"QB",
-"pro_team":"MIA",
-"points":0.0
-},
-{
-"id":4373626,
-"name":"Tyler Allgeier",
+"id":4870808,
+"name":"Jeremiyah Love",
 "position":"RB",
 "pro_team":"ARI",
-"points":0.0
-},
-{
-"id":4241555,
-"name":"Elijah Mitchell",
-"position":"RB",
-"pro_team":"FA",
 "points":0.0
 },
 {
@@ -149354,6 +149341,13 @@
 "name":"Justice Hill",
 "position":"RB",
 "pro_team":"BAL",
+"points":0.0
+},
+{
+"id":3068267,
+"name":"Austin Ekeler",
+"position":"RB",
+"pro_team":"WSH",
 "points":0.0
 },
 {
@@ -149375,6 +149369,13 @@
 "name":"Tre' Harris",
 "position":"WR",
 "pro_team":"LAC",
+"points":0.0
+},
+{
+"id":4686422,
+"name":"Xavier Hutchinson",
+"position":"WR",
+"pro_team":"HOU",
 "points":0.0
 },
 {
@@ -149511,7 +149512,7 @@
 "name":"Keenan Allen",
 "position":"WR",
 "pro_team":"SF",
-"points":0.0
+"points":2.3
 },
 {
 "id":4241463,
@@ -149782,7 +149783,7 @@
 "name":"Quentin Johnston",
 "position":"WR",
 "pro_team":"LAC",
-"points":0.0
+"points":9.2
 }
 },
 {
@@ -177931,7 +177932,7 @@
 "name":"Quentin Johnston",
 "position":"WR",
 "pro_team":"LAC",
-"points":0.0
+"points":9.2
 }
 },
 {
@@ -178030,7 +178031,7 @@
 "name":"49ers D/ST",
 "position":"D/ST",
 "pro_team":"SF",
-"points":0.0
+"points":8.0
 }
 ],
 "ir":[]
@@ -178120,32 +178121,25 @@
 {
 "slot":"D/ST",
 "player":{
-"id":-16029,
-"name":"Panthers D/ST",
+"id":-16020,
+"name":"Jets D/ST",
 "position":"D/ST",
-"pro_team":"CAR",
+"pro_team":"NYJ",
 "points":0.0
 }
 },
 {
 "slot":"K",
 "player":{
-"id":5082424,
-"name":"Dominic Zvada",
+"id":3124679,
+"name":"Jason Sanders",
 "position":"K",
-"pro_team":"NYG",
+"pro_team":"NYJ",
 "points":0.0
 }
 }
 ],
 "bench":[
-{
-"id":3122840,
-"name":"Deshaun Watson",
-"position":"QB",
-"pro_team":"CLE",
-"points":0.0
-},
 {
 "id":4035538,
 "name":"David Montgomery",
@@ -178194,6 +178188,13 @@
 "position":"TE",
 "pro_team":"SEA",
 "points":0.0
+},
+{
+"id":-16028,
+"name":"Commanders D/ST",
+"position":"D/ST",
+"pro_team":"WSH",
+"points":0.0
 }
 ],
 "ir":[
@@ -178215,7 +178216,7 @@
 "name":"Brock Purdy",
 "position":"QB",
 "pro_team":"SF",
-"points":0.0
+"points":22.58
 }
 },
 {
@@ -178442,10 +178443,10 @@
 {
 "slot":"TE",
 "player":{
-"id":4360248,
-"name":"Kyle Pitts Sr.",
+"id":2573401,
+"name":"Tyler Higbee",
 "position":"TE",
-"pro_team":"ATL",
+"pro_team":"LAR",
 "points":0.0
 }
 },
@@ -178482,10 +178483,10 @@
 ],
 "bench":[
 {
-"id":4837248,
-"name":"Fernando Mendoza",
+"id":4432762,
+"name":"Shedeur Sanders",
 "position":"QB",
-"pro_team":"LV",
+"pro_team":"CLE",
 "points":0.0
 },
 {
@@ -178493,13 +178494,13 @@
 "name":"Kaelon Black",
 "position":"RB",
 "pro_team":"SF",
-"points":0.0
+"points":9.1
 },
 {
-"id":4686468,
-"name":"Seth McGowan",
+"id":4430871,
+"name":"Sean Tucker",
 "position":"RB",
-"pro_team":"IND",
+"pro_team":"TB",
 "points":0.0
 },
 {
@@ -178567,7 +178568,7 @@
 "name":"Christian McCaffrey",
 "position":"RB",
 "pro_team":"SF",
-"points":0.0
+"points":24.7
 }
 },
 {
@@ -178613,10 +178614,10 @@
 {
 "slot":"TE",
 "player":{
-"id":3116164,
-"name":"Mike Gesicki",
+"id":3046439,
+"name":"Hunter Henry",
 "position":"TE",
-"pro_team":"CIN",
+"pro_team":"NE",
 "points":0.0
 }
 },
@@ -178695,10 +178696,10 @@
 "points":0.0
 },
 {
-"id":3046439,
-"name":"Hunter Henry",
+"id":3116164,
+"name":"Mike Gesicki",
 "position":"TE",
-"pro_team":"NE",
+"pro_team":"CIN",
 "points":0.0
 },
 {
@@ -178828,7 +178829,7 @@
 "name":"Justin Herbert",
 "position":"QB",
 "pro_team":"LAC",
-"points":0.0
+"points":22.44
 },
 {
 "id":4361579,
@@ -178907,10 +178908,10 @@
 {
 "slot":"RB",
 "player":{
-"id":4596448,
-"name":"Bucky Irving",
+"id":4882093,
+"name":"Bhayshul Tuten",
 "position":"RB",
-"pro_team":"TB",
+"pro_team":"JAX",
 "points":0.0
 }
 },
@@ -178957,10 +178958,10 @@
 {
 "slot":"FLEX",
 "player":{
-"id":4912274,
-"name":"Sione Vaki",
+"id":4711533,
+"name":"Ollie Gordon II",
 "position":"RB",
-"pro_team":"DET",
+"pro_team":"MIA",
 "points":0.0
 }
 },
@@ -178987,10 +178988,10 @@
 ],
 "bench":[
 {
-"id":4711533,
-"name":"Ollie Gordon II",
+"id":4596448,
+"name":"Bucky Irving",
 "position":"RB",
-"pro_team":"MIA",
+"pro_team":"TB",
 "points":0.0
 },
 {
@@ -179001,10 +179002,10 @@
 "points":0.0
 },
 {
-"id":4882093,
-"name":"Bhayshul Tuten",
+"id":4912274,
+"name":"Sione Vaki",
 "position":"RB",
-"pro_team":"JAX",
+"pro_team":"DET",
 "points":0.0
 },
 {
@@ -179112,7 +179113,7 @@
 "name":"Deebo Samuel Sr.",
 "position":"WR",
 "pro_team":"SF",
-"points":0.0
+"points":7.5
 }
 },
 {
@@ -179263,7 +179264,7 @@
 "name":"Ladd McConkey",
 "position":"WR",
 "pro_team":"LAC",
-"points":0.0
+"points":2.8
 }
 },
 {
@@ -179350,6 +179351,13 @@
 "points":0.0
 },
 {
+"id":15818,
+"name":"Keenan Allen",
+"position":"WR",
+"pro_team":"SF",
+"points":2.3
+},
+{
 "id":4047646,
 "name":"A.J. Brown",
 "position":"WR",
@@ -179361,13 +179369,6 @@
 "name":"Chris Godwin Jr.",
 "position":"WR",
 "pro_team":"TB",
-"points":0.0
-},
-{
-"id":15818,
-"name":"Keenan Allen",
-"position":"WR",
-"pro_team":"SF",
 "points":0.0
 },
 {
@@ -179569,7 +179570,7 @@
 "name":"Omarion Hampton",
 "position":"RB",
 "pro_team":"LAC",
-"points":0.0
+"points":6.6
 }
 },
 {
@@ -179790,7 +179791,7 @@
 "name":"George Kittle",
 "position":"TE",
 "pro_team":"SF",
-"points":0.0
+"points":11.8
 }
 },
 {
@@ -179800,7 +179801,7 @@
 "name":"Mike Evans",
 "position":"WR",
 "pro_team":"SF",
-"points":0.0
+"points":13.1
 }
 },
 {
@@ -207939,10 +207940,10 @@
 {
 "slot":"RB",
 "player":{
-"id":4685382,
-"name":"Omarion Hampton",
+"id":4882093,
+"name":"Bhayshul Tuten",
 "position":"RB",
-"pro_team":"LAC",
+"pro_team":"JAX",
 "points":0.0
 }
 },
@@ -207969,6 +207970,16 @@
 {
 "slot":"WR",
 "player":{
+"id":4426354,
+"name":"George Pickens",
+"position":"WR",
+"pro_team":"DAL",
+"points":0.0
+}
+},
+{
+"slot":"WR",
+"player":{
 "id":4567750,
 "name":"Emeka Egbuka",
 "position":"WR",
@@ -207977,22 +207988,12 @@
 }
 },
 {
-"slot":"WR",
-"player":{
-"id":4832800,
-"name":"Denzel Boston",
-"position":"WR",
-"pro_team":"CLE",
-"points":0.0
-}
-},
-{
 "slot":"TE",
 "player":{
-"id":4576297,
-"name":"AJ Barner",
+"id":4243331,
+"name":"Cade Otton",
 "position":"TE",
-"pro_team":"SEA",
+"pro_team":"TB",
 "points":0.0
 }
 },
@@ -208009,10 +208010,10 @@
 {
 "slot":"D/ST",
 "player":{
-"id":-16003,
-"name":"Bears D/ST",
+"id":-16012,
+"name":"Chiefs D/ST",
 "position":"D/ST",
-"pro_team":"CHI",
+"pro_team":"KC",
 "points":0.0
 }
 },
@@ -208036,25 +208037,25 @@
 "points":0.0
 },
 {
-"id":4882093,
-"name":"Bhayshul Tuten",
+"id":4685382,
+"name":"Omarion Hampton",
 "position":"RB",
-"pro_team":"JAX",
+"pro_team":"LAC",
+"points":6.6
+},
+{
+"id":4568024,
+"name":"Josh Williams",
+"position":"RB",
+"pro_team":"TB",
 "points":0.0
 },
 {
-"id":4360516,
-"name":"Tyrone Tracy Jr.",
-"position":"RB",
-"pro_team":"NYG",
-"points":0.0
-},
-{
-"id":4426354,
-"name":"George Pickens",
+"id":15818,
+"name":"Keenan Allen",
 "position":"WR",
-"pro_team":"DAL",
-"points":0.0
+"pro_team":"SF",
+"points":2.3
 },
 {
 "id":4432708,
@@ -208064,10 +208065,10 @@
 "points":0.0
 },
 {
-"id":15818,
-"name":"Keenan Allen",
+"id":4832800,
+"name":"Denzel Boston",
 "position":"WR",
-"pro_team":"SF",
+"pro_team":"CLE",
 "points":0.0
 },
 {
@@ -208078,10 +208079,10 @@
 "points":0.0
 },
 {
-"id":-16021,
-"name":"Eagles D/ST",
+"id":-16003,
+"name":"Bears D/ST",
 "position":"D/ST",
-"pro_team":"PHI",
+"pro_team":"CHI",
 "points":0.0
 }
 ],
@@ -208102,10 +208103,10 @@
 {
 "slot":"RB",
 "player":{
-"id":4429795,
-"name":"Jahmyr Gibbs",
+"id":4430737,
+"name":"Kyren Williams",
 "position":"RB",
-"pro_team":"DET",
+"pro_team":"LAR",
 "points":0.0
 }
 },
@@ -208122,11 +208123,11 @@
 {
 "slot":"WR",
 "player":{
-"id":4372016,
-"name":"Jaylen Waddle",
+"id":4612826,
+"name":"Ladd McConkey",
 "position":"WR",
-"pro_team":"DEN",
-"points":0.0
+"pro_team":"LAC",
+"points":2.8
 }
 },
 {
@@ -208152,8 +208153,8 @@
 {
 "slot":"TE",
 "player":{
-"id":2576925,
-"name":"Darren Waller",
+"id":4372780,
+"name":"Tommy Tremble",
 "position":"TE",
 "pro_team":"CAR",
 "points":0.0
@@ -208162,30 +208163,30 @@
 {
 "slot":"FLEX",
 "player":{
-"id":4430737,
-"name":"Kyren Williams",
+"id":4429795,
+"name":"Jahmyr Gibbs",
 "position":"RB",
-"pro_team":"LAR",
+"pro_team":"DET",
 "points":0.0
 }
 },
 {
 "slot":"D/ST",
 "player":{
-"id":-16008,
-"name":"Lions D/ST",
+"id":-16023,
+"name":"Steelers D/ST",
 "position":"D/ST",
-"pro_team":"DET",
+"pro_team":"PIT",
 "points":0.0
 }
 },
 {
 "slot":"K",
 "player":{
-"id":3150744,
-"name":"Chase McLaughlin",
+"id":4571557,
+"name":"Spencer Shrader",
 "position":"K",
-"pro_team":"TB",
+"pro_team":"IND",
 "points":0.0
 }
 }
@@ -208206,10 +208207,10 @@
 "points":0.0
 },
 {
-"id":4612826,
-"name":"Ladd McConkey",
+"id":4372016,
+"name":"Jaylen Waddle",
 "position":"WR",
-"pro_team":"LAC",
+"pro_team":"DEN",
 "points":0.0
 },
 {
@@ -208227,24 +208228,24 @@
 "points":0.0
 },
 {
-"id":4242355,
-"name":"Jake Ferguson",
+"id":2576925,
+"name":"Darren Waller",
 "position":"TE",
-"pro_team":"DAL",
+"pro_team":"CAR",
 "points":0.0
 },
 {
-"id":4571557,
-"name":"Spencer Shrader",
+"id":3150744,
+"name":"Chase McLaughlin",
 "position":"K",
-"pro_team":"IND",
+"pro_team":"TB",
 "points":0.0
 },
 {
-"id":-16023,
-"name":"Steelers D/ST",
+"id":-16008,
+"name":"Lions D/ST",
 "position":"D/ST",
-"pro_team":"PIT",
+"pro_team":"DET",
 "points":0.0
 }
 ],
@@ -208353,10 +208354,10 @@
 {
 "slot":"K",
 "player":{
-"id":4362081,
-"name":"Cameron Dicker",
+"id":17372,
+"name":"Chris Boswell",
 "position":"K",
-"pro_team":"LAC",
+"pro_team":"PIT",
 "points":0.0
 }
 }
@@ -208405,10 +208406,10 @@
 "points":0.0
 },
 {
-"id":17372,
-"name":"Chris Boswell",
+"id":4362081,
+"name":"Cameron Dicker",
 "position":"K",
-"pro_team":"PIT",
+"pro_team":"LAC",
 "points":0.0
 },
 {
@@ -208438,7 +208439,7 @@
 "name":"Brock Purdy",
 "position":"QB",
 "pro_team":"SF",
-"points":0.0
+"points":22.58
 }
 },
 {
@@ -208508,7 +208509,7 @@
 "name":"George Kittle",
 "position":"TE",
 "pro_team":"SF",
-"points":0.0
+"points":11.8
 }
 },
 {
@@ -208611,7 +208612,7 @@
 "name":"Christian McCaffrey",
 "position":"RB",
 "pro_team":"SF",
-"points":0.0
+"points":24.7
 }
 },
 {
@@ -208656,7 +208657,13 @@
 },
 {
 "slot":"TE",
-"player":null
+"player":{
+"id":2573401,
+"name":"Tyler Higbee",
+"position":"TE",
+"pro_team":"LAR",
+"points":0.0
+}
 },
 {
 "slot":"FLEX",
@@ -208671,25 +208678,39 @@
 {
 "slot":"D/ST",
 "player":{
-"id":-16016,
-"name":"Vikings D/ST",
+"id":-16020,
+"name":"Jets D/ST",
 "position":"D/ST",
-"pro_team":"MIN",
+"pro_team":"NYJ",
 "points":0.0
 }
 },
 {
 "slot":"K",
 "player":{
-"id":4689936,
-"name":"Jake Bates",
+"id":3124679,
+"name":"Jason Sanders",
 "position":"K",
-"pro_team":"DET",
+"pro_team":"NYJ",
 "points":0.0
 }
 }
 ],
 "bench":[
+{
+"id":4038941,
+"name":"Justin Herbert",
+"position":"QB",
+"pro_team":"LAC",
+"points":22.44
+},
+{
+"id":4696044,
+"name":"Kaelon Black",
+"position":"RB",
+"pro_team":"SF",
+"points":9.1
+},
 {
 "id":4870808,
 "name":"Jeremiyah Love",
@@ -208705,17 +208726,10 @@
 "points":0.0
 },
 {
-"id":4696044,
-"name":"Kaelon Black",
+"id":4430871,
+"name":"Sean Tucker",
 "position":"RB",
-"pro_team":"SF",
-"points":0.0
-},
-{
-"id":5081397,
-"name":"Dylan Sampson",
-"position":"RB",
-"pro_team":"CLE",
+"pro_team":"TB",
 "points":0.0
 },
 {
@@ -208730,6 +208744,13 @@
 "name":"Colston Loveland",
 "position":"TE",
 "pro_team":"CHI",
+"points":0.0
+},
+{
+"id":-16016,
+"name":"Vikings D/ST",
+"position":"D/ST",
+"pro_team":"MIN",
 "points":0.0
 }
 ],
@@ -208832,7 +208853,7 @@
 "name":"Chargers D/ST",
 "position":"D/ST",
 "pro_team":"LAC",
-"points":0.0
+"points":10.0
 }
 },
 {
@@ -209221,7 +209242,7 @@
 "name":"Eddy Pineiro",
 "position":"K",
 "pro_team":"SF",
-"points":0.0
+"points":5.0
 }
 ],
 "ir":[
@@ -209353,6 +209374,13 @@
 "points":0.0
 },
 {
+"id":3126486,
+"name":"Deebo Samuel Sr.",
+"position":"WR",
+"pro_team":"SF",
+"points":7.5
+},
+{
 "id":4360078,
 "name":"Alec Pierce",
 "position":"WR",
@@ -209364,13 +209392,6 @@
 "name":"Jakobi Meyers",
 "position":"WR",
 "pro_team":"JAX",
-"points":0.0
-},
-{
-"id":3126486,
-"name":"Deebo Samuel Sr.",
-"position":"WR",
-"pro_team":"SF",
 "points":0.0
 },
 {
@@ -209619,7 +209640,7 @@
 "name":"Mike Evans",
 "position":"WR",
 "pro_team":"SF",
-"points":0.0
+"points":13.1
 }
 },
 {
@@ -209649,7 +209670,7 @@
 "name":"49ers D/ST",
 "position":"D/ST",
 "pro_team":"SF",
-"points":0.0
+"points":8.0
 }
 },
 {
