@@ -13,13 +13,13 @@
 {
 "week":15,
 "matchup_id":86,
-"status":"live",
-"winner_team_id":null,
+"status":"final",
+"winner_team_id":3,
 "sides":[
 {
 "team_id":4,
 "seed":4,
-"points":68.5,
+"points":98.8,
 "waiting_for":"",
 "league_code":"EMP",
 "slot_id":"EMP-09",
@@ -29,7 +29,7 @@
 {
 "team_id":3,
 "seed":5,
-"points":107.88,
+"points":122.28,
 "waiting_for":"",
 "league_code":"EMP",
 "slot_id":"EMP-06",
@@ -42,8 +42,8 @@
 {
 "week":15,
 "matchup_id":87,
-"status":"live",
-"winner_team_id":null,
+"status":"final",
+"winner_team_id":1,
 "sides":[
 {
 "team_id":1,
@@ -72,7 +72,7 @@
 "semis":[
 {
 "week":16,
-"matchup_id":null,
+"matchup_id":92,
 "status":"upcoming",
 "winner_team_id":null,
 "sides":[
@@ -87,18 +87,21 @@
 "team_name":"Synergistic optimization"
 },
 {
-"team_id":null,
-"seed":null,
+"team_id":3,
+"seed":5,
 "points":null,
-"waiting_for":"Winner of 4 / 5",
-"league_code":"EMP"
+"waiting_for":"",
+"league_code":"EMP",
+"slot_id":"EMP-06",
+"owner":"Ben Feldman",
+"team_name":"Benjamin's Best Team"
 }
 ],
-"key":null
+"key":"emp-w16-92"
 },
 {
 "week":16,
-"matchup_id":null,
+"matchup_id":93,
 "status":"upcoming",
 "winner_team_id":null,
 "sides":[
@@ -113,14 +116,17 @@
 "team_name":"Victoire's Spirited Team"
 },
 {
-"team_id":null,
-"seed":null,
+"team_id":1,
+"seed":3,
 "points":null,
-"waiting_for":"Winner of 3 / 6",
-"league_code":"EMP"
+"waiting_for":"",
+"league_code":"EMP",
+"slot_id":"EMP-08",
+"owner":"Cole Wyman",
+"team_name":"Manhattan Elitists"
 }
 ],
-"key":null
+"key":"emp-w16-93"
 }
 ],
 "final":{
@@ -155,13 +161,13 @@
 {
 "week":15,
 "matchup_id":86,
-"status":"live",
-"winner_team_id":null,
+"status":"final",
+"winner_team_id":7,
 "sides":[
 {
 "team_id":7,
 "seed":4,
-"points":119.2,
+"points":143.5,
 "waiting_for":"",
 "league_code":"GOT",
 "slot_id":"GOT-01",
@@ -171,7 +177,7 @@
 {
 "team_id":10,
 "seed":5,
-"points":118.84,
+"points":124.84,
 "waiting_for":"",
 "league_code":"GOT",
 "slot_id":"GOT-07",
@@ -184,13 +190,13 @@
 {
 "week":15,
 "matchup_id":87,
-"status":"live",
-"winner_team_id":null,
+"status":"final",
+"winner_team_id":9,
 "sides":[
 {
 "team_id":8,
 "seed":3,
-"points":69.0,
+"points":85.1,
 "waiting_for":"",
 "league_code":"GOT",
 "slot_id":"GOT-06",
@@ -214,7 +220,7 @@
 "semis":[
 {
 "week":16,
-"matchup_id":null,
+"matchup_id":92,
 "status":"upcoming",
 "winner_team_id":null,
 "sides":[
@@ -229,18 +235,21 @@
 "team_name":"Rob-in the Win"
 },
 {
-"team_id":null,
-"seed":null,
+"team_id":7,
+"seed":4,
 "points":null,
-"waiting_for":"Winner of 4 / 5",
-"league_code":"GOT"
+"waiting_for":"",
+"league_code":"GOT",
+"slot_id":"GOT-01",
+"owner":"Alice Khayami",
+"team_name":"Bijan Mustard"
 }
 ],
-"key":null
+"key":"got-w16-92"
 },
 {
 "week":16,
-"matchup_id":null,
+"matchup_id":93,
 "status":"upcoming",
 "winner_team_id":null,
 "sides":[
@@ -255,14 +264,17 @@
 "team_name":"Ashutosh's Astounding Team"
 },
 {
-"team_id":null,
-"seed":null,
+"team_id":9,
+"seed":6,
 "points":null,
-"waiting_for":"Winner of 3 / 6",
-"league_code":"GOT"
+"waiting_for":"",
+"league_code":"GOT",
+"slot_id":"GOT-10",
+"owner":"Bogdan Hamilton",
+"team_name":"Bogdan's Brilliant Team"
 }
 ],
-"key":null
+"key":"got-w16-93"
 }
 ],
 "final":{
@@ -297,13 +309,13 @@
 {
 "week":15,
 "matchup_id":86,
-"status":"live",
-"winner_team_id":null,
+"status":"final",
+"winner_team_id":10,
 "sides":[
 {
 "team_id":12,
 "seed":4,
-"points":86.18,
+"points":88.08,
 "waiting_for":"",
 "league_code":"BEA",
 "slot_id":"BEA-05",
@@ -313,7 +325,7 @@
 {
 "team_id":10,
 "seed":5,
-"points":110.84,
+"points":119.54,
 "waiting_for":"",
 "league_code":"BEA",
 "slot_id":"BEA-02",
@@ -326,13 +338,13 @@
 {
 "week":15,
 "matchup_id":87,
-"status":"live",
-"winner_team_id":null,
+"status":"final",
+"winner_team_id":11,
 "sides":[
 {
 "team_id":11,
 "seed":3,
-"points":114.9,
+"points":139.2,
 "waiting_for":"",
 "league_code":"BEA",
 "slot_id":"BEA-04",
@@ -342,7 +354,7 @@
 {
 "team_id":1,
 "seed":6,
-"points":116.24,
+"points":120.24,
 "waiting_for":"",
 "league_code":"BEA",
 "slot_id":"BEA-12",
@@ -356,7 +368,7 @@
 "semis":[
 {
 "week":16,
-"matchup_id":null,
+"matchup_id":92,
 "status":"upcoming",
 "winner_team_id":null,
 "sides":[
@@ -371,18 +383,21 @@
 "team_name":"Maye Flower"
 },
 {
-"team_id":null,
-"seed":null,
+"team_id":10,
+"seed":5,
 "points":null,
-"waiting_for":"Winner of 4 / 5",
-"league_code":"BEA"
+"waiting_for":"",
+"league_code":"BEA",
+"slot_id":"BEA-02",
+"owner":"Justin Metz",
+"team_name":"LIFO The Party"
 }
 ],
-"key":null
+"key":"bea-w16-92"
 },
 {
 "week":16,
-"matchup_id":null,
+"matchup_id":93,
 "status":"upcoming",
 "winner_team_id":null,
 "sides":[
@@ -397,14 +412,17 @@
 "team_name":"Prateek's Perfect Team"
 },
 {
-"team_id":null,
-"seed":null,
+"team_id":11,
+"seed":3,
 "points":null,
-"waiting_for":"Winner of 3 / 6",
-"league_code":"BEA"
+"waiting_for":"",
+"league_code":"BEA",
+"slot_id":"BEA-04",
+"owner":"Jacqui Lemire",
+"team_name":"Uncommon Champions"
 }
 ],
-"key":null
+"key":"bea-w16-93"
 }
 ],
 "final":{
@@ -439,8 +457,8 @@
 {
 "week":15,
 "matchup_id":86,
-"status":"live",
-"winner_team_id":null,
+"status":"final",
+"winner_team_id":1,
 "sides":[
 {
 "team_id":8,
@@ -455,7 +473,7 @@
 {
 "team_id":1,
 "seed":5,
-"points":130.1,
+"points":136.1,
 "waiting_for":"",
 "league_code":"HAR",
 "slot_id":"HAR-08",
@@ -468,13 +486,13 @@
 {
 "week":15,
 "matchup_id":87,
-"status":"live",
-"winner_team_id":null,
+"status":"final",
+"winner_team_id":9,
 "sides":[
 {
 "team_id":9,
 "seed":3,
-"points":93.84,
+"points":118.14,
 "waiting_for":"",
 "league_code":"HAR",
 "slot_id":"HAR-09",
@@ -484,7 +502,7 @@
 {
 "team_id":6,
 "seed":6,
-"points":100.2,
+"points":108.36,
 "waiting_for":"",
 "league_code":"HAR",
 "slot_id":"HAR-05",
@@ -498,7 +516,7 @@
 "semis":[
 {
 "week":16,
-"matchup_id":null,
+"matchup_id":92,
 "status":"upcoming",
 "winner_team_id":null,
 "sides":[
@@ -513,18 +531,21 @@
 "team_name":"Sunday Scaries"
 },
 {
-"team_id":null,
-"seed":null,
+"team_id":1,
+"seed":5,
 "points":null,
-"waiting_for":"Winner of 4 / 5",
-"league_code":"HAR"
+"waiting_for":"",
+"league_code":"HAR",
+"slot_id":"HAR-08",
+"owner":"Ranmit Pantle",
+"team_name":"Ranmit's Rudderless Randos"
 }
 ],
-"key":null
+"key":"har-w16-92"
 },
 {
 "week":16,
-"matchup_id":null,
+"matchup_id":93,
 "status":"upcoming",
 "winner_team_id":null,
 "sides":[
@@ -539,14 +560,17 @@
 "team_name":"Mimi Family"
 },
 {
-"team_id":null,
-"seed":null,
+"team_id":9,
+"seed":3,
 "points":null,
-"waiting_for":"Winner of 3 / 6",
-"league_code":"HAR"
+"waiting_for":"",
+"league_code":"HAR",
+"slot_id":"HAR-09",
+"owner":"Tyler Richards",
+"team_name":"CoolName?utm_source=chatgpt.com"
 }
 ],
-"key":null
+"key":"har-w16-93"
 }
 ],
 "final":{
@@ -581,13 +605,13 @@
 {
 "week":15,
 "matchup_id":86,
-"status":"live",
-"winner_team_id":null,
+"status":"final",
+"winner_team_id":1,
 "sides":[
 {
 "team_id":7,
 "seed":4,
-"points":117.88,
+"points":123.88,
 "waiting_for":"",
 "league_code":"ALC",
 "slot_id":"ALC-04",
@@ -597,7 +621,7 @@
 {
 "team_id":1,
 "seed":5,
-"points":129.86,
+"points":132.66,
 "waiting_for":"",
 "league_code":"ALC",
 "slot_id":"ALC-12",
@@ -610,8 +634,8 @@
 {
 "week":15,
 "matchup_id":87,
-"status":"live",
-"winner_team_id":null,
+"status":"final",
+"winner_team_id":5,
 "sides":[
 {
 "team_id":11,
@@ -626,7 +650,7 @@
 {
 "team_id":5,
 "seed":6,
-"points":121.38,
+"points":135.78,
 "waiting_for":"",
 "league_code":"ALC",
 "slot_id":"ALC-02",
@@ -640,7 +664,7 @@
 "semis":[
 {
 "week":16,
-"matchup_id":null,
+"matchup_id":92,
 "status":"upcoming",
 "winner_team_id":null,
 "sides":[
@@ -655,18 +679,21 @@
 "team_name":"Cuau MX"
 },
 {
-"team_id":null,
-"seed":null,
+"team_id":1,
+"seed":5,
 "points":null,
-"waiting_for":"Winner of 4 / 5",
-"league_code":"ALC"
+"waiting_for":"",
+"league_code":"ALC",
+"slot_id":"ALC-12",
+"owner":"League Manager",
+"team_name":"Key's Top-Notch Team"
 }
 ],
-"key":null
+"key":"alc-w16-92"
 },
 {
 "week":16,
-"matchup_id":null,
+"matchup_id":93,
 "status":"upcoming",
 "winner_team_id":null,
 "sides":[
@@ -681,14 +708,17 @@
 "team_name":"Like a Good Nabers"
 },
 {
-"team_id":null,
-"seed":null,
+"team_id":5,
+"seed":6,
 "points":null,
-"waiting_for":"Winner of 3 / 6",
-"league_code":"ALC"
+"waiting_for":"",
+"league_code":"ALC",
+"slot_id":"ALC-02",
+"owner":"Jonathan Wong",
+"team_name":"J Wong"
 }
 ],
-"key":null
+"key":"alc-w16-93"
 }
 ],
 "final":{
@@ -723,8 +753,8 @@
 {
 "week":15,
 "matchup_id":86,
-"status":"live",
-"winner_team_id":null,
+"status":"final",
+"winner_team_id":3,
 "sides":[
 {
 "team_id":3,
@@ -739,7 +769,7 @@
 {
 "team_id":8,
 "seed":5,
-"points":82.58,
+"points":84.28,
 "waiting_for":"",
 "league_code":"ALL",
 "slot_id":"ALL-08",
@@ -752,8 +782,8 @@
 {
 "week":15,
 "matchup_id":87,
-"status":"live",
-"winner_team_id":null,
+"status":"final",
+"winner_team_id":11,
 "sides":[
 {
 "team_id":11,
@@ -768,7 +798,7 @@
 {
 "team_id":6,
 "seed":6,
-"points":93.2,
+"points":111.7,
 "waiting_for":"",
 "league_code":"ALL",
 "slot_id":"ALL-10",
@@ -782,7 +812,7 @@
 "semis":[
 {
 "week":16,
-"matchup_id":null,
+"matchup_id":92,
 "status":"upcoming",
 "winner_team_id":null,
 "sides":[
@@ -797,18 +827,21 @@
 "team_name":"Omer's Otherworldly Team"
 },
 {
-"team_id":null,
-"seed":null,
+"team_id":3,
+"seed":4,
 "points":null,
-"waiting_for":"Winner of 4 / 5",
-"league_code":"ALL"
+"waiting_for":"",
+"league_code":"ALL",
+"slot_id":"ALL-01",
+"owner":"Fraser Thompson",
+"team_name":"Fraser's Fantastic Team"
 }
 ],
-"key":null
+"key":"all-w16-92"
 },
 {
 "week":16,
-"matchup_id":null,
+"matchup_id":93,
 "status":"upcoming",
 "winner_team_id":null,
 "sides":[
@@ -823,14 +856,17 @@
 "team_name":"K-Pop Lehman's Punters"
 },
 {
-"team_id":null,
-"seed":null,
+"team_id":11,
+"seed":3,
 "points":null,
-"waiting_for":"Winner of 3 / 6",
-"league_code":"ALL"
+"waiting_for":"",
+"league_code":"ALL",
+"slot_id":"ALL-06",
+"owner":"Ben Lieber",
+"team_name":"Beliebe In Miracles"
 }
 ],
-"key":null
+"key":"all-w16-93"
 }
 ],
 "final":{
@@ -865,13 +901,13 @@
 {
 "week":15,
 "matchup_id":86,
-"status":"live",
-"winner_team_id":null,
+"status":"final",
+"winner_team_id":6,
 "sides":[
 {
 "team_id":6,
 "seed":4,
-"points":127.34,
+"points":133.34,
 "waiting_for":"",
 "league_code":"C2C",
 "slot_id":"C2C-05",
@@ -881,7 +917,7 @@
 {
 "team_id":3,
 "seed":5,
-"points":99.68,
+"points":100.78,
 "waiting_for":"",
 "league_code":"C2C",
 "slot_id":"C2C-01",
@@ -894,13 +930,13 @@
 {
 "week":15,
 "matchup_id":87,
-"status":"live",
-"winner_team_id":null,
+"status":"final",
+"winner_team_id":4,
 "sides":[
 {
 "team_id":7,
 "seed":3,
-"points":92.78,
+"points":101.48,
 "waiting_for":"",
 "league_code":"C2C",
 "slot_id":"C2C-02",
@@ -910,7 +946,7 @@
 {
 "team_id":4,
 "seed":6,
-"points":89.58,
+"points":113.88,
 "waiting_for":"",
 "league_code":"C2C",
 "slot_id":"C2C-08",
@@ -924,7 +960,7 @@
 "semis":[
 {
 "week":16,
-"matchup_id":null,
+"matchup_id":92,
 "status":"upcoming",
 "winner_team_id":null,
 "sides":[
@@ -939,18 +975,21 @@
 "team_name":"Rich's Rowdy Team"
 },
 {
-"team_id":null,
-"seed":null,
+"team_id":6,
+"seed":4,
 "points":null,
-"waiting_for":"Winner of 4 / 5",
-"league_code":"C2C"
+"waiting_for":"",
+"league_code":"C2C",
+"slot_id":"C2C-05",
+"owner":"Terrence Dai",
+"team_name":"The Hypothetical Monopolists"
 }
 ],
-"key":null
+"key":"c2c-w16-92"
 },
 {
 "week":16,
-"matchup_id":null,
+"matchup_id":93,
 "status":"upcoming",
 "winner_team_id":null,
 "sides":[
@@ -965,14 +1004,17 @@
 "team_name":"yay sports"
 },
 {
-"team_id":null,
-"seed":null,
+"team_id":4,
+"seed":6,
 "points":null,
-"waiting_for":"Winner of 3 / 6",
-"league_code":"C2C"
+"waiting_for":"",
+"league_code":"C2C",
+"slot_id":"C2C-08",
+"owner":"Amelie Gantert",
+"team_name":"The A(melie) Team"
 }
 ],
-"key":null
+"key":"c2c-w16-93"
 }
 ],
 "final":{
