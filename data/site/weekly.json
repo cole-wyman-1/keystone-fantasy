@@ -2777,9 +2777,9 @@
 "team_name":"Synergistic optimization",
 "abbrev":"SYNG",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/8.svg",
-"points":0.0,
+"points":4.0,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":4.0
 },
 "away":{
 "team_id":3,
@@ -2793,7 +2793,7 @@
 "optimal_points":0.0
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":4.0,
 "playoff_tier":"WINNERS_BRACKET"
 },
 {
@@ -2816,12 +2816,12 @@
 "team_name":"Manhattan Elitists",
 "abbrev":"NYC",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
-"points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"points":10.0,
+"bench_points":5.4,
+"optimal_points":15.4
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":10.0,
 "playoff_tier":"WINNERS_BRACKET"
 },
 {
@@ -2834,8 +2834,8 @@
 "abbrev":"MMT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/12.svg",
 "points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"bench_points":15.6,
+"optimal_points":15.6
 },
 "away":{
 "team_id":6,
@@ -2861,9 +2861,9 @@
 "team_name":"Druv's Daring Team",
 "abbrev":"DDT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/19.svg",
-"points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"points":19.96,
+"bench_points":5.4,
+"optimal_points":25.36
 },
 "away":{
 "team_id":11,
@@ -2877,7 +2877,7 @@
 "optimal_points":0.0
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":19.96,
 "playoff_tier":"LOSERS_CONSOLATION_LADDER"
 },
 {
@@ -2889,9 +2889,9 @@
 "team_name":"Drake and Goff",
 "abbrev":"DAG",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/1.svg",
-"points":0.0,
+"points":2.0,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":2.0
 },
 "away":{
 "team_id":8,
@@ -2901,11 +2901,11 @@
 "abbrev":"TGSE",
 "logo":"https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/2bd94100-ab8e-11f1-9afc-5feb43d211a1",
 "points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"bench_points":8.9,
+"optimal_points":8.9
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":2.0,
 "playoff_tier":"LOSERS_CONSOLATION_LADDER"
 },
 {
@@ -2918,8 +2918,8 @@
 "abbrev":"SO1D",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/4.svg",
 "points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"bench_points":2.8,
+"optimal_points":2.8
 },
 "away":{
 "team_id":7,
@@ -2928,12 +2928,12 @@
 "team_name":"Kelton's Deluxe Team",
 "abbrev":"KDT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/11.svg",
-"points":0.0,
+"points":3.0,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":3.0
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":3.0,
 "playoff_tier":"LOSERS_CONSOLATION_LADDER"
 }
 ]
@@ -5745,9 +5745,9 @@
 "team_name":"Ashutosh's Astounding Team",
 "abbrev":"AAT",
 "logo":"https://g.espncdn.com/lm-static/logo-packs/ffl/AtTheStadium-RobbHarskamp/At_The_Stadium_05.svg",
-"points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"points":2.8,
+"bench_points":5.4,
+"optimal_points":8.2
 },
 "away":{
 "team_id":9,
@@ -5761,7 +5761,7 @@
 "optimal_points":0.0
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":2.8,
 "playoff_tier":"WINNERS_BRACKET"
 },
 {
@@ -5785,8 +5785,8 @@
 "abbrev":"RRT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/8.svg",
 "points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"bench_points":15.6,
+"optimal_points":15.6
 },
 "winner":"UNDECIDED",
 "margin":0.0,
@@ -5802,8 +5802,8 @@
 "abbrev":"EZS",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/14.svg",
 "points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"bench_points":2.0,
+"optimal_points":2.0
 },
 "away":{
 "team_id":1,
@@ -5812,12 +5812,12 @@
 "team_name":"Key's Top-Notch Team",
 "abbrev":"KTT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
-"points":0.0,
+"points":10.0,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":10.0
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":10.0,
 "playoff_tier":"LOSERS_CONSOLATION_LADDER"
 },
 {
@@ -5829,9 +5829,9 @@
 "team_name":"Julian's Scary Team",
 "abbrev":"JST",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/12.svg",
-"points":0.0,
+"points":5.9,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":5.9
 },
 "away":{
 "team_id":3,
@@ -5845,7 +5845,7 @@
 "optimal_points":0.0
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":5.9,
 "playoff_tier":"LOSERS_CONSOLATION_LADDER"
 },
 {
@@ -5857,9 +5857,9 @@
 "team_name":"Fries in the Bag",
 "abbrev":"FITB",
 "logo":"https://g.espncdn.com/lm-static/logo-packs/core/StadiumFoods-ESPN/stadium-foods_french-fries.svg",
-"points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"points":9.4,
+"bench_points":22.96,
+"optimal_points":32.36
 },
 "away":{
 "team_id":11,
@@ -5873,7 +5873,7 @@
 "optimal_points":0.0
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":9.4,
 "playoff_tier":"LOSERS_CONSOLATION_LADDER"
 }
 ]
@@ -8668,12 +8668,12 @@
 "team_name":"LIFO The Party",
 "abbrev":"LIFO",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/8.svg",
-"points":0.0,
+"points":4.8,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":4.8
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":4.8,
 "playoff_tier":"WINNERS_BRACKET"
 },
 {
@@ -8686,8 +8686,8 @@
 "abbrev":"PPT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/4.svg",
 "points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"bench_points":5.9,
+"optimal_points":5.9
 },
 "away":{
 "team_id":11,
@@ -8741,9 +8741,9 @@
 "team_name":"James learns football",
 "abbrev":"JST",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/1.svg",
-"points":0.0,
+"points":4.0,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":4.0
 },
 "away":{
 "team_id":8,
@@ -8757,7 +8757,7 @@
 "optimal_points":0.0
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":4.0,
 "playoff_tier":"LOSERS_CONSOLATION_LADDER"
 },
 {
@@ -8770,8 +8770,8 @@
 "abbrev":"SLDs",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/12.svg",
 "points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"bench_points":5.4,
+"optimal_points":5.4
 },
 "away":{
 "team_id":3,
@@ -8798,8 +8798,8 @@
 "abbrev":"SST",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/11.svg",
 "points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"bench_points":22.96,
+"optimal_points":22.96
 },
 "away":{
 "team_id":2,
@@ -8808,12 +8808,12 @@
 "team_name":"Peter's Totally Serious Team",
 "abbrev":"PWC",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/19.svg",
-"points":0.0,
+"points":10.0,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":10.0
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":10.0,
 "playoff_tier":"LOSERS_CONSOLATION_LADDER"
 }
 ]
@@ -11597,9 +11597,9 @@
 "team_name":"Sunday Scaries",
 "abbrev":"SS",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/11.svg",
-"points":0.0,
+"points":4.0,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":4.0
 },
 "away":{
 "team_id":1,
@@ -11608,12 +11608,12 @@
 "team_name":"Ranmit's Rudderless Randos",
 "abbrev":"RRR",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
-"points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"points":10.0,
+"bench_points":14.06,
+"optimal_points":24.06
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":6.0,
 "playoff_tier":"WINNERS_BRACKET"
 },
 {
@@ -11626,8 +11626,8 @@
 "abbrev":"Mimi",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/20.svg",
 "points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"bench_points":14.7,
+"optimal_points":14.7
 },
 "away":{
 "team_id":9,
@@ -11653,9 +11653,9 @@
 "team_name":"Team 17",
 "abbrev":"321",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/16.svg",
-"points":0.0,
+"points":2.8,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":2.8
 },
 "away":{
 "team_id":6,
@@ -11664,12 +11664,12 @@
 "team_name":"Little Giants",
 "abbrev":"LG",
 "logo":"https://g.espncdn.com/lm-static/logo-packs/ffl/OldeTymeFootball-AndrewJanik/Warriors_18.svg",
-"points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"points":15.6,
+"bench_points":5.4,
+"optimal_points":21.0
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":12.8,
 "playoff_tier":"WINNERS_CONSOLATION_LADDER"
 },
 {
@@ -11692,12 +11692,12 @@
 "team_name":"Doug's Dangerous Team",
 "abbrev":"DDT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/5.svg",
-"points":0.0,
+"points":5.9,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":5.9
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":5.9,
 "playoff_tier":"LOSERS_CONSOLATION_LADDER"
 },
 {
@@ -11720,12 +11720,12 @@
 "team_name":"Gabriele's Great Team",
 "abbrev":"GGT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/12.svg",
-"points":0.0,
+"points":3.0,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":3.0
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":3.0,
 "playoff_tier":"LOSERS_CONSOLATION_LADDER"
 },
 {
@@ -11749,8 +11749,8 @@
 "abbrev":"CPT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/1.svg",
 "points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"bench_points":8.9,
+"optimal_points":8.9
 },
 "winner":"UNDECIDED",
 "margin":0.0,
@@ -14537,9 +14537,9 @@
 "team_name":"Cuau MX",
 "abbrev":"CUAU",
 "logo":"https://g.espncdn.com/lm-static/logo-packs/core/DIS_Avengers_EndGame/DIS_Avengers_EndGame_Capt_America.svg",
-"points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"points":2.8,
+"bench_points":5.4,
+"optimal_points":8.2
 },
 "away":{
 "team_id":1,
@@ -14553,7 +14553,7 @@
 "optimal_points":0.0
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":2.8,
 "playoff_tier":"WINNERS_BRACKET"
 },
 {
@@ -14566,8 +14566,8 @@
 "abbrev":"LAGN",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/16.svg",
 "points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"bench_points":12.7,
+"optimal_points":12.7
 },
 "away":{
 "team_id":5,
@@ -14604,12 +14604,12 @@
 "team_name":"First and Goel",
 "abbrev":"AAT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/11.svg",
-"points":0.0,
+"points":5.9,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":5.9
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":5.9,
 "playoff_tier":"WINNERS_CONSOLATION_LADDER"
 },
 {
@@ -14622,8 +14622,8 @@
 "abbrev":"USA",
 "logo":"https://g.espncdn.com/lm-static/logo-packs/core/StarsAndFlames/stars_flames-7.svg",
 "points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"bench_points":15.6,
+"optimal_points":15.6
 },
 "away":{
 "team_id":3,
@@ -14632,12 +14632,12 @@
 "team_name":"Sam's Calling for Hikes",
 "abbrev":"SCH",
 "logo":"https://g.espncdn.com/lm-static/logo-packs/ffl/BlitznBears-MartinLaksman/bears-01.svg",
-"points":0.0,
+"points":2.0,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":2.0
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":2.0,
 "playoff_tier":"LOSERS_CONSOLATION_LADDER"
 },
 {
@@ -14649,9 +14649,9 @@
 "team_name":"Cedric's Competitive Team",
 "abbrev":"CCT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/4.svg",
-"points":0.0,
+"points":5.4,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":5.4
 },
 "away":{
 "team_id":4,
@@ -14661,11 +14661,11 @@
 "abbrev":"NY",
 "logo":"https://g.espncdn.com/lm-static/logo-packs/core/CatsAndDogs/cats_dogs-6.svg",
 "points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"bench_points":3.0,
+"optimal_points":3.0
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":5.4,
 "playoff_tier":"LOSERS_CONSOLATION_LADDER"
 },
 {
@@ -14677,9 +14677,9 @@
 "team_name":"Brady Bunch",
 "abbrev":"CG",
 "logo":"https://g.espncdn.com/lm-static/logo-packs/ffl/Blockparty-RobbHars/blockplayers-03.svg",
-"points":0.0,
+"points":8.9,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":8.9
 },
 "away":{
 "team_id":10,
@@ -14688,12 +14688,12 @@
 "team_name":"RL Remarkables",
 "abbrev":"RR",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/14.svg",
-"points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"points":10.0,
+"bench_points":14.06,
+"optimal_points":24.06
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":1.1,
 "playoff_tier":"LOSERS_CONSOLATION_LADDER"
 }
 ]
@@ -17477,9 +17477,9 @@
 "team_name":"Omer's Otherworldly Team",
 "abbrev":"OOT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/11.svg",
-"points":0.0,
+"points":2.8,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":2.8
 },
 "away":{
 "team_id":3,
@@ -17493,7 +17493,7 @@
 "optimal_points":0.0
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":2.8,
 "playoff_tier":"WINNERS_BRACKET"
 },
 {
@@ -17505,9 +17505,9 @@
 "team_name":"K-Pop Lehman's Punters",
 "abbrev":"KPLP",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/19.svg",
-"points":0.0,
+"points":15.6,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":15.6
 },
 "away":{
 "team_id":11,
@@ -17516,12 +17516,12 @@
 "team_name":"Beliebe In Miracles",
 "abbrev":"BBT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/5.svg",
-"points":0.0,
+"points":4.0,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":4.0
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":11.6,
 "playoff_tier":"WINNERS_BRACKET"
 },
 {
@@ -17533,9 +17533,9 @@
 "team_name":"Andre's Astounding Team",
 "abbrev":"AAT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/16.svg",
-"points":0.0,
+"points":2.0,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":2.0
 },
 "away":{
 "team_id":6,
@@ -17545,11 +17545,11 @@
 "abbrev":"BENJ",
 "logo":"https://g.espncdn.com/lm-static/logo-packs/core/TeamMascots-RobbHarskamp/Team_Mascots-08.svg",
 "points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"bench_points":14.06,
+"optimal_points":14.06
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":2.0,
 "playoff_tier":"WINNERS_CONSOLATION_LADDER"
 },
 {
@@ -17561,9 +17561,9 @@
 "team_name":"The Bills Make Me Wanna, Shout!",
 "abbrev":"BBL",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/8.svg",
-"points":0.0,
+"points":10.0,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":10.0
 },
 "away":{
 "team_id":5,
@@ -17573,11 +17573,11 @@
 "abbrev":"UR",
 "logo":"https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/fb0fac80-aa75-11f1-8ecc-d1c52c68c30a",
 "points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"bench_points":5.4,
+"optimal_points":5.4
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":10.0,
 "playoff_tier":"LOSERS_CONSOLATION_LADDER"
 },
 {
@@ -17590,8 +17590,8 @@
 "abbrev":"COLE",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
 "points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"bench_points":5.4,
+"optimal_points":5.4
 },
 "away":{
 "team_id":12,
@@ -17600,12 +17600,12 @@
 "team_name":"ben's Brilliant Team",
 "abbrev":"BBT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/18.svg",
-"points":0.0,
+"points":14.8,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":14.8
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":14.8,
 "playoff_tier":"LOSERS_CONSOLATION_LADDER"
 },
 {
@@ -20417,9 +20417,9 @@
 "team_name":"Rich's Rowdy Team",
 "abbrev":"RRT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/4.svg",
-"points":0.0,
+"points":6.8,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":6.8
 },
 "away":{
 "team_id":6,
@@ -20428,12 +20428,12 @@
 "team_name":"The Hypothetical Monopolists",
 "abbrev":"TD",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/14.svg",
-"points":0.0,
+"points":15.6,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":15.6
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":8.8,
 "playoff_tier":"WINNERS_BRACKET"
 },
 {
@@ -20457,8 +20457,8 @@
 "abbrev":"AAT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/2.svg",
 "points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"bench_points":5.4,
+"optimal_points":5.4
 },
 "winner":"UNDECIDED",
 "margin":0.0,
@@ -20502,8 +20502,8 @@
 "abbrev":"MMT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/18.svg",
 "points":0.0,
-"bench_points":0.0,
-"optimal_points":0.0
+"bench_points":8.9,
+"optimal_points":8.9
 },
 "away":{
 "team_id":8,
@@ -20540,12 +20540,12 @@
 "team_name":"Aseem's Team",
 "abbrev":"KTT",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
-"points":0.0,
+"points":2.0,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":2.0
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":2.0,
 "playoff_tier":"LOSERS_CONSOLATION_LADDER"
 },
 {
@@ -20557,9 +20557,9 @@
 "team_name":"Slim Reapers",
 "abbrev":"SLM",
 "logo":"https://g.espncdn.com/lm-static/ffl/images/default_logos/19.svg",
-"points":0.0,
+"points":19.96,
 "bench_points":0.0,
-"optimal_points":0.0
+"optimal_points":19.96
 },
 "away":{
 "team_id":5,
@@ -20573,7 +20573,7 @@
 "optimal_points":0.0
 },
 "winner":"UNDECIDED",
-"margin":0.0,
+"margin":19.96,
 "playoff_tier":"LOSERS_CONSOLATION_LADDER"
 }
 ]
